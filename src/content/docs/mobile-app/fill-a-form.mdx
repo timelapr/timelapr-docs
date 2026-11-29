@@ -1,6 +1,6 @@
 ---
 title: Fill a form on your phone
-description: Choose a PDF, check each answer, generate the form and share the finished PDF.
+description: Choose a PDF. Timelapr fills in what it can, highlights what needs you, and you download or share the filled PDF.
 sidebar:
   order: 5
 ---
@@ -16,15 +16,19 @@ import { Steps } from '@astrojs/starlight/components'
 
 3. Wait while the form is read: "Working on it" shows progress. This usually takes under a minute.
 
-4. Check each answer. For every field you can choose **This looks right**, **Change where this comes from** to pick
-   another detail from your Vault, type an answer yourself (tick **Also save to my vault** to keep it), or **Clear
-   this answer**. **Confirm all suggested answers** accepts every remaining suggestion at once. **Review progress**
-   shows how far you are.
+4. **Your form is filled in.** Highlighted answers are the ones to look at: required answers still missing, answers
+   to fix, and filled answers worth a check (matched with AI help, highly sensitive, about someone else, or where
+   Timelapr was unsure). **Next field to check** walks you through them; **Show only fields that need me** hides the
+   rest. For any field you can choose **This looks right**, **Change where this comes from** to pick another detail
+   from your Persona, type an answer yourself (tick **Also save to my vault** to keep it), or **Clear this answer**.
+   Only a missing required answer or an invalid one stops the download.
 
 5. Where the form asks for documents, choose one from your Documents for each place.
 
-6. Choose **Generate your form**, then **Download**. The share sheet opens so you can save the PDF or send it; the
-   copy on the phone is deleted when the sheet closes.
+6. Choose **Fill and download**, then **Download filled form** (or **Share filled form**). The share sheet opens so
+   you can save the PDF or send it; the copy on the phone is deleted when the sheet closes. The file is named after
+   your upload with a `_filled_` suffix and the date and time, for example
+   `tenancy-application_filled_20261130_1045.pdf`. Downloading counts as your approval of the answers filled in.
 
 </Steps>
 

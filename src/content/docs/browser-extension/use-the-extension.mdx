@@ -1,0 +1,66 @@
+---
+title: Use the browser extension
+description: Open the popup, unlock your Vault with Touch ID, Windows Hello or a 6-digit code, choose when it locks again, and fill a page.
+sidebar:
+  order: 1
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+:::note
+The Timelapr extension for Chrome and Edge is not in the Chrome Web Store yet. This page describes how it works once
+it is available.
+:::
+
+Clicking the Timelapr button in your browser's toolbar opens a small window, never the whole app. **Open Timelapr** at
+the top of that window opens the full Timelapr app in a new tab.
+
+## Connect it once
+
+Choose **Connect**. The extension shows a short code. Approve it from Timelapr, as described in
+[Connect a device](/web-app/connect-a-device/).
+
+## Set up your Vault on this browser
+
+The first time you open the extension after connecting, it asks you to set up your Vault on this browser. You need a
+Vault in Timelapr first: if you do not have one, choose **Set up your Vault**.
+
+<Steps>
+
+1. Type your **vault password** once.
+
+2. Keep **Unlock with Touch ID** (on a Mac) or **Unlock with Windows Hello** (on Windows) ticked, so your computer's
+   own check unlocks the Vault from now on. Your fingerprint or face never leaves your computer.
+
+3. Optionally, open **Also unlock with a 6-digit code** and type a code twice. Codes like 000000 or 123456 are refused.
+   If someone types a wrong code five times, the code is removed and you unlock with your vault password again.
+
+4. Choose **When should the Vault lock again?** Move the slider to the number of seconds after you last used the
+   extension. All the way to the left means every time you open Timelapr, which is the default. To never lock on a
+   computer nobody else uses, tick **Never on this device**.
+
+5. Choose **Unlock and save**.
+
+</Steps>
+
+Whatever you choose, the Vault locks when you restart the browser or the computer. Tick **Also lock when I clear my
+browsing history** to lock it when you clear your history too. Chrome then asks you to allow Timelapr to see when history
+is cleared, and words this as "Read and change your browsing history". Timelapr only listens for that moment; it never
+reads or changes your history.
+
+## Every time you open it
+
+When your Vault is locked, the extension shows **Unlock your Vault** and starts Touch ID or Windows Hello by itself.
+You can also choose **Use your 6-digit code** or **Use your vault password**. Nothing else is shown until the Vault is
+unlocked.
+
+Once it is unlocked you can:
+
+- **Scan this page** to fill the form you are looking at from your Persona, with your approval for each field.
+- See **Vault logins for this site** and choose **Copy username** or **Copy password**, then paste into the page.
+  Timelapr never types a password into a website for you.
+- Choose **Lock** at the top to lock the Vault at once.
+- Choose **Unlock settings** to change the timer, turn Touch ID or Windows Hello on or off, or set, change or remove
+  your 6-digit code. These settings apply to this browser only.
+
+**Disconnect** removes everything the extension kept on this browser.

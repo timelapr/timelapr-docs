@@ -1,21 +1,22 @@
 ---
 title: Fill a form
-description: Upload a PDF or a photo of a form, check the answers Timelapr suggests, and download the finished PDF.
+description: Upload a PDF or a photo of a form. Timelapr fills in what it can, highlights what needs you, and you download the filled PDF.
 sidebar:
   order: 4
 ---
 
 import { Steps } from '@astrojs/starlight/components'
 
-Timelapr fills a form from your Persona. You check every answer before anything is generated.
+Timelapr fills a form from your Persona in one pass. It fills in what it can, highlights the answers you should look
+at, and lets you download the filled form straight away. Downloading counts as your approval of the answers filled in.
 
 ## What kinds of form work
 
 | Kind | What Timelapr does |
 |---|---|
 | **Fillable PDF** (the fields are real form fields) | Reads the fields and fills them in place. |
-| **Flat PDF** (text, but no form fields) | Finds the places to write by reading the page. Low-confidence answers ask for your confirmation. |
-| **Scans and photos** (PNG, JPEG, a scanned PDF) | Reads the page with text recognition on Timelapr's own servers. Every answer found this way asks for your confirmation. |
+| **Flat PDF** (text, but no form fields) | Finds the places to write by reading the page. Low-confidence answers are highlighted for you to check. |
+| **Scans and photos** (PNG, JPEG, a scanned PDF) | Reads the page with text recognition on Timelapr's own servers. Every answer found this way is highlighted for you to check. |
 
 Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
 
@@ -31,19 +32,26 @@ Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
 
 3. Choose **Upload**. Timelapr reads the form; this usually takes under a minute.
 
-4. **Review the answers.** Each field shows the suggested answer and where it came from. For each one you can:
-   - leave it, when it is right;
+4. **Your form is filled in.** The page opens on **Needs you**: required answers that are still missing, answers to
+   fix, anything that is yours to complete (a declaration to tick, a signature), and filled answers worth a look
+   (matched with AI help, read from a scan, highly sensitive, about someone else, or where Timelapr was unsure). Everything else sits under **Filled from your Persona**; choose **Show
+   these** to see it. For any field you can:
+   - leave it, when it is right (**This looks right** marks it checked, if you want to keep track);
    - choose **Where should this answer come from?** to pick a different Persona detail;
    - **Type your answer** yourself. Tick **Also save to my Persona** to keep a typed answer for next time;
    - clear it, when the form should stay blank there.
 
-   **Review progress** shows how many fields are done. "Every field is answered and checked" means you can go on.
+   Only a missing required answer or an invalid one stops the download. Signatures and declarations are always left
+   for you.
 
 5. If the form asks for attachments, **This form asks for documents to be attached** lists where, and you can pick a
    document from your Persona for each.
 
-6. Choose **Generate your form**. Timelapr writes the PDF, removes any scripts the original contained, and shows
-   **Download**.
+6. Choose **Fill and download**. Timelapr writes the PDF, removes any scripts the original contained, and the file
+   downloads by itself as soon as it is ready. The page keeps a **Download filled form** button for later.
+
+   The file is named after your upload with a `_filled_` suffix and the date and time, for example
+   `tenancy-application_filled_20261130_1045.pdf` (the time is in your profile's time zone).
 
 </Steps>
 

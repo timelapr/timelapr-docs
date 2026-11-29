@@ -15,7 +15,7 @@ when you say so. You enter a detail once and use it everywhere.
 | **Home** | Your overview: how complete your Persona is, documents about to expire, and the health of your saved passwords. |
 | **Persona** | Your details: names, date of birth, contact details, addresses with dates, identity documents, education, employment, household members and emergency contacts. |
 | **Documents** | Passports, licences, certificates and transcripts, stored with your Persona. |
-| **Fill a form** | Upload a PDF form or a photo of one. Timelapr fills it from your Persona, you check every answer, and you download the finished PDF. |
+| **Fill a form** | Upload a PDF form or a photo of one. Timelapr fills it from your Persona, highlights the answers you should check, and you download the filled PDF. |
 | **Sharing** | What you have shared with businesses, for how long, who has looked at it, and the forms a business has prepared for your approval. |
 | **Vault** | Your website logins, payment cards, passkey records and secure notes, locked with a vault password only you know, and opened with Face ID, Touch ID or your fingerprint on devices you set up. |
 | **Settings** | Your profile, sign-in methods, signed-in devices, recovery codes, privacy choices and your plan. |

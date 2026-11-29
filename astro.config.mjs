@@ -26,6 +26,10 @@ export default defineConfig({
         { label: 'Getting started', items: [{ autogenerate: { directory: 'getting-started' } }] },
         { label: 'Web app', items: [{ autogenerate: { directory: 'web-app' } }] },
         { label: 'iPhone and Android app', items: [{ autogenerate: { directory: 'mobile-app' } }] },
+        {
+          label: 'Browser extension',
+          items: [{ autogenerate: { directory: 'browser-extension' } }],
+        },
         { label: 'Timelapr Teams', items: [{ autogenerate: { directory: 'teams' } }] },
         { label: 'Help', items: [{ autogenerate: { directory: 'help' } }] },
       ],
