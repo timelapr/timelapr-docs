@@ -1,0 +1,44 @@
+---
+title: Timelapr Support
+description: Step-by-step help for Timelapr on the web, on iPhone and Android, and for Timelapr Teams.
+template: splash
+hero:
+  tagline: Enter once. Use everywhere. Everything you need to set up Timelapr, fill forms, share safely and keep your passwords in your Vault.
+  actions:
+    - text: Create your account
+      link: /getting-started/create-your-account/
+      icon: right-arrow
+    - text: Fill your first form
+      link: /web-app/fill-a-form/
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components'
+
+<CardGrid stagger>
+  <Card title="Getting started" icon="rocket">
+    Create an account in a minute, choose how you sign in, and add the details forms ask for first.
+    [Start here](/getting-started/what-is-timelapr/).
+  </Card>
+  <Card title="Web app" icon="laptop">
+    Your Persona, documents, forms, sharing and the Vault at [timelapr.com](https://timelapr.com), step by step.
+    [Open the guide](/web-app/home/).
+  </Card>
+  <Card title="iPhone and Android" icon="phone">
+    The same account on your phone: add details, scan documents, fill forms and lock the app with Face ID or your
+    fingerprint. [Open the guide](/mobile-app/install/).
+  </Card>
+  <Card title="Timelapr Teams" icon="open-book">
+    For businesses: a workspace, your own form templates, clients, cases, consent requests, second-person review and
+    export. [Open the guide](/teams/start-a-workspace/).
+  </Card>
+</CardGrid>
+
+## Quick answers
+
+<CardGrid>
+  <LinkCard title="I did not get my sign-in code" href="/help/troubleshooting/#the-code-did-not-arrive" />
+  <LinkCard title="How do I stop sharing with a business?" href="/web-app/sharing/#stop-sharing" />
+  <LinkCard title="I forgot my vault password" href="/web-app/vault/#if-you-forget-your-vault-password" />
+  <LinkCard title="What does each plan include?" href="/help/plans-and-pricing/" />
+</CardGrid>

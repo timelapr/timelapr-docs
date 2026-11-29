@@ -1,0 +1,48 @@
+---
+title: Documents
+description: Keep passports, licences and certificates with your details; attach them where forms ask.
+sidebar:
+  order: 3
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+**Documents** stores the files that go with your details: passports, licences, certificates and transcripts.
+
+## Add a document
+
+<Steps>
+
+1. Choose **Add a document**.
+
+2. Pick the **Type of document**: passport, driver licence, national identity document, certificate or other.
+
+3. Give it a name if you like (for example "Passport 2024"). The name is kept encrypted with the file.
+
+4. Choose the **File**: a PDF, PNG or JPEG up to 25 MB and 50 pages. Scans and photos are fine.
+
+5. Choose **Upload**. A progress bar shows the upload; "Document uploaded" means it is stored.
+
+</Steps>
+
+A password-protected PDF cannot be used: ask whoever sent it for an unprotected copy.
+
+## What happens to a document
+
+- It is encrypted before it is stored, and only you can open it.
+- Timelapr can read the details on it (a passport number, an expiry date) into your Persona. Every detail read this
+  way is marked as read from a document until you confirm it.
+- When a form asks for an attachment, the fill page shows **Where the form asks for documents** and lets you choose
+  one from here.
+- Expiry dates feed the **Upcoming expiries** list on Home, and a notification 30 days before, 7 days before and on
+  the day.
+
+## Download or delete
+
+Open a document and choose **Download**. Downloads use a one-time link that works for 60 seconds, so a link copied
+elsewhere is useless. **Delete this document?** asks you to confirm, then removes the file.
+
+## Storage
+
+Solo Free includes 50 MB of document storage and Solo Plus 1 GB. When you reach the limit, uploads are refused until
+you delete something or change plan ([plans](/help/plans-and-pricing/)).

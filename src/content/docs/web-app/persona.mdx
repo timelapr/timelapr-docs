@@ -1,0 +1,75 @@
+---
+title: Persona
+description: "Your details, kept once and reused in every form: how to add, edit, confirm and search them."
+sidebar:
+  order: 2
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+Your **Persona** holds the details forms ask for. Each detail is kept once, with its history, and every form you fill
+draws on it.
+
+:::note
+In the phone app this tab is still called **Vault**. It is the same thing as your Persona on the web.
+:::
+
+## What you can keep
+
+| Record | Holds |
+|---|---|
+| **Personal details** | Title, given, middle and family names, preferred and previous names, date and place of birth, nationality, gender, marital status. There is only one of these. |
+| **Contact details** | Email addresses and phone numbers. |
+| **Addresses** | Residential, mailing and previous addresses, each with the dates you lived there. |
+| **Identity documents** | Passport, driver licence and national identity document numbers, with expiry dates. Numbers are hidden until you reveal them. |
+| **Education** | Institutions, qualifications and study dates. |
+| **Employment** | Current and previous employers and roles. You can import jobs from LinkedIn. |
+| **Household members** | Partners, children and other people in your household. |
+| **Emergency contacts** | Someone to call in an emergency. |
+| **Additional information** | Anything else you fill in often, such as a membership number, with your own label. |
+
+Household members and emergency contacts are information about someone else. Timelapr marks them as such, and asks
+you to confirm before they are shared with a business.
+
+## Add a record
+
+<Steps>
+
+1. Open **Persona** and choose the kind of record (for example **Add an address**).
+
+2. Fill in the fields. Dates are typed day first (DD/MM/YYYY); countries and phone numbers are checked as you type.
+
+3. Choose **Save**. Timelapr says "Your details are saved" and shows the record.
+
+</Steps>
+
+The **Quick start** card at the top asks for the handful of details most forms need and creates the right records
+for you.
+
+## Edit a detail, and its history
+
+Open a record and change any field. Every change keeps the older value: **Show older versions** on a field shows
+when it changed and where each value came from (typed by you, taken from a form answer, read from a document, or
+received from a sharing request). Forms always use the current value.
+
+A detail that Timelapr read from a document or a form is shown as such until you have looked at it. Choose
+**Mark as confirmed by you** once it is right. Nothing in Timelapr is ever labelled "verified": the app records that
+*you* confirmed it, and that is what a business sees.
+
+## Sensitive and highly sensitive details
+
+Each detail has a sensitivity. **Sensitive** and **highly sensitive** details (such as passport and licence numbers)
+are hidden in lists and shown only when you choose **Reveal**, which asks you to confirm it is you (passkey or a fresh
+email code), shows the value for a short time and records the reveal. Highly sensitive details are never shared with
+a business unless you confirm each one separately.
+
+## Search
+
+**Search your Persona** finds records by a name, a city, a passport or any value you have typed. Type at least two
+characters.
+
+## Duplicates and deleting
+
+When two records look the same, Timelapr shows **These may be duplicates** so you can merge the details yourself and
+delete the spare. Deleting a record asks you to confirm; it removes the record and its history. Forms you have
+already generated are not changed.

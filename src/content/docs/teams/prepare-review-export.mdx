@@ -1,0 +1,63 @@
+---
+title: Prepare, review, client approval and export
+description: Fill the forms from what the client shared, check every answer, have a second person review, get the client's approval, and export the package.
+sidebar:
+  order: 7
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+Once the client has answered, the case shows **Prepare forms**, **Check the answers**, **Review** and **Export** in
+that order.
+
+## Prepare
+
+<Steps>
+
+1. Open the case and choose **Prepare forms**, then **Start preparing**. Timelapr fills each attached form from the
+   information the client shared, by rules only: nothing from a case is ever sent to an AI service.
+
+2. Open each form and go through its answers. Rows show the field, where the answer comes from and its status. For
+   each row you can accept it (**This looks right**), **Enter a value** of your own where the form needs something
+   only your business knows (it is marked **A business value**), or leave it for later. Client values stay masked.
+
+3. **Contradictions**: when two shared values disagree (for example two different postcodes), Timelapr flags it.
+   Choose **Acknowledge the contradiction** after you have decided which applies; the acknowledgement is recorded.
+
+4. **Missing information**: where a form needs something the client did not share, choose **Ask your client for
+   more** (a follow-up request) or, if you can edit the case, go ahead without it.
+
+5. When every row is settled, choose **Create PDF** for the form, then **Submit for review**.
+
+</Steps>
+
+"Before you can submit" lists anything still open. **Start preparation again?** throws the current answers away and
+starts from the shared information again.
+
+## Review
+
+A second person reviews: someone other than the person who prepared a form has to approve it, unless the workspace
+owner has turned on **Reviewing your own work** in settings. The reviewer opens **Review**, checks each prepared form
+against the PDF, and chooses **Approve** or **Request changes** with comments. Changes send the form back to
+preparation; changing an answer later withdraws the approval and the forms go back to review.
+
+## Client approval
+
+When every form is approved by your team, Timelapr emails the client to check the forms ("We emailed your client to
+check the forms"). The client opens each finished PDF and approves it, or asks for changes in their own words. You
+see the status on the case; nothing can be exported until the client has approved.
+
+## Export
+
+<Steps>
+
+1. Open **Export**. **Export the approved forms** builds one package: the finished PDFs and a manifest that says
+   where every answer came from. The manifest holds no answers.
+
+2. Choose **Download**. "Download started. Your client has been told." The client sees the export in their sharing
+   history as a copy that left Timelapr.
+
+</Steps>
+
+Exported copies are outside Timelapr: if the client later stops sharing, those copies are not recalled, and the
+client is told so. Keep them as you would any client file.

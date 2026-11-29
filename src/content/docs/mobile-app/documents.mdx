@@ -1,0 +1,41 @@
+---
+title: Documents on your phone
+description: Photograph or upload passports, licences and certificates; download them through the share sheet.
+sidebar:
+  order: 4
+---
+
+import { Steps, Tabs, TabItem } from '@astrojs/starlight/components'
+
+<Steps>
+
+1. Open the **Documents** tab and choose **Add a document**.
+
+2. Pick the **Type of document** and, if you like, a **Title**.
+
+3. Choose where the file comes from: **Take a photo**, **Choose a photo** or **Choose a file**. PDF, PNG or JPEG, up
+   to 25 MB.
+
+4. Choose **Upload**. The progress bar fills and the document appears in the list.
+
+</Steps>
+
+<Tabs syncKey="platform">
+  <TabItem label="iPhone and iPad" icon="apple">
+    The first time you choose **Take a photo**, iOS asks whether Timelapr may use the camera: "Timelapr uses the
+    camera to capture a document you choose to add to your vault." Choosing a photo opens the photo picker; the app
+    reads only the photo you pick.
+  </TabItem>
+  <TabItem label="Android" icon="android">
+    The first time you choose **Take a photo**, Android asks for the camera permission. Choosing a photo or a file
+    uses the system picker, so the app never needs storage permissions.
+  </TabItem>
+</Tabs>
+
+## Download or delete
+
+Open a document and choose **Download**. The app fetches a decrypted copy, opens the share sheet so you can save or
+send it, and deletes the copy from the phone when the sheet closes. **Delete this document?** asks you to confirm.
+
+Expiry dates feed **Upcoming expiries** on Home, and a notification 30 days before, 7 days before and on the day.
+The same storage limits apply as on the web (50 MB on Solo Free, 1 GB on Solo Plus).

@@ -1,0 +1,101 @@
+---
+title: Vault
+description: Passwords, cards, passkey records and secure notes, encrypted on your device and opened with Face ID, Touch ID, your fingerprint or a vault password.
+sidebar:
+  order: 6
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+The **Vault** is separate from your Persona and works differently: everything in it is encrypted on your device
+with a key made from your vault password, and Timelapr's servers only ever store the encrypted result. Nobody at
+Timelapr can open it, and a business never sees it.
+
+## Set up your Vault
+
+<Steps>
+
+1. Open **Vault**. The first time, it shows **Set up your vault password**.
+
+2. Choose a **Vault password** and type it again. Make it long and different from anything else; Timelapr cannot
+   reset it. Choose **Create my vault**.
+
+3. **Keep your recovery key**: Timelapr shows it once. Copy it, then write it down or save it somewhere safe, away
+   from the device, and tick the box to say you have. "Without the password and this key, nobody can open the
+   vault" is literally true, including Timelapr.
+
+4. Choose **Open my vault**.
+
+</Steps>
+
+## Open your Vault
+
+The Vault locks when you leave it or sign out. **Your vault is locked** offers the ways to open it:
+
+- On a device you have set up for biometrics, the main button is **Unlock with Face ID** (or Touch ID, or your
+  fingerprint, whichever the device has). Only if that fails or is cancelled does Timelapr offer **Use my vault
+  password instead**.
+- Otherwise type your **vault password** and choose **Unlock**.
+- **Use my recovery key instead** is always there.
+
+A wrong password shakes the field and says so; nothing is counted against you.
+
+### Open it with your face or fingerprint
+
+<Steps>
+
+1. Open the Vault with your password on the device you want to set up.
+
+2. In the Vault's settings, under **Unlock with Face ID, Touch ID or fingerprint**, type your vault password in
+   **Vault password (to turn it on for this device)** and choose **Turn on Face ID** (or Touch ID, or fingerprint).
+
+3. Your device asks for Face ID, Touch ID, your fingerprint or its PIN, and creates a passkey that can unlock the
+   Vault on this device only. It then appears under **Devices that can unlock your vault**.
+
+</Steps>
+
+"This device has no Face ID, Touch ID or fingerprint the browser can use" means this browser or device cannot do
+it; the password still works.
+
+Up to 10 devices can be set up. Remove one from the same list; "That device can no longer open your vault with
+biometrics" confirms it. Your vault password and recovery key keep working everywhere.
+
+## Passwords
+
+- **Add a password**: the web page address, your primary login ID (email, phone or user name), optionally a
+  secondary one, and the password. **Generate** makes a strong random one.
+- Search by site or login. Open an item to **Copy the password**, show it, or edit it.
+- **Check your passwords** compares each password with known breaches without sending it anywhere: only the first
+  five characters of a scrambled version leave your device. The result (found in breaches, reused, weak) also shows
+  on [Home](/web-app/home/#password-health).
+- **Auto login with a passkey**: a note on an item that you sign in to that site with a passkey, so you remember not
+  to look for a password.
+
+Filling passwords into websites automatically needs the browser extension, which is planned.
+
+## Cards
+
+Add a card once: the name on the card, the number, expiry, the security code and an optional name such as
+"Everyday card". A saved card is read only, because its details never change. When a card expires it moves to
+**Archived** by itself, where you can look it up or **Delete permanently**.
+
+## Passkeys
+
+Your passkeys stay where you made them (your phone, laptop or security key); the Vault cannot copy them. The
+**Passkeys** tab is a record of where each passkey is, so you know which device to pick up when a site asks.
+
+## Notes
+
+Private text such as membership numbers, Wi-Fi details, backup codes or instructions. Give each a title; the text
+is unreadable while the Vault is closed. Archive a note you no longer need, or delete it for good.
+
+## Settings
+
+**Change the vault password** (current password, new password, type it again) and **Delete the vault**. Deleting
+removes every item and cannot be undone; your Persona is not affected.
+
+## If you forget your vault password
+
+Open the Vault with **Use my recovery key instead**, then change the password in Settings. If you have lost both
+the password and the recovery key, the Vault cannot be opened by anyone, including Timelapr; the only option is to
+delete it and start again.

@@ -1,0 +1,72 @@
+---
+title: Cases and information requests
+description: Open a case, attach forms, set the request's terms, and send it to your client.
+sidebar:
+  order: 5
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+A **case** is one piece of work for one client: the forms it needs, the information request those forms produce,
+and everything that follows. Each case gets a reference such as `TL-000123`.
+
+## Open a case
+
+<Steps>
+
+1. Open **Cases** and choose **New case**. Choose or add the client (name, email or reference), then say what the
+   case is for.
+
+2. Fill in a **title**, the **Purpose** (at least 10 characters: "Your client reads this exactly as written") and
+   **Who it will be passed on to** (onward disclosure, up to 500 characters). Optionally assign it to a member and
+   set a **Due date**.
+
+3. Choose **Save**. The case is a **draft**, and everything can still be changed.
+
+</Steps>
+
+## Attach the forms
+
+In the case, **Attach a form** lists your confirmed templates. Attach every form this case needs, in order. Forms
+can only be changed while the case is a draft. A plan limit on cases or forms shows as "Plan limit reached".
+
+## The information request
+
+Timelapr derives the request from the attached forms: every mapped field becomes a detail to ask for, grouped and
+labelled in plain words, with the reason ("needed for" the form) written for the client.
+
+- **Add a detail to the request** for something the forms do not ask for. Choose it from the catalogue and write
+  **Why do you need this?** (20 to 500 characters); the client reads your reason. Restricted identifiers can never
+  be requested.
+- Mark details **Required**, ask for **documents** by kind with a justification, and add a **Note to your client**.
+- **Request settings** set the terms the client agrees to: the **access period** (1 to 365 days, 90 by default),
+  whether you ask to **reuse** the answer for later cases (with **What the reuse would cover**, 20 to 300
+  characters, and a **longest reuse period**), and whether you need to **keep the information after sharing ends**
+  (0 to 90 days, with **Why you need to keep it**).
+
+These terms are frozen the moment the request is sent.
+
+## Send the request
+
+<Steps>
+
+1. Check **Before you send the request**: a contact email on the workspace, at least one form, and the client's
+   email address.
+
+2. Choose **Send**. "Request sent to your client" confirms it; the client receives an invitation link that works
+   for 14 days.
+
+3. Watch the invitation's status: **Sent**, **Opened**, **Answered** or **Declined** (with the client's reason), or
+   **Ended** when it expired or you withdrew it (**Invitation withdrawn**).
+
+</Steps>
+
+## Case status, timeline and closing
+
+The case moves through **Draft → Invitation sent → Awaiting client → Ready for processing** (or **Information
+incomplete**, when the client left something out) **→ Processing → Awaiting review → Approved → Exported →
+Closed**. The **Case timeline** records every step with who did it.
+
+If the client left some details out, you can **Ask your client for more** (a follow-up request) or let the case go
+ahead without them ("The case goes ahead without the missing information", for someone who can edit the case).
+**Close** a case when the work is done, withdrawn or declined; a closed case can be reopened as a draft.

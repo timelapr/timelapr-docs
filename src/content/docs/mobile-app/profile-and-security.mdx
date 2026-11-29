@@ -1,0 +1,52 @@
+---
+title: Profile, app lock and your data
+description: Your name, AI choice, notifications, app lock, signed-in devices, and downloading or deleting your account.
+sidebar:
+  order: 7
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components'
+
+The **Profile** tab holds your account settings on the phone.
+
+## Your account
+
+**Display name** (up to 120 characters; **Save name**), and **How Timelapr uses AI**: AI helps read documents and
+fill forms, you still check every answer, and you can change this at any time.
+
+## Notifications
+
+**Allow notifications** to be reminded before a document expires and to hear about security changes. A notification
+shows a short title only, never your details. If notifications are off for Timelapr, **Open device settings** takes
+you to the switch.
+
+## App lock
+
+Turn on **Lock the app with Face ID, fingerprint or passcode**. Timelapr then asks you to unlock it when you open it
+and after 30 seconds in the background, and covers the screen in the app switcher so nothing is readable there.
+
+<Tabs syncKey="platform">
+  <TabItem label="iPhone and iPad" icon="apple">
+    Uses Face ID or Touch ID, with your device passcode as the fallback. The first time, iOS asks: "Timelapr uses
+    Face ID to unlock the app and keep your vault private."
+  </TabItem>
+  <TabItem label="Android" icon="android">
+    Uses your fingerprint or face unlock, with your screen lock (PIN, pattern or password) as the fallback.
+  </TabItem>
+</Tabs>
+
+App lock protects the app on this phone. It is separate from the password Vault's own unlock on the web.
+
+## Security
+
+**Signed-in devices** lists where you are signed in. **Sign out this device** or **Sign out of all other devices**
+(the latter asks you to confirm it is you). Passkeys are managed on timelapr.com when the app says they are not
+available in this version.
+
+## Your data and account
+
+- **Download my data** asks you to confirm, prepares a copy of everything your account holds (usually under a
+  minute) and opens the share sheet. You can ask for 3 copies a day; each link works once within 24 hours.
+- **Delete my account** schedules deletion 14 days ahead. Until then the app shows "Your account is scheduled for
+  deletion" with **Cancel the deletion**. After that, "The deletion has started and can no longer be cancelled."
+- **Sign out on this device** ends this session only.

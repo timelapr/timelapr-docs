@@ -1,0 +1,46 @@
+---
+title: Team and roles
+description: Invite people, choose their role, and what each role can do.
+sidebar:
+  order: 2
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+## The roles
+
+| Role | Can |
+|---|---|
+| **Owner** | Full control of the workspace, including billing, deleting the workspace, managing administrators and placing legal holds. |
+| **Administrator** | Manage members, templates, clients, cases and settings. Cannot delete the workspace, change owners and administrators, or place legal holds. |
+| **Case manager** | Create and run the cases assigned to them or unassigned: invite clients, prepare forms, export and close cases. |
+| **Reviewer** | Review prepared cases and the information shared for them. Cannot change cases. |
+| **Read-only auditor** | Read-only view of members, templates, clients, cases and the audit log. Cannot see the information clients share. |
+
+Every action is checked against the role on the server; the screens only hide what a role cannot do.
+
+## Invite someone
+
+<Steps>
+
+1. Open **Team** and choose **Invite someone**. You need a contact email on the workspace first.
+
+2. Type their email address and choose a role. Choose **Send**.
+
+3. They receive an email with a link that works for 7 days. **Pending invitations** lists it; you can withdraw it.
+
+4. They open the link (**Join a workspace**), sign in or create an account with the same email address, and
+   accept. If their account uses another address, the page says "This invitation is for a different email
+   address".
+
+</Steps>
+
+## Change, suspend or remove
+
+Open a member in **Team** to change their role, suspend them (they keep nothing while suspended) or remove them.
+Cases assigned to a removed member become unassigned. A workspace always keeps at least one active owner: the last
+owner cannot be removed, suspended or demoted, and cannot delete their own account while they are the last owner.
+
+## Up to five people
+
+Teams includes up to 5 people with team roles. The trial has the same limit.

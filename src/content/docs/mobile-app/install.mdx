@@ -1,0 +1,45 @@
+---
+title: Install the app
+description: The Timelapr app for iPhone and Android, what it needs, and where to get it.
+sidebar:
+  order: 1
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components'
+
+The Timelapr app is a native app for iPhone and Android, not a wrapped website. It uses the same account as the
+web app: what you add on your phone is in your Persona on the web a moment later, and the other way round.
+
+:::caution[Availability]
+The app is being prepared for the App Store and Google Play. Until it is listed there, it cannot be installed by the
+public; these pages describe the app as it is built, so they are ready when it is.
+:::
+
+<Tabs syncKey="platform">
+  <TabItem label="iPhone and iPad" icon="apple">
+    - Search for **Timelapr** in the App Store and install it. The app runs on iPhone and iPad.
+    - For **app lock** you need Face ID or Touch ID set up on the device, or a device passcode.
+    - The app asks for the **camera** only when you choose to take a photo of a document, and reads a photo from
+      your library only when you choose one. It never asks for your contacts, location or microphone.
+  </TabItem>
+  <TabItem label="Android" icon="android">
+    - Search for **Timelapr** in Google Play and install it.
+    - For **app lock** you need a fingerprint, face unlock or screen lock set up on the device.
+    - The app asks for the **camera** only when you choose to take a photo of a document. It does not ask for
+      storage, microphone or location permissions.
+  </TabItem>
+</Tabs>
+
+## What the app does
+
+Everything on the web except the Vault and Timelapr Teams: your details (the **Vault** tab, called Persona on the
+web), **Documents** with the camera, **Fill Form**, **Sharing**, notifications, and your **Profile** with app lock
+and your signed-in devices. For the password Vault, Settings and Timelapr Teams, use the web app; the phone app
+links you there where it matters.
+
+## Keeping it safe on a phone
+
+- Your sign-in is kept in the device's secure storage and removed when you sign out.
+- With [app lock](/mobile-app/profile-and-security/#app-lock) on, the app locks when you open it and after 30
+  seconds in the background, and hides its contents in the app switcher.
+- Files you download are deleted from the phone after the share sheet closes.

@@ -1,0 +1,57 @@
+---
+title: Home and your details
+description: The Home tab, and the Vault tab where your details live on the phone.
+sidebar:
+  order: 3
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+## Home
+
+The first tab shows **Profile completeness** (how much of the essential details forms ask for you have added; it
+counts what is filled in, not whether it is correct), **Upcoming expiries** (documents about to expire or already
+expired) and three shortcuts: **Add your details**, **Fill a form** and **Upload a document**.
+
+## Your details: the Vault tab
+
+On the phone, your details are under the **Vault** tab (the web app calls this your **Persona**; it is the same
+data). It starts with a quick start of the record types and what each is for:
+
+| Record | What the app says |
+|---|---|
+| **Personal details** | Your name and date of birth are what most forms ask for first. |
+| **Contact details** | An email address and a mobile number save a lot of typing. |
+| **Addresses** | Add where you live once, and every form that asks can use it. |
+| **Identity documents** | Add a passport or licence number for forms that need one. Numbers are hidden until you reveal them. |
+| **Education** | Schools, courses and qualifications, ready for applications. |
+| **Employment** | Employers and roles, ready for applications and references. |
+| **Household members** | Partners, children and other people who share your household. |
+| **Emergency contacts** | Someone to call in an emergency. |
+| **Additional information** | Anything else you fill in often, such as a membership number. |
+
+### Add or edit a record
+
+<Steps>
+
+1. Choose the record type, or open an existing record and choose **Edit**.
+
+2. Fill in the fields. Dates are typed day first (DD/MM/YYYY); countries come from a list. Records about someone
+   else (household members, emergency contacts) are marked **About another person**.
+
+3. Choose **Save**.
+
+</Steps>
+
+**History** on a field shows older values and where each came from; **Confirmed by you** marks a value you have
+checked. Deleting a record asks you to confirm.
+
+### Hidden values
+
+Highly sensitive values such as a passport number show as **Hidden until you confirm it is you**. Choose **Reveal**;
+the app asks you to confirm (your passkey where available, otherwise a fresh email code), shows the value for 30
+seconds and then hides it again. Every reveal is recorded.
+
+### Search
+
+**Search your vault** at the top of the tab. Type at least two characters: a name, a city or a passport.

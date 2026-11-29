@@ -1,0 +1,47 @@
+---
+title: Templates
+description: Upload your blank forms once, confirm how each field maps to the catalogue, and keep versions.
+sidebar:
+  order: 4
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+A **template** is a blank form your team reuses. Timelapr analyses it, matches its fields to the Timelapr catalogue
+of details, and a person confirms the mappings before the template can be attached to a case. An owner,
+administrator or case manager can upload templates.
+
+## Upload a template
+
+<Steps>
+
+1. Open **Templates** and choose **Upload a blank form**. Use a fillable PDF (one with real form fields) where you
+   can; flat PDFs work with less certainty, and **Things to know about this form** tells you what Timelapr found.
+
+2. Wait while the form is analysed ("Analysing this form"). Template analysis uses rules only: no part of the form
+   leaves Timelapr unless the workspace owner turns that on in settings.
+
+3. Review the mappings (next section) and choose **Confirm this version**.
+
+</Steps>
+
+## Review the mappings
+
+The mapping screen lists every field with the catalogue detail Timelapr suggests. Work through **Fields that need a
+decision**:
+
+- choose **Choose the catalogue detail** to pick the right detail (for example "residential postcode");
+- mark a field **Deliberately not mapped** when your team fills it in or it stays blank;
+- **Locked fields** (signatures, declarations, and restricted identifiers such as tax file numbers) cannot be
+  mapped and are never asked of a client;
+- a field marked **Highly sensitive** or **Suggested by AI** is confirmed one field at a time.
+
+"These mappings are confirmed" shows once every field has a decision. A confirmed version never changes: to change
+a mapping, upload a new version.
+
+## Versions
+
+Open a template to see **Versions** and the **Current version**. **Upload a new version** when the form changes;
+cases keep the version they were created with, and a draft case can switch to the new one. **Rename this
+template**, archive it (it stays in **Archived templates** and can be restored) or delete it, which removes every
+version and uploaded file and is only possible when no case uses it.
