@@ -1,0 +1,74 @@
+---
+title: Vault on your phone
+description: Passwords, cards, passkey records and secure notes, encrypted on your phone and opened with Face ID, Touch ID or your fingerprint.
+sidebar:
+  order: 6
+---
+
+import { Steps, Tabs, TabItem } from '@astrojs/starlight/components'
+
+The **Vault** tab holds the same Vault as the web app: your website logins, payment cards, passkey records and
+secure notes. Everything in it is encrypted on your phone with a key made from your vault password; Timelapr's
+servers store only the encrypted result and cannot open it, and a business never sees it.
+
+## Set up or open your Vault
+
+If you already set up the Vault on the web, the phone asks for your **vault password** the first time (or your
+recovery key, with **Use my recovery key instead**). Otherwise the tab shows **Set up your vault password**: choose a
+password of at least 12 characters, type it again, choose **Create my vault**, and **keep your recovery key**: copy
+it or write it down, tick that you have, and choose **Open my vault**. Without the password and this key, nobody can
+open the vault, including Timelapr.
+
+The Vault locks after 10 minutes without a touch, whenever you leave the app, and when you choose **Lock the vault**.
+
+## Open it with your face or fingerprint
+
+<Steps>
+
+1. Open the Vault with your password, then choose **Settings** in the Vault.
+
+2. Under **Unlock with Face ID** (or Touch ID, or your fingerprint), type your vault password and choose **Turn on
+   Face ID**. Your phone asks for its biometric check once to confirm.
+
+3. From then on, the locked Vault offers **Unlock with Face ID** first. If that fails or you cancel it, **Use my
+   vault password instead** appears; the recovery key is always offered too.
+
+</Steps>
+
+<Tabs syncKey="platform">
+  <TabItem label="iPhone and iPad" icon="apple">
+    The phone's secret is kept in the iOS Keychain behind Face ID or Touch ID, for this device only (it is never
+    backed up or copied to another device). Removing the phone from **Devices that can unlock your vault**, here or
+    on the web, makes that secret useless.
+  </TabItem>
+  <TabItem label="Android" icon="android">
+    The phone's secret is kept in the Android Keystore-backed store behind your fingerprint or face unlock, for this
+    device only. Removing the phone from **Devices that can unlock your vault**, here or on the web, makes that
+    secret useless.
+  </TabItem>
+</Tabs>
+
+Your phone appears in the web app's device list as "iPhone", "iPad" or "Android phone". Up to 10 devices can be set
+up across phones and browsers.
+
+## Passwords, cards, passkeys and notes
+
+The tabs inside the Vault work as on the web ([Vault](/web-app/vault/)):
+
+- **Passwords**: add a login (web page address, login ID, password with **Generate**), search by site or login,
+  **Copy the password**, and **Check your passwords** against known breaches (only the first five characters of a
+  scrambled form of each password leave the phone). The result shows in your Core on Home.
+- **Cards**: add a card once; it is read only afterwards. **Show the number** reveals it, **Copy** puts it on the
+  clipboard for a checkout. Expired cards move to **Archived** by themselves, where you can **Delete permanently**.
+- **Passkeys**: a record of where each passkey lives, so you know which device to pick up.
+- **Notes**: private text, locked while the Vault is closed; archive or delete for good.
+
+## Settings
+
+**Change the vault password** (it also makes a new recovery key; the old key stops working) and **Delete the
+vault**, which removes every item on every device and asks you to confirm it is you. Your Persona is not affected.
+
+:::note
+Filling passwords into other apps automatically (the phone's autofill) is not part of the app yet. Copy and paste
+for now.
+:::

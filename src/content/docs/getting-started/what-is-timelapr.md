@@ -33,7 +33,7 @@ Plans and prices are on the [plans page](/help/plans-and-pricing/).
 ## Where you can use it
 
 - On the web at [timelapr.com](https://timelapr.com), in any current browser.
-- On your phone with the Timelapr app for iPhone and Android ([install](/mobile-app/install/)).
+- On your phone with the Timelapr app for iPhone and Android ([install](/mobile-app/install/)), including the Vault.
 - A browser extension that fills web forms with your approval is planned.
 
 The same account works everywhere: what you add on your phone is in your Persona on the web a moment later.
