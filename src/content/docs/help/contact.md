@@ -5,10 +5,8 @@ sidebar:
   order: 4
 ---
 
-:::note
-Support contact details will be published here before launch. Until then, use the contact details on
-[timelapr.com](https://timelapr.com).
-:::
+Email **support@timelapr.com**, or use **Ask for help** on [timelapr.com/help](https://timelapr.com/help) (it also
+answers common questions). We reply by email.
 
 When you write to us, please include:
 
