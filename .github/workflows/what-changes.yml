@@ -32,12 +32,13 @@ jobs:
         run: |
           auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${auth}" fetch --no-tags --depth=1 origin "$BASE_SHA"
+      # The checkout is the pull request's merge commit (base + this change), so the diff from the base commit to HEAD
+      # is exactly what the merge adds. The comment is still filed under the head commit (what the check looks for).
       - name: Summarise the change
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
           BASE_REF: ${{ github.event.pull_request.base.ref }}
-        run: bash .github/scripts/what-changes.sh "$BASE_SHA" "$HEAD_SHA" "$BASE_REF" > "$RUNNER_TEMP/what-changes.md"
+        run: bash .github/scripts/what-changes.sh "$BASE_SHA" HEAD "$BASE_REF" > "$RUNNER_TEMP/what-changes.md"
       - name: Post or refresh the comment
         env:
           GH_TOKEN: ${{ github.token }}
