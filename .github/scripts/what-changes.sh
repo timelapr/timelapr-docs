@@ -27,5 +27,5 @@ if [ -n "$rows" ]; then
 fi
 list "Site configuration" 'astro.config.mjs' 'package.json' 'pnpm-lock.yaml' 'tsconfig.json' 'public/*' 'src/*' ':!src/content/docs/*'
 list "Workflows" '.github/*'
-list "Repository docs" '*.md' ':!src/content/docs/*'
+list "Repository docs" '*.md' ':!src/content/docs/*' ':!.github/*'
 echo "_$(count) file(s) changed. Every pull request builds the site; the build must pass before the label is worth adding._"
