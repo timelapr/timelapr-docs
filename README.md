@@ -30,3 +30,10 @@ publishes it (`.github/workflows/deploy.yml`, GitHub Pages).
 
 © Timelapr. All rights reserved. The text and images in this repository are documentation of the Timelapr
 product and may not be reused outside it without permission.
+
+## Approval before merging (founder decision 2026-12-01)
+
+Every pull request gets a **What this changes** comment: the pages added, changed or removed with their public
+addresses, then site configuration and workflows. The build must pass. After reading it, add the label
+**`plan-approved`**; the required check **plan approved** passes only with that label, a new push removes it, and the
+merge then publishes to support.timelapr.com. Agents summarise the comment and never add the label.

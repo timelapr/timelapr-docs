@@ -1,0 +1,47 @@
+name: What this changes
+
+# Posts one comment on every pull request, refreshed on each push, that says in plain words what the merge changes
+# (founder decision 2026-12-01: the plan to read before approving). No credentials, well under a minute.
+# The "plan approved" check (approval.yml) needs this comment for the commit being merged.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: what-changes-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  summary:
+    name: what this changes
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Fetch the base commit (one commit, for the diff)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: git fetch --no-tags --depth=1 origin "$BASE_SHA"
+      - name: Summarise the change
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+        run: bash .github/scripts/what-changes.sh "$BASE_SHA" "$HEAD_SHA" "$BASE_REF" > "$RUNNER_TEMP/what-changes.md"
+      - name: Post or refresh the comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          cat "$RUNNER_TEMP/what-changes.md" >> "$GITHUB_STEP_SUMMARY"
+          bash .github/scripts/pr-comment.sh what-changes "$HEAD_SHA" "$RUNNER_TEMP/what-changes.md" \
+            || echo "::warning::The comment could not be posted (a read-only token, for example a Dependabot pull request). The summary is in this job's summary instead."
