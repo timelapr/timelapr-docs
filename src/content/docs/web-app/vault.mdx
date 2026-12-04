@@ -1,6 +1,6 @@
 ---
 title: Vault
-description: Passwords, cards, passkey records, secure notes and documents behind one lock, opened with Face ID, Touch ID, your fingerprint or a vault password.
+description: Passwords, cards, passkey records, secure notes and documents behind one lock, opened with your sign-in passkey (Face ID, Touch ID, Windows Hello), a PIN for the browser, or your vault password.
 sidebar:
   order: 5
 ---
@@ -38,20 +38,44 @@ The **Vault** is separate from your Persona and works differently. Its tabs are 
 The Vault locks after 10 minutes without activity, when you leave the page, when you choose **Lock now**, and when you
 sign out. **Your vault is locked** offers the ways to open it:
 
-- On the device you set up for biometrics, the main button is **Unlock with Touch ID** (or Face ID, Windows Hello or
-  your fingerprint, whichever the device has), and it asks only for this device's own check.
-- On any other device, for example a Windows laptop when only your Mac has Touch ID set up, it starts with your
-  **vault password**.
+- On a **trusted device** (below), the main button is **Unlock with Touch ID** (or Face ID, Windows Hello or your
+  fingerprint), or a box for **your 6-digit PIN for this browser**.
+- On any other device, for example a new Windows laptop, it starts with your **vault password** and asks how to open
+  it next time on this device (see [Trust this device](#trust-this-device)).
 - **Use my vault password instead** and **Use my recovery key instead** are always there.
 - **Use my phone or another device** asks for a passkey on your phone or a security key: the browser shows a code to
-  scan with your phone. It works when the phone has your vault passkey, for example an iPhone that shares passwords
-  with the Mac where you set it up.
+  scan with your phone. It works when the phone has your Timelapr passkey, for example an iPhone that shares passwords
+  with your Mac.
 
 A wrong password shakes the field and says so; nothing is counted against you.
 
 **When it asks by itself:** Face ID, Touch ID or your fingerprint starts by itself once per visit, when you come to the
 Vault from another page. Moving between the Vault's tabs, or after it has locked, it waits until you choose
 **Unlock vault** or the unlock button, so it never keeps asking.
+
+### Trust this device
+
+The first time you open the Vault in a browser, under your vault password it asks **Next time on this device, open it
+with**:
+
+- **Touch ID** (or Windows Hello, Face ID, fingerprint), **with the passkey you sign in with**: one passkey signs you in
+  and opens the Vault. If this device has no Timelapr passkey yet, the option reads **add a passkey for this device**:
+  you sign in once more with an emailed code first (see [Ways to sign in](/getting-started/ways-to-sign-in/#passkey)).
+- **A 6-digit PIN for this browser**: type it twice. PINs like 000000 or 123456 are refused. It works in this browser
+  only; five wrong PINs remove it, and your vault password always works.
+- **My vault password, every time**: for a shared computer. The browser remembers this choice.
+
+Then choose **Unlock**. Without Touch ID, Face ID, Windows Hello or a fingerprint, the PIN is chosen for you.
+
+**When your passkey cannot open the Vault in this browser.** Some passkeys sign you in but cannot open the Vault: on
+Windows, Windows Hello can only on recent Windows 11 updates, and not reliably in every browser yet. The Vault then
+stays locked, says so, and switches to the PIN with your password still typed: set a PIN and choose **Unlock**.
+
+A wrong PIN says how many tries are left. After the vault password is changed, an older PIN no longer works: open
+the Vault with your password and set a new one.
+
+You can also set, change or remove the PIN in the Vault's **Settings** under **A PIN for this browser**, which lists
+every browser that keeps one (this one is marked **(this browser)**). Up to 10 browsers.
 
 ### Open it with your passkey
 
@@ -69,8 +93,9 @@ The Vault still locks and asks to be unlocked as before; it simply uses the same
 3. Your device asks for your Timelapr passkey. No new passkey is made. It then appears as **Passkey on Mac** (or
    your device) under **Devices that can unlock your vault**.
 
-4. No passkey for Timelapr on this device yet? Choose **Add a passkey for this device**: it signs you in and opens the
-   Vault from then on.
+4. No passkey for Timelapr on this device yet? Choose **Add a passkey for this device**: you sign in once more with
+   an emailed code, then the new passkey signs you in and opens the Vault from then on. If the passkey cannot open the
+   Vault in this browser, the message says so: set a PIN for this browser instead, just below.
 
 </Steps>
 

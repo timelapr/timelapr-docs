@@ -17,7 +17,13 @@ for 10 minutes and for one sign-in only. A notice is emailed whenever a new devi
 A passkey is a sign-in stored on your device and unlocked with Face ID, Touch ID, Windows Hello, your fingerprint
 or your device PIN. Nothing to type, nothing to guess, and it only works on the real Timelapr site.
 
-- Add one in **Settings → Security → Passkeys → Add a passkey**, and give it a name such as "Work laptop".
+- Add one in **Settings → Security → Passkeys → Add a passkey**, and give it a name such as "Work laptop". After you
+  sign in with an emailed code on a computer with Touch ID or Windows Hello, the home page also offers **Trust this
+  device?**.
+- **Adding a passkey asks you to sign in once more**, unless you signed in or confirmed with a passkey in the last 5
+  minutes: **Sign in again to add a passkey** emails you a code (or lets you use a passkey you already have). The code
+  allows adding that one passkey within 5 minutes, nothing else. Timelapr then emails you that a passkey was added; if
+  it was not you, remove it in **Settings → Security** and contact us.
 - The same passkey also opens your [Vault](/web-app/vault/#open-it-with-your-passkey): there is no second passkey
   to keep.
 - To sign in, choose **Sign in with a passkey** on the sign-in page. On Windows it says **Sign in with Windows Hello**,
