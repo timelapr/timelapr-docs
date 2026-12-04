@@ -18,6 +18,8 @@ A passkey is a sign-in stored on your device and unlocked with Face ID, Touch ID
 or your device PIN. Nothing to type, nothing to guess, and it only works on the real Timelapr site.
 
 - Add one in **Settings → Security → Passkeys → Add a passkey**, and give it a name such as "Work laptop".
+- The same passkey also opens your [Vault](/web-app/vault/#open-it-with-your-passkey): there is no second passkey
+  to keep.
 - To sign in, choose **Sign in with a passkey** on the sign-in page. On Windows it says **Sign in with Windows Hello**,
   and on a Mac **Sign in with Touch ID**; a passkey on your phone or a security key works from the same button.
 - Windows offers only "iPhone, iPad or Android device" or "Security key" until Windows Hello is set up: in Windows,
