@@ -75,6 +75,13 @@ It expired (14 days), was withdrawn, or has already been answered. Ask the busin
 Open the Vault with **Use my recovery key instead**, then change the password in the Vault's settings. Without the
 password and the recovery key the Vault cannot be opened by anyone, including Timelapr.
 
+### Windows offers only a phone or a security key
+
+Windows Hello is not set up on that computer. In Windows, open **Settings**, then **Accounts**, then **Sign-in
+options**, set up a **PIN (Windows Hello)** (and your fingerprint or face if the computer has them), then reload the
+page. For the Vault, also turn Windows Hello on for that computer in the Vault's settings; until then the Vault starts
+with your vault password.
+
 ### Face ID, Touch ID or my fingerprint is not offered
 
 Biometric unlock is set up per device: open the Vault with your password on that device and turn it on under

@@ -38,11 +38,14 @@ The **Vault** is separate from your Persona and works differently. Its tabs are 
 The Vault locks after 10 minutes without activity, when you leave the page, when you choose **Lock now**, and when you
 sign out. **Your vault is locked** offers the ways to open it:
 
-- On a device you have set up for biometrics, the main button is **Unlock with Face ID** (or Touch ID, or your
-  fingerprint, whichever the device has). Only if that fails or is cancelled does Timelapr offer **Use my vault
-  password instead**.
-- Otherwise type your **vault password** and choose **Unlock**.
-- **Use my recovery key instead** is always there.
+- On the device you set up for biometrics, the main button is **Unlock with Touch ID** (or Face ID, Windows Hello or
+  your fingerprint, whichever the device has), and it asks only for this device's own check.
+- On any other device, for example a Windows laptop when only your Mac has Touch ID set up, it starts with your
+  **vault password**.
+- **Use my vault password instead** and **Use my recovery key instead** are always there.
+- **Use my phone or another device** asks for a passkey on your phone or a security key: the browser shows a code to
+  scan with your phone. It works when the phone has your vault passkey, for example an iPhone that shares passwords
+  with the Mac where you set it up.
 
 A wrong password shakes the field and says so; nothing is counted against you.
 
@@ -65,7 +68,10 @@ Vault from another page. Moving between the Vault's tabs, or after it has locked
 </Steps>
 
 "This device has no Face ID, Touch ID or fingerprint the browser can use" means this browser or device cannot do
-it; the password still works.
+it; the password still works. On Windows it usually means Windows Hello is not set up: in Windows, open **Settings**,
+then **Accounts**, then **Sign-in options**, set up a **PIN (Windows Hello)** (and your fingerprint or face if the
+computer has them), then reload the page. Each device is set up on its own: turning it on for your Mac does not turn
+it on for your Windows laptop.
 
 Up to 10 devices can be set up. Remove one from the same list; "That device can no longer open your vault with
 biometrics" confirms it. Your vault password and recovery key keep working everywhere.
