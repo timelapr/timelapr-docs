@@ -39,6 +39,12 @@ It was deleted, possibly on another device. Go back to the list.
 Only PDF, PNG and JPEG up to 25 MB and 50 pages. A password-protected or encrypted PDF cannot be used: ask the sender
 for an unprotected copy.
 
+### A two-finger swipe opened Notification Centre
+
+On a Mac, a two-finger swipe that starts at the very right edge of the trackpad opens Notification Centre. That is the
+Mac's own gesture, and no website can stop it. Start the swipe nearer the middle of the trackpad, or turn the gesture
+off in System Settings, Trackpad, More Gestures.
+
 ## Forms
 
 ### "Timelapr could not find any fields to fill in this document"
@@ -78,6 +84,24 @@ some older browsers only the password works.
 ### "That device can no longer open your vault with biometrics"
 
 You removed the device, or it reached the limit of 10 devices. Turn it on again from that device.
+
+### The Vault keeps asking me to unlock
+
+It asks by itself once per visit. After that, or after it locks (10 minutes without activity, leaving the page, or
+**Lock now**), it waits until you choose **Unlock vault**.
+
+## Browser extension
+
+### No Timelapr menu appears under a sign-in field
+
+The menu shows only when **Allow on all websites** is on (bottom of the popup), and only on sites with a saved login.
+Open your Vault in the popup once on this browser so the extension learns which sites those are, then reload the page.
+If you chose **Not now** on that page, reload it.
+
+### A card did not fill
+
+Some shops put the card fields inside their payment provider's own box, which no extension can reach. Copy the number
+from **Browse your Vault** and paste it.
 
 ## Timelapr Teams
 

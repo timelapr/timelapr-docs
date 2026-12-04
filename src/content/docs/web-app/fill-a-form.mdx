@@ -2,13 +2,14 @@
 title: Fill a form
 description: Upload a PDF or a photo of a form. Timelapr fills in what it can, highlights what needs you, and you download the filled PDF.
 sidebar:
-  order: 4
+  order: 3
 ---
 
 import { Steps } from '@astrojs/starlight/components'
 
-Timelapr fills a form from your Persona in one pass. It fills in what it can, highlights the answers you should look
-at, and lets you download the filled form straight away. Downloading counts as your approval of the answers filled in.
+Timelapr fills a form from your Persona in one pass. It fills in what it can, asks you only what it could not answer,
+highlights the answers worth a look, and lets you download the filled form straight away. Downloading counts as your
+approval of the answers filled in.
 
 ## What kinds of form work
 
@@ -24,31 +25,45 @@ Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
 
 <Steps>
 
-1. Open **Fill a form** and choose **Upload a form**, then the file.
+1. Open **Fill**, choose **Upload a form**, then the file, and **Upload and read this form**.
 
-2. Decide whether to tick **Use AI assistance for this form**. Without it, Timelapr matches fields by rules only.
-   With it, fields the rules cannot place are described to an AI service, which only ever sees field labels and
-   never your details. The box starts ticked if you allowed AI assistance in Settings.
+2. The first time, Timelapr asks **Use AI to understand your forms?** With AI, Timelapr reads what each field asks for
+   and fills it from your Persona. Only the form's wording (labels, headings, field types) is sent, to Claude run by
+   Amazon Web Services in Australia, with anything that looks like a personal detail removed first. Your Persona
+   details are never sent: Timelapr fills them in itself. Choose **Yes, use AI** or **No, built-in rules only**.
+   Timelapr asks once; change it any time in Settings.
 
-3. Choose **Upload**. Timelapr reads the form; this usually takes under a minute.
+3. Timelapr reads the whole form first, as a list of questions: which boxes belong to one Yes/No or choice
+   question, which rows of a table are "address 1, address 2", and which questions only apply if an earlier answer
+   was Yes. It then answers each question from your Persona. This usually takes under a minute.
 
-4. **Your form is filled in.** The page opens on **Needs you**: required answers that are still missing, answers to
-   fix, anything that is yours to complete (a declaration to tick, a signature), and filled answers worth a look
-   (matched with AI help, read from a scan, highly sensitive, about someone else, or where Timelapr was unsure). Everything else sits under **Filled from your Persona**; choose **Show
-   these** to see it. For any field you can:
-   - leave it, when it is right (**This looks right** marks it checked, if you want to keep track);
+4. **Your form is filled in.** At the top, **Download your filled form** tells you what is left before you can
+   download. Below it, **Before you send it** groups what needs you:
+   - **Answer before you download**: required answers that are still missing or need fixing;
+   - **Sign or complete yourself**: signatures and declarations, always left for you;
+   - **Look over on the form**: answers worth a look (highly sensitive, about someone else, read from a scan, or
+     where Timelapr was unsure);
+   - **Add to your Persona to fill more next time**: details your Persona does not hold yet;
+   - **Attach with your application**: documents the form asks you to attach.
+
+5. **Questions Timelapr could not answer** lists, page by page, the questions your Persona has no answer for. Answer
+   what applies to you and leave the rest. Each answer goes into the form, and you can tick **Save this to my vault**
+   to keep it in your Persona, so the next form that asks the same question is filled for you. Timelapr never ticks
+   Yes or No without something in your Persona that says so (see
+   [Nothing else in this period](/web-app/persona/#nothing-else-in-this-period)).
+
+6. **Change an answer** shows every answer (**Show all answers**). For any field you can:
+   - leave it when it is right (**This looks right** marks it checked);
    - choose **Where should this answer come from?** to pick a different Persona detail;
-   - **Type your answer** yourself. Tick **Also save to my Persona** to keep a typed answer for next time;
+   - type your own answer;
    - clear it, when the form should stay blank there.
 
-   Only a missing required answer or an invalid one stops the download. Signatures and declarations are always left
-   for you.
+   **Next field to fix** jumps to the next one that needs you. Only a missing required answer or an invalid one stops
+   the download.
 
-5. If the form asks for attachments, **This form asks for documents to be attached** lists where, and you can pick a
-   document from your Persona for each.
-
-6. Choose **Fill and download**. Timelapr writes the PDF, removes any scripts the original contained, and the file
-   downloads by itself as soon as it is ready. The page keeps a **Download filled form** button for later.
+7. Choose **Fill and download**. Timelapr writes the PDF, keeping each form's own font size, removes any scripts the
+   original contained, and the file downloads by itself as soon as it is ready. Downloading counts as your approval
+   of every answer filled in. The page keeps a **Download filled form** button for later.
 
    The file is named after your upload with a `_filled_` suffix and the date and time, for example
    `tenancy-application_filled_20261130_1045.pdf` (the time is in your profile's time zone).
@@ -65,7 +80,7 @@ finished PDF for 90 days. After that they are deleted; your Persona keeps anythi
 
 ## Your plan
 
-**Completed forms used** on the fill page shows what your plan allows. Solo Free includes 2 completed forms in
+**Completed forms used** on the Fill page shows what your plan allows. Solo Free includes 2 completed forms in
 total; Solo Plus 20 a month; and you can buy 5 extra at any time. A form counts when you generate it, not when you
 upload it. If something goes wrong while reading a form, nothing is used from your plan.
 

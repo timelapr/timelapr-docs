@@ -1,21 +1,27 @@
 ---
-title: Documents
-description: Keep passports, licences and certificates with your details; attach them where forms ask.
+title: Documents in the Vault
+description: Passports, licences and certificates in the Documents tab of your Vault, with page previews; attach them where forms ask.
 sidebar:
-  order: 3
+  order: 6
 ---
 
 import { Steps } from '@astrojs/starlight/components'
 
-**Documents** stores the files that go with your details: passports, licences, certificates and transcripts.
+**Documents** stores the files that go with your details: passports, licences, certificates and transcripts. It is a
+tab of the [Vault](/web-app/vault/): open **Vault**, unlock it, then choose **Documents**. (A link to the old
+Documents page still lands here.)
+
+The Vault's lock keeps your documents off the screen. They are encrypted on Timelapr's servers, not with your vault
+password, so Timelapr can still read a passport or licence when you fill a form. If you have not set up a Vault yet,
+the tab shows your documents with a note on setting one up.
 
 ## Add a document
 
 <Steps>
 
-1. Choose **Add a document**.
+1. In **Vault**, open **Documents** and choose **Upload a document**.
 
-2. Pick the **Type of document**: passport, driver licence, national identity document, certificate or other.
+2. Pick the **Type of document**: passport, driver's licence, national identity card, certificate or other document.
 
 3. Give it a name if you like (for example "Passport 2024"). The name is kept encrypted with the file.
 
@@ -27,20 +33,26 @@ import { Steps } from '@astrojs/starlight/components'
 
 A password-protected PDF cannot be used: ask whoever sent it for an unprotected copy.
 
+## Look inside a document
+
+Hover over a document (or focus it with the keyboard) to see a small preview of its first page. Choose it to open the
+viewer: **Previous page** and **Next page** (or the arrow keys) move through a document of several pages, and
+**Download** is always there. Pages are drawn in your browser from a one-time link and are not kept after you close
+the tab.
+
 ## What happens to a document
 
-- It is encrypted before it is stored, and only you can open it.
+- It is encrypted before it is stored.
 - Timelapr can read the details on it (a passport number, an expiry date) into your Persona. Every detail read this
   way is marked as read from a document until you confirm it.
-- When a form asks for an attachment, the fill page shows **Where the form asks for documents** and lets you choose
-  one from here.
+- When a form asks for an attachment, the fill page lists where, and lets you choose one from here.
 - Expiry dates feed the **Upcoming expiries** list on Home, and a notification 30 days before, 7 days before and on
   the day.
 
 ## Download or delete
 
 Open a document and choose **Download**. Downloads use a one-time link that works for 60 seconds, so a link copied
-elsewhere is useless. **Delete this document?** asks you to confirm, then removes the file.
+elsewhere is useless. **Delete document** asks you to confirm, then removes the file.
 
 ## Storage
 

@@ -1,46 +1,96 @@
 ---
 title: Persona
-description: "Your details, kept once and reused in every form: how to add, edit, confirm and search them."
+description: "Your details as your life from birth to today, kept once and reused in every form: chapters, gaps, hidden values, history and search."
 sidebar:
   order: 2
 ---
 
 import { Steps } from '@astrojs/starlight/components'
 
-Your **Persona** holds the details forms ask for. Each detail is kept once, with its history, and every form you fill
-draws on it.
+Your **Persona** holds the details forms ask for, told as your life from the day you were born to today. Each detail
+is kept once, with its history, and every form you fill draws on it.
+
+## Your life, chapter by chapter
+
+The top of **Persona** is a ring of chapters. The one in front is open; the others wait their turn.
+
+| Chapter | Holds |
+|---|---|
+| **Born** | Your date and place of birth. |
+| **Names** | Your name today and every name you have been known by. |
+| **Learning** | Schools, courses and qualifications, in order. |
+| **Work** | Employers and roles, with the gaps forms ask about. |
+| **Relationships** | Your partner and your children. |
+| **Parents and siblings** | Your parents, brothers and sisters. |
+| **Travel** | Countries you have stayed in: holidays, visits, time away. |
+| **Homes** | Every address you have lived at, from birth to today. |
+| **Citizenship and documents** | Citizenships, visas and identity documents. |
+
+Turn the ring with the arrows, by dragging it, by choosing a card at the side, with the arrow keys, or with a sideways
+two-finger swipe on a trackpad or touch screen. While the pointer is over the ring, a sideways swipe turns it and
+never sends the browser back a page. (On a Mac, a swipe that starts at the very right edge of the trackpad opens
+Notification Centre: that is the Mac's own gesture.)
+
+Each open chapter shows a timeline of what you have added, and any **gaps**: periods with nothing recorded. A gap is
+not a "No": forms that ask "any other address in the last 10 years?" stay open until you either add what is missing or
+say there was nothing.
+
+### "Nothing else in this period"
+
+Some chapters let you state that there is nothing more to add, for example **No other names, ever**, **I was not
+working then**, **No travel in this period** or **I lived nowhere else then**. Timelapr answers "No" on a form only when
+you have said so like this; it never guesses a No from a missing record. **What you have said** lists your statements,
+and each one can be taken back.
 
 ## What you can keep
 
 | Record | Holds |
 |---|---|
-| **Personal details** | Title, given, middle and family names, preferred and previous names, date and place of birth, nationality, gender, marital status. There is only one of these. |
+| **Personal details** | Title, given, middle and family names, date and place of birth, nationality, gender, marital status, mother tongue and languages. There is only one of these. |
 | **Contact details** | Email addresses and phone numbers. |
 | **Addresses** | Residential, mailing and previous addresses, each with the dates you lived there. |
-| **Identity documents** | Passport, driver licence and national identity document numbers, with expiry dates. Numbers are hidden until you reveal them. |
+| **Other names** | Previous names, names at birth and other names you have used. |
+| **Identity documents** | Passport, driver licence and national identity document numbers, with expiry dates. |
+| **Citizenship and visas** | Citizenships, visas and their dates. |
+| **Travel** | Trips and stays overseas, with dates. |
 | **Education** | Institutions, qualifications and study dates. |
 | **Employment** | Current and previous employers and roles. You can import jobs from LinkedIn. |
-| **Household members** | Partners, children and other people in your household. |
-| **Emergency contacts** | Someone to call in an emergency. |
+| **Family members** | Your partner, children, parents and siblings, with the kind of relationship and whether they live with you. |
+| **Emergency contacts and representatives** | Someone to call in an emergency, or who acts for you. |
 | **Additional information** | Anything else you fill in often, such as a membership number, with your own label. |
 
-Household members and emergency contacts are information about someone else. Timelapr marks them as such, and asks
-you to confirm before they are shared with a business.
+Family members and emergency contacts are information about someone else. Timelapr marks them as such, and asks you
+to confirm before they are shared with a business.
+
+**Everything, by kind** below the ring lists every record by type. It starts closed: choose **Show** to open it.
+
+## Kept off the screen until you ask
+
+So nobody can read your details over your shoulder, Persona hides personal values while the page is open: addresses,
+other people's names, your date of birth and every detail marked sensitive show as dots. Choose one to see it; it
+hides again after 30 seconds. Lists name records without the personal part: an address shows as its nickname or
+"Home address", a family member as the relationship, contact details as "Contact details".
+
+**Highly sensitive** details (such as passport and licence numbers) go one step further: **Reveal** asks you to
+confirm it is you (passkey or a fresh email code), shows the value for a short time and records the reveal. They are
+never shared with a business unless you confirm each one separately.
 
 ## Add a record
 
 <Steps>
 
-1. Open **Persona** and choose the kind of record (for example **Add an address**).
+1. Open **Persona**, then choose **Add** in a chapter, or open **Everything, by kind** and choose the kind of record
+   (for example **Add an address**).
 
-2. Fill in the fields. Dates are typed day first (DD/MM/YYYY); countries and phone numbers are checked as you type.
+2. Fill in the fields. Dates are typed day first (DD/MM/YYYY). Countries and states are searchable lists: type a few
+   letters and pick one (the state list opens once the country is chosen). Phone numbers are checked as you type.
 
 3. Choose **Save**. Timelapr says "Your details are saved" and shows the record.
 
 </Steps>
 
-The **Quick start** card at the top asks for the handful of details most forms need and creates the right records
-for you.
+On an empty Persona, **Start with the basics** asks for the handful of details most forms need and creates the right
+records for you.
 
 ## Edit a detail, and its history
 
@@ -51,13 +101,6 @@ received from a sharing request). Forms always use the current value.
 A detail that Timelapr read from a document or a form is shown as such until you have looked at it. Choose
 **Mark as confirmed by you** once it is right. Nothing in Timelapr is ever labelled "verified": the app records that
 *you* confirmed it, and that is what a business sees.
-
-## Sensitive and highly sensitive details
-
-Each detail has a sensitivity. **Sensitive** and **highly sensitive** details (such as passport and licence numbers)
-are hidden in lists and shown only when you choose **Reveal**, which asks you to confirm it is you (passkey or a fresh
-email code), shows the value for a short time and records the reveal. Highly sensitive details are never shared with
-a business unless you confirm each one separately.
 
 ## Search
 

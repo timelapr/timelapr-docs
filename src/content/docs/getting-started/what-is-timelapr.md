@@ -13,11 +13,11 @@ when you say so. You enter a detail once and use it everywhere.
 | Part | What it holds or does |
 |---|---|
 | **Home** | Your overview: how complete your Persona is, documents about to expire, and the health of your saved passwords. |
-| **Persona** | Your details: names, date of birth, contact details, addresses with dates, identity documents, education, employment, household members and emergency contacts. |
-| **Documents** | Passports, licences, certificates and transcripts, stored with your Persona. |
-| **Fill a form** | Upload a PDF form or a photo of one. Timelapr fills it from your Persona, highlights the answers you should check, and you download the filled PDF. |
+| **Persona** | Your details as your life from birth to today: names, contact details, homes with dates, identity documents, education, work, family, travel and emergency contacts. Personal values stay hidden until you choose them. |
+| **Fill** | Upload a PDF form or a photo of one. Timelapr fills it from your Persona, asks only what it could not answer, and you download the filled PDF. |
 | **Sharing** | What you have shared with businesses, for how long, who has looked at it, and the forms a business has prepared for your approval. |
-| **Vault** | Your website logins, payment cards, passkey records and secure notes, locked with a vault password only you know, and opened with Face ID, Touch ID or your fingerprint on devices you set up. |
+| **Vault** | Your website logins, payment cards, passkey records, secure notes and documents (passports, licences, certificates), behind a vault password only you know, and opened with Face ID, Touch ID or your fingerprint on devices you set up. |
+| **Browser extension** | Fills sign-ins, cards and forms on websites after Touch ID, Windows Hello or your PIN. See [Use the browser extension](/browser-extension/use-the-extension/). |
 | **Settings** | Your profile, sign-in methods, signed-in devices, recovery codes, privacy choices and your plan. |
 
 ## Who it is for

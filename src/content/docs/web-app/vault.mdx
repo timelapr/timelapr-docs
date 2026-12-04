@@ -1,15 +1,20 @@
 ---
 title: Vault
-description: Passwords, cards, passkey records and secure notes, encrypted on your device and opened with Face ID, Touch ID, your fingerprint or a vault password.
+description: Passwords, cards, passkey records, secure notes and documents behind one lock, opened with Face ID, Touch ID, your fingerprint or a vault password.
 sidebar:
-  order: 6
+  order: 5
 ---
 
 import { Steps } from '@astrojs/starlight/components'
 
-The **Vault** is separate from your Persona and works differently: everything in it is encrypted on your device
-with a key made from your vault password, and Timelapr's servers only ever store the encrypted result. Nobody at
-Timelapr can open it, and a business never sees it.
+The **Vault** is separate from your Persona and works differently. Its tabs are **Passwords**, **Cards**,
+**Passkeys**, **Notes**, **Documents** and **Settings**, and every tab opens only after you unlock it.
+
+- Passwords, cards, passkey records and notes are encrypted on your device with a key made from your vault password;
+  Timelapr's servers only ever store the encrypted result. Nobody at Timelapr can open them, and a business never sees
+  them.
+- [Documents](/web-app/documents/) are encrypted on Timelapr's servers instead, so Timelapr can read them when you fill
+  a form. The Vault's lock keeps them off the screen until you open it.
 
 ## Set up your Vault
 
@@ -30,7 +35,8 @@ Timelapr can open it, and a business never sees it.
 
 ## Open your Vault
 
-The Vault locks when you leave it or sign out. **Your vault is locked** offers the ways to open it:
+The Vault locks after 10 minutes without activity, when you leave the page, when you choose **Lock now**, and when you
+sign out. **Your vault is locked** offers the ways to open it:
 
 - On a device you have set up for biometrics, the main button is **Unlock with Face ID** (or Touch ID, or your
   fingerprint, whichever the device has). Only if that fails or is cancelled does Timelapr offer **Use my vault
@@ -39,6 +45,10 @@ The Vault locks when you leave it or sign out. **Your vault is locked** offers t
 - **Use my recovery key instead** is always there.
 
 A wrong password shakes the field and says so; nothing is counted against you.
+
+**When it asks by itself:** Face ID, Touch ID or your fingerprint starts by itself once per visit, when you come to the
+Vault from another page. Moving between the Vault's tabs, or after it has locked, it waits until you choose
+**Unlock vault** or the unlock button, so it never keeps asking.
 
 ### Open it with your face or fingerprint
 
@@ -71,13 +81,25 @@ biometrics" confirms it. Your vault password and recovery key keep working every
 - **Auto login with a passkey**: a note on an item that you sign in to that site with a passkey, so you remember not
   to look for a password.
 
-Filling passwords into websites automatically is not built. The browser extension (not in the Chrome Web Store yet) can unlock your Vault and copy a login for the site you are on: see [Use the browser extension](/browser-extension/use-the-extension/).
+The browser extension (not in the Chrome Web Store yet) fills a saved login into a website's sign-in form after
+Touch ID, Windows Hello or your PIN, and never submits the form for you: see
+[Use the browser extension](/browser-extension/use-the-extension/).
 
 ## Cards
 
-Add a card once: the name on the card, the number, expiry, the security code and an optional name such as
-"Everyday card". A saved card is read only, because its details never change. When a card expires it moves to
-**Archived** by itself, where you can look it up or **Delete permanently**.
+Each card looks like the card in your wallet: the number shows as its last four digits.
+
+- **Add a card**: the name on the card, the number, expiry, the security code, an optional name such as "Everyday
+  card", and a **Card colour** so it looks like the physical card you hold. The colour can be changed later.
+- **Show details** shows the full number and expiry on the card; **Hide details** hides them again.
+- The security code is on the back. **Turn over** flips the card, and so does a sideways two-finger swipe on a
+  trackpad or touch screen over the card (it never sends the browser back a page).
+- **Copy number** and **Copy CVV** copy without showing.
+- A saved card is read only, because its details never change. When a card expires it moves to **Archived** by
+  itself, where you can look it up or **Delete permanently**.
+
+The browser extension can fill a card into a shop's payment form: see
+[Use the browser extension](/browser-extension/use-the-extension/#fill-on-the-page).
 
 ## Passkeys
 
@@ -88,6 +110,10 @@ Your passkeys stay where you made them (your phone, laptop or security key); the
 
 Private text such as membership numbers, Wi-Fi details, backup codes or instructions. Give each a title; the text
 is unreadable while the Vault is closed. Archive a note you no longer need, or delete it for good.
+
+## Documents
+
+Your passports, licences and certificates are the **Documents** tab of the Vault. See [Documents](/web-app/documents/).
 
 ## Settings
 
