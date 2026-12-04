@@ -20,6 +20,7 @@ you want occasional news by email.
 | **Passkeys** | Add a passkey, rename it (for example "Work laptop") or remove it. Removing asks you to confirm it is you. |
 | **Text message codes** | Add an Australian mobile number; Timelapr texts a code to confirm it is yours. Afterwards you can sign in with a texted code where available. Removing the number stops text codes; email codes and passkeys keep working. |
 | **Google** | Connect or disconnect a Google account. Disconnecting stops Google sign-in for this account only. |
+| **Apple** | Connect or disconnect your Apple Account. Disconnecting stops Sign in with Apple for this account and asks Apple to end Timelapr's access. |
 | **Signed-in devices** | Where you are signed in, with **This device** marked. Sign out one device, or **Sign out of all other devices**. |
 | **Recovery codes** | Generate 10 single-use codes. **Save these codes now**: they are shown once. Generating a new set replaces the old one. |
 | **Autofill activity** | What the browser extension filled, once you have one connected. |

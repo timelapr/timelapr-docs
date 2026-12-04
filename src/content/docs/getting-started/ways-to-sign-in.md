@@ -1,6 +1,6 @@
 ---
 title: Ways to sign in
-description: "Email codes, passkeys, Google, text message codes, and what \"Confirm it is you\" means."
+description: "Email codes, passkeys, Apple, Google, text message codes, and what \"Confirm it is you\" means."
 sidebar:
   order: 3
 ---
@@ -32,6 +32,20 @@ or your device PIN. Nothing to type, nothing to guess, and it only works on the 
   open **Settings**, then **Accounts**, then **Sign-in options**, and set up a **PIN (Windows Hello)**.
 - Once you have a passkey, a session that signed in with an email code only cannot see your highly sensitive
   details, approve sharing or connect a device until you confirm with the passkey.
+
+## Apple
+
+Choose **Sign in with Apple** on the sign-in page (**Sign up with Apple** when you create an account), or connect your
+Apple Account to an existing Timelapr account in **Settings → Security → Apple**.
+
+- Timelapr asks Apple only for your email address, not your name. If you choose **Hide My Email**, Apple gives
+  Timelapr a private relay address that forwards to you; Timelapr's emails (sign-in codes, notices) reach you through
+  it.
+- An Apple Account whose email address already belongs to a Timelapr account is never joined to it by itself: sign in
+  the usual way first, then connect Apple in Settings. This keeps your account safe.
+- Disconnecting Apple in Settings, or deleting your Timelapr account, also asks Apple to end Timelapr's access. Email
+  codes and passkeys keep working after you disconnect.
+- Sign in with Apple is not switched on everywhere yet; the button only appears when it is available.
 
 ## Google
 
