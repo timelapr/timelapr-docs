@@ -53,19 +53,30 @@ A wrong password shakes the field and says so; nothing is counted against you.
 Vault from another page. Moving between the Vault's tabs, or after it has locked, it waits until you choose
 **Unlock vault** or the unlock button, so it never keeps asking.
 
-### Open it with your face or fingerprint
+### Open it with your passkey
+
+Your Timelapr passkey unlocks the Vault as well as signing you in: one passkey on each device, no second one to keep.
+The Vault still locks and asks to be unlocked as before; it simply uses the same passkey.
 
 <Steps>
 
 1. Open the Vault with your password on the device you want to set up.
 
 2. In the Vault's settings, under **Unlock with Face ID, Touch ID or fingerprint**, type your vault password in
-   **Vault password (to turn it on for this device)** and choose **Turn on Face ID** (or Touch ID, or fingerprint).
+   **Vault password (to turn it on for this device)** and choose **Turn on Touch ID** (or Face ID, Windows Hello, or
+   fingerprint).
 
-3. Your device asks for Face ID, Touch ID, your fingerprint or its PIN, and creates a passkey that can unlock the
-   Vault on this device only. It then appears under **Devices that can unlock your vault**.
+3. Your device asks for your Timelapr passkey. No new passkey is made. It then appears as **Passkey on Mac** (or
+   your device) under **Devices that can unlock your vault**.
+
+4. No passkey for Timelapr on this device yet? Choose **Add a passkey for this device**: it signs you in and opens the
+   Vault from then on.
 
 </Steps>
+
+A passkey that syncs (iCloud Keychain, Google Password Manager) opens the Vault on every device it syncs to, without
+setting it up again there. Windows Hello passkeys stay on one computer, so set up each Windows computer once.
+Removing a passkey in **Settings → Security** also stops it opening the Vault; your vault password still works.
 
 "This device has no Face ID, Touch ID or fingerprint the browser can use" means this browser or device cannot do
 it; the password still works. On Windows it usually means Windows Hello is not set up: in Windows, open **Settings**,
