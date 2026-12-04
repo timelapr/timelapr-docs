@@ -11,4 +11,3 @@
 ## Before merging
 
 - [ ] I read the "What this changes" comment (and the plan, where there is one) for the commit being merged.
-- [ ] I added the label `plan-approved`. A new push removes it; read again, then add it again.

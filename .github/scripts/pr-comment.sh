@@ -12,7 +12,7 @@ tag="<!-- ${marker} sha=${sha} -->"
   echo "$tag"
   cat "$body_file"
   echo
-  echo "<sub>Refreshed for commit ${sha:0:7}. Add the label <code>plan-approved</code> after reading it; a new push removes the label.</sub>"
+  echo "<sub>Refreshed for commit ${sha:0:7}. Read it, then merge on GitHub; it is refreshed on every push.</sub>"
 } > "${RUNNER_TEMP:-/tmp}/comment-${marker}.md"
 existing=$(gh api --paginate "repos/${GH_REPO}/issues/${PR_NUMBER}/comments" \
   --jq ".[] | select(.body | startswith(\"<!-- ${marker} \")) | .id" | head -n 1 || true)

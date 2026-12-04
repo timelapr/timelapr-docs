@@ -2,8 +2,8 @@ name: Build and deploy
 
 # Every pull request builds the site. A push to main builds it and publishes it to GitHub Pages
 # (support.timelapr.com). Actions are pinned by commit, as in the other Timelapr repositories.
-# A merge waits for the label plan-approved, added after reading the "What this changes" comment (the pages and
-# their public addresses): approval.yml and what-changes.yml, founder decision 2026-12-01.
+# The founder reads the "What this changes" comment (the pages and their public addresses, what-changes.yml) and
+# merges on GitHub (founder decision 2026-12-04: no label gate).
 
 on:
   pull_request:
