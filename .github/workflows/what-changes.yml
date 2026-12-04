@@ -1,8 +1,8 @@
 name: What this changes
 
 # Posts one comment on every pull request, refreshed on each push, that says in plain words what the merge changes
-# (founder decision 2026-12-01: the plan to read before approving). No credentials, well under a minute.
-# The "plan approved" check (approval.yml) needs this comment for the commit being merged.
+# (founder decision 2026-12-01: the plan to read before merging). No credentials, well under a minute.
+# The founder reads it on GitHub and merges there (founder decision 2026-12-04: no label gate).
 
 on:
   pull_request:
