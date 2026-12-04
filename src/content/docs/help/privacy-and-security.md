@@ -19,8 +19,8 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 
 ## How your details are protected
 
-- **No account password.** You sign in with a code sent to you, a passkey or Google, so there is no password to
-  steal or reuse. Sensitive actions ask you to confirm again.
+- **No account password.** You sign in with a code sent to you, a passkey, Apple or Google, so there is no password
+  to steal or reuse. Sensitive actions ask you to confirm again.
 - **Encrypted before they are stored.** Every value in your Persona is encrypted with a key that belongs to your
   Persona alone, which is itself locked by a root key kept in a separate key service. Documents and generated forms
   are encrypted the same way. The database holds unreadable text.
@@ -42,9 +42,9 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 ## Cookies and browser storage
 
 The website sets no cookies on its public pages. When you sign in it sets a sign-in cookie that page scripts cannot
-read, and a short-lived one during Google sign-in. A few conveniences stay in your browser only (your light or dark
-choice, a referral code for 30 days, the counts from your password check, which devices can open your Vault with
-biometrics). There are no advertising or analytics cookies. The privacy notice has the full list.
+read, and a short-lived one during Apple or Google sign-in. A few conveniences stay in your browser only (your light
+or dark choice, a referral code for 30 days, the counts from your password check, which devices can open your Vault
+with biometrics). There are no advertising or analytics cookies. The privacy notice has the full list.
 
 ## What you should do
 
