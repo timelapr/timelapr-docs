@@ -13,7 +13,7 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 
 | Data | You | A business you share with | Timelapr staff |
 |---|---|---|---|
-| Your Persona and documents | Yes | Only the items you approve, for the agreed period, masked in their screens and used to fill their forms | No ordinary access. Values are encrypted; the system decrypts them only to serve your own signed-in requests. |
+| Your Persona and documents | Yes (documents open after you unlock your Vault) | Only the items you approve, for the agreed period, masked in their screens and used to fill their forms | No ordinary access. Values are encrypted; the system decrypts them only to serve your own signed-in requests. |
 | Your Vault (passwords, cards, notes) | Yes | Never | Never: it is encrypted on your device, and the servers hold only the encrypted result. |
 | What you shared, when, and who looked | Yes, under Sharing | Their own record of the case | Operational records only |
 
@@ -25,11 +25,15 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
   Persona alone, which is itself locked by a root key kept in a separate key service. Documents and generated forms
   are encrypted the same way. The database holds unreadable text.
 - **The Vault is yours alone.** Its key is made from your vault password on your device. Timelapr cannot reset the
-  password, and cannot open the Vault.
+  password, and cannot open your passwords, cards or notes. The browser extension asks for Touch ID, Windows Hello or
+  your PIN every time it uses them.
+- **Nothing to read over your shoulder.** Persona hides addresses, other people's names, your date of birth and
+  sensitive details until you choose them, and hides them again after 30 seconds.
 - **Sharing is explicit.** A business sees nothing until you approve exactly what is shared, for how long and for
   what purpose, and every view, use and download is recorded for you. Stopping sharing takes effect at once.
-- **AI never sees your values.** When AI helps match a form, it receives the form's field labels and a catalogue of
-  detail *names*, never your details, and only when you allowed AI assistance.
+- **AI never sees your values.** When you allow AI, it receives the form's wording (labels, headings, field types)
+  with anything that looks like a personal detail removed first, never your Persona details. It runs as Claude on
+  Amazon Web Services in Australia.
 - **Deleting means deleting.** Deleting a record, a document, a form or your account removes the data and destroys
   its keys. Records a business keeps of what you shared stay without your name.
 - **Nothing of yours in logs or notifications.** Notifications and emails say what happened and never contain a

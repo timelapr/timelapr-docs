@@ -3,7 +3,18 @@
   --sl-color-accent-low: #0b2a6f;
   --sl-color-accent: #00e5c2;
   --sl-color-accent-high: #a6fff0;
-  --sl-font: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* system fonts only: nothing to download before the text shows */
+  --sl-font: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* founder 2026-12-04: a wider reading column, still comfortable on any screen */
+  --sl-content-width: 50rem;
+  /* slimmer side menus leave the page more room on laptops */
+  --sl-sidebar-width: 16rem;
+}
+
+@media (min-width: 90rem) {
+  :root {
+    --sl-content-width: 56rem;
+  }
 }
 
 :root[data-theme='light'] {
@@ -15,4 +26,9 @@
 /* Step lists read better with a little more air. */
 .sl-steps > li {
   padding-bottom: 0.5rem;
+}
+
+/* Home page cards: equal heights in each row. */
+.card-grid > .card {
+  height: 100%;
 }
