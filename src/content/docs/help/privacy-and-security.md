@@ -31,6 +31,11 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
   sensitive details until you choose them, and hides them again after 30 seconds.
 - **Sharing is explicit.** A business sees nothing until you approve exactly what is shared, for how long and for
   what purpose, and every view, use and download is recorded for you. Stopping sharing takes effect at once.
+- **Files you share with a business are sealed for its team.** When you approve, each document or filled form is
+  locked with the business's own key, so only its team's devices can open it; Timelapr stores it but cannot open that
+  copy. The request shows the key's fingerprint (for example `ABCD-EFGH-IJKL`), which the business can show you to
+  compare. Timelapr still prepares forms from your Persona, which it can read to serve your requests, and it can see
+  that a file was shared, when, how big and with whom, not what is in it.
 - **AI never sees your values.** When you allow AI, it receives the form's wording (labels, headings, field types)
   with anything that looks like a personal detail removed first, never your Persona details. It runs as Claude on
   Amazon Web Services in Australia.

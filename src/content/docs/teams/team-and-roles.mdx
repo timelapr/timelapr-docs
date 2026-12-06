@@ -41,6 +41,56 @@ Open a member in **Team** to change their role, suspend them (they keep nothing 
 Cases assigned to a removed member become unassigned. A workspace always keeps at least one active owner: the last
 owner cannot be removed, suspended or demoted, and cannot delete their own account while they are the last owner.
 
+## Sealed files
+
+Every file a client shares with your workspace (a passport scan, a certificate, a form they filled themselves) is
+**sealed** so that only your team's devices can open it. Timelapr stores the sealed file and passes it on, but holds
+no key that opens it. The section **Sealed files** on the **Team** page is where this is set up.
+
+### Set it up (owner, once)
+
+<Steps>
+
+1. Set up your own **Vault** first, if you have not: your key for sealed files is kept in it, so it opens with the
+   same Face ID, Touch ID, Windows Hello, PIN or vault password.
+
+2. On **Team**, under **Sealed files**, choose **Make my key**, and unlock your Vault if asked.
+
+3. Choose **Set up sealed files**. Timelapr shows the workspace's **recovery key** once. Write it down or keep it in
+   a password manager, away from this computer, tick **I have stored the recovery key somewhere safe**, and choose
+   **Done**.
+
+</Steps>
+
+Until this is done, no request can be sent to a client: **Before you send** says so.
+
+The page then shows the workspace key's **fingerprint**, for example `ABCD-EFGH-IJKL`. Your client sees the same
+fingerprint on the request. You can publish it (on your website, for example) so clients can compare.
+
+### Give your team access
+
+Owners, administrators, case managers and reviewers can open sealed files. Read-only auditors never hold a key:
+they see activity, not what clients share.
+
+<Steps>
+
+1. Each person opens **Team** and chooses **Make my key** (their own Vault keeps it). They show as **Waiting**.
+
+2. An owner or administrator who already has access chooses **Let them in**. Before that, you can ask the person to
+   read out the fingerprint shown under their key and compare it with the one in the list.
+
+</Steps>
+
+When someone leaves, is suspended, or moves to a role that cannot open shared files, their key is removed at once.
+The page then asks an owner or administrator to **Renew the key**: every sealed file moves to a new workspace key
+that only the current team holds. Copies they downloaded earlier are outside Timelapr.
+
+### If every device is lost
+
+An owner who still has the **recovery key** makes a new key on **Team** and enters the recovery key under **Lost
+every device with access?**. Timelapr keeps no copy of the recovery key and no other way in: if every device with
+access and the recovery key are lost, the sealed files cannot be opened by anyone, Timelapr included.
+
 ## Up to five people
 
 Teams includes up to 5 people with team roles. The trial has the same limit.
