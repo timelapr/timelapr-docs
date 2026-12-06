@@ -40,4 +40,6 @@ A workspace **owner** can place a legal hold on a sharing that is ending or has 
 information to be kept: **Place a legal hold** with a reason of 20 to 500 characters that the client reads. A hold
 lasts up to 90 days and holds can total at most 180 days per sharing. While it is in force the information is
 sealed (kept, not usable for preparation; **Open the sealed copy** records every access) and the client is told.
+The files in that copy are also sealed to your workspace key, so the owner's browser opens them (after the Vault is
+unlocked) before the ZIP is saved.
 **Release this legal hold?** ends it early. **Legal holds in force** on the case lists them.
