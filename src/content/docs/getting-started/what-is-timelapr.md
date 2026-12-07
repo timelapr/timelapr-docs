@@ -23,9 +23,9 @@ when you say so. You enter a detail once and use it everywhere.
 ## Who it is for
 
 - **Timelapr Solo** is for you as an individual. Start free; Solo Plus adds more forms and storage.
-- **Timelapr Teams** is for a small business that completes forms for its clients: a workspace, your own form
-  templates, consent requests to clients, second-person review and export. See [Timelapr Teams](/teams/start-a-workspace/).
-- **Timelapr Max** (families, up to 5 people) and **Timelapr Quantum** (companies: single sign-on and a company
+- **Timelapr Unite** is for a small business that completes forms for its clients: a workspace, your own form
+  templates, consent requests to clients, second-person review and export. See [Timelapr Unite](/teams/start-a-workspace/).
+- **Timelapr Nuclear** (families, up to 5 people) and **Timelapr Quantum** (companies: single sign-on and a company
   Vault) are coming and cannot be bought yet.
 
 Plans and prices are on the [plans page](/help/plans-and-pricing/).

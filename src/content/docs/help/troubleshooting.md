@@ -110,7 +110,7 @@ If you chose **Not now** on that page, reload it.
 Some shops put the card fields inside their payment provider's own box, which no extension can reach. Copy the number
 from **Browse your Vault** and paste it.
 
-## Timelapr Teams
+## Timelapr Unite
 
 ### "Add a contact email before inviting"
 
