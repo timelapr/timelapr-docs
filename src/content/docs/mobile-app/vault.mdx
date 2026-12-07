@@ -20,6 +20,9 @@ it or write it down, tick that you have, and choose **Open my vault**. Without t
 open the vault, including Timelapr.
 
 The Vault locks after 10 minutes without a touch, whenever you leave the app, and when you choose **Lock the vault**.
+The locked Vault opens with, in this order: Face ID, Touch ID or your fingerprint; **Use my passcode for the Vault**
+(the 6-digit passcode of the [app lock](/mobile-app/profile-and-security/#app-lock)); your vault password; your
+recovery key.
 
 ## Open it with your face or fingerprint
 
@@ -58,8 +61,13 @@ The tabs inside the Vault work as on the web ([Vault](/web-app/vault/)):
 - **Passwords**: add a login (web page address, login ID, password with **Generate**), search by site or login,
   **Copy the password**, and **Check your passwords** against known breaches (only the first five characters of a
   scrambled form of each password leave the phone). The result shows in your Core on Home.
-- **Cards**: add a card once; it is read only afterwards. **Show the number** reveals it, **Copy** puts it on the
-  clipboard for a checkout. Expired cards move to **Archived** by themselves, where you can **Delete permanently**.
+- **Cards**, in four folders: **Financial** (debit and credit cards), **Government** (driver licence, Medicare,
+  NDIS, concession cards), **Crypto** (crypto debit cards) and **Rewards** (loyalty cards such as flybuys). Each card
+  is drawn like the kind of card it is, with its number hidden until you tap the eye; a payment card shows its number,
+  expiry and code for 30 seconds. A rewards card can show its member number as a barcode for the checkout.
+  **Also use for forms** on a government card copies its number (and expiry) into your Persona, so forms can use it.
+  Expired cards move to **Archived** by themselves, where you can **Delete permanently**. Government and rewards cards
+  are never offered on a payment form.
 - **Passkeys**: a record of where each passkey lives, so you know which device to pick up.
 - **Notes**: private text, locked while the Vault is closed; archive or delete for good.
 
@@ -68,7 +76,14 @@ The tabs inside the Vault work as on the web ([Vault](/web-app/vault/)):
 **Change the vault password** (it also makes a new recovery key; the old key stops working) and **Delete the
 vault**, which removes every item on every device and asks you to confirm it is you. Your Persona is not affected.
 
-:::note
-Filling passwords into other apps automatically (the phone's autofill) is not part of the app yet. Copy and paste
-for now.
-:::
+## AutoFill in other apps (iPhone)
+
+Timelapr can fill your Vault's logins in Safari and in other apps, like the iPhone's own Passwords app does.
+
+1. On the iPhone, open **Settings → General → AutoFill & Passwords** and turn on **Timelapr**.
+2. Open your Vault in Timelapr once, so it can bring AutoFill up to date.
+3. In a login form, tap the username or password box and choose the Timelapr login above the keyboard.
+
+Each password is kept for AutoFill in the iPhone's Keychain, on this phone only and never backed up, and the iPhone
+asks for Face ID, Touch ID or your passcode every time one is filled. Everything is removed when you turn AutoFill off,
+sign out, or delete the Vault. Android's autofill is not available yet.

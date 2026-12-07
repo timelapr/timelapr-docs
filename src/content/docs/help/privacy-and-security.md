@@ -19,8 +19,15 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 
 ## How your details are protected
 
-- **No account password.** You sign in with a code sent to you, a passkey, Apple or Google, so there is no password
-  to steal or reuse. Sensitive actions ask you to confirm again.
+- **No account password.** You sign in with a code sent to you, a passkey, your device passcode (it works only on
+  that device), your phone's approval, Apple or Google, so there is no password to steal or reuse. Sensitive actions
+  ask you to confirm again.
+- **A new device has to wait.** When your account already has a passkey or a device passcode, a device that signs in
+  with only an emailed code (or a text code, Google or Apple) cannot export, delete, approve sharing or change how you
+  sign in for 72 hours, and your other devices ask **Was this you?**. Someone who gets into your email therefore cannot
+  empty your account in a hurry.
+- **A quick check that you're a person** on the website's public forms (Cloudflare Turnstile) slows down automated
+  attempts. It is not switched on everywhere yet.
 - **Encrypted before they are stored.** Every value in your Persona is encrypted with a key that belongs to your
   Persona alone, which is itself locked by a root key kept in a separate key service. Documents and generated forms
   are encrypted the same way. The database holds unreadable text.
