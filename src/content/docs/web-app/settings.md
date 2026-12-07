@@ -47,4 +47,4 @@ you a link to share: when someone signs up through it, you both receive 5 free c
 Payments are not set up yet. Until they are, the page shows the plans Timelapr is planning and nothing can be bought.
 :::
 
-Workspace settings for Timelapr Teams are separate: see [Billing and settings](/teams/billing-and-settings/).
+Workspace settings for Timelapr Unite are separate: see [Billing and settings](/teams/billing-and-settings/).
