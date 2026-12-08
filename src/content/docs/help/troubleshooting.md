@@ -54,8 +54,8 @@ the sender has one. Nothing was used from your plan.
 
 ### "You have used all of your completed forms"
 
-Solo Free includes 2 completed forms in total. Extra forms and Solo Plus will be available once payments are
-switched on; the plan page says so.
+The 14-day trial includes up to 20 completed forms. After it, completing forms needs Timelapr Solo or extra forms,
+which can be bought once payments are switched on; the plan page says so. Your Persona and Vault keep working.
 
 ## Sharing
 
@@ -110,7 +110,7 @@ If you chose **Not now** on that page, reload it.
 Some shops put the card fields inside their payment provider's own box, which no extension can reach. Copy the number
 from **Browse your Vault** and paste it.
 
-## Timelapr Teams
+## Timelapr Unite
 
 ### "Add a contact email before inviting"
 
