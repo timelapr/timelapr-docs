@@ -1,6 +1,6 @@
 ---
 title: Sign in on your phone
-description: Create an account or sign in with an emailed code; no password to remember.
+description: Create an account or sign in with an emailed code, a passkey or your device passcode; no password to remember.
 sidebar:
   order: 2
 ---
@@ -21,10 +21,33 @@ import { Steps } from '@astrojs/starlight/components'
    the people you choose to share with), **How should Timelapr use AI?** (not ticked unless you choose it) and
    whether to **Email me occasional Timelapr news**. Choose **Continue to Timelapr**.
 
+5. **Make this device yours**: choose a 6-digit passcode and type it again. It unlocks the app on this phone, and can
+   sign you in here later. Runs like 123456 and repeats like 112233 are refused. **Save passcode** also lets Face ID,
+   Touch ID or your fingerprint open the app; **Save, passcode only** does not.
+
 </Steps>
 
 **Sign in with a passkey** appears when passkeys are available in your version of the app. Where the app says
 "Passkeys are not available in this version of the app", add and use passkeys on timelapr.com for now.
+
+## Sign in with your device passcode
+
+When this phone's passcode can sign you in (turn it on in **Profile → Security → Sign in with your passcode**), the
+sign-in screen asks for **Your passcode** first, with **Sign in another way** below it. After an emailed code it also
+offers **Use my device passcode**. Five wrong passcodes switch it off on this phone. See
+[Device passcode](/getting-started/ways-to-sign-in/#device-passcode).
+
+## A new phone waits 72 hours
+
+If your account already has a passkey or a device passcode, a phone that signs in with an emailed code waits 72 hours
+before it can export, delete, approve sharing or change how you sign in. Approve it from a device you already use
+(**Was this you?** → **Yes, that was me**) to end the wait. See
+[A new device waits 72 hours](/getting-started/ways-to-sign-in/#a-new-device-waits-72-hours).
+
+## Approving a sign-in on a computer
+
+When a computer asks **Approve on my phone**, this phone shows **A browser wants to sign in**. Check the code matches,
+then confirm it is you. See [Approve on my phone](/getting-started/ways-to-sign-in/#approve-on-my-phone).
 
 ## Staying signed in
 

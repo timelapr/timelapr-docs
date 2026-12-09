@@ -21,7 +21,9 @@ you want occasional news by email.
 | **Text message codes** | Add an Australian mobile number; Timelapr texts a code to confirm it is yours. Afterwards you can sign in with a texted code where available. Removing the number stops text codes; email codes and passkeys keep working. |
 | **Google** | Connect or disconnect a Google account. Disconnecting stops Google sign-in for this account only. |
 | **Apple** | Connect or disconnect your Apple Account. Disconnecting stops Sign in with Apple for this account and asks Apple to end Timelapr's access. |
-| **Signed-in devices** | Where you are signed in, with **This device** marked. Sign out one device, or **Sign out of all other devices**. |
+| **New devices waiting** | Shown when another device signed in recently and is waiting out its [72 hours](/getting-started/ways-to-sign-in/#a-new-device-waits-72-hours). **Was this you?** **Yes, that was me** ends its wait; **No, sign it out** signs it out and pauses sensitive actions on your account for 72 hours. A browser that is itself new sees **This browser is new to your account.** instead, and cannot answer for others. |
+| **Signed-in devices** | Where you are signed in, with **This device** marked and a **New device** badge on devices still waiting. Sign out one device, or **Sign out of all other devices**. |
+| **Device passcodes** | Devices where a 6-digit [device passcode](/getting-started/ways-to-sign-in/#device-passcode) signs you in. **Remove** one; removing your last passkey or device passcode asks you to tick **I still have my recovery codes**. |
 | **Recovery codes** | Generate 10 single-use codes. **Save these codes now**: they are shown once. Generating a new set replaces the old one. |
 | **Autofill activity** | What the browser extension filled, once you have one connected. |
 

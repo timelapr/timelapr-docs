@@ -9,7 +9,8 @@ Knowing what the client goes through helps you write requests they will answer.
 
 ## The invitation
 
-Your client gets an email with a link. The page shows your workspace's name and contact email, the case's purpose
+Your client gets an email with a link. The page shows your workspace's name and contact email, a line saying that
+files they share are **sealed for** your workspace (with your workspace key's fingerprint), the case's purpose
 exactly as you wrote it, who it will be passed on to, every detail and document you ask for with its reason, the
 access period, the reuse and retention terms, and a plain warning that details about other people and highly
 sensitive details are confirmed separately. They can read all of it before signing in.
@@ -29,7 +30,8 @@ choice, item by item. Then a summary, and **Approve** or **Decline** with a reas
 ## After approval
 
 The approved values and documents are copied into a package that only this case can use, under a key that belongs
-to your workspace, for the period agreed. From that moment:
+to your workspace, for the period agreed. Every file in it (documents and forms the client filled) is also
+**sealed** to your workspace key, so only your team's devices can open it, not Timelapr. From that moment:
 
 - your team sees the details **masked**: that a value is present, its kind, and where it is used in a form, never
   the value itself;

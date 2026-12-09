@@ -27,8 +27,15 @@ you to the switch.
 
 ## App lock
 
-Turn on **Lock the app with Face ID, fingerprint or passcode**. Timelapr then asks you to unlock it when you open it
-and after 30 seconds in the background, and covers the screen in the app switcher so nothing is readable there.
+The app lock is always on. You chose its 6-digit passcode when you first signed in (**Make this device yours**), and
+the app covers the screen in the app switcher so nothing is readable there. **Timelapr is locked** opens it with:
+
+1. Face ID, Touch ID or your fingerprint, if you allowed it;
+2. **Use my passcode**: your 6-digit passcode;
+3. **Email me a code**: a code to your email address opens the app lock only, never your Vault.
+
+Five wrong passcodes remove the passcode from this phone; the app then stays locked until biometrics or an emailed
+code opens it; then you can choose a new one. **Sign out instead** is always there.
 
 <Tabs syncKey="platform">
   <TabItem label="iPhone and iPad" icon="apple">
@@ -40,13 +47,19 @@ and after 30 seconds in the background, and covers the screen in the app switche
   </TabItem>
 </Tabs>
 
-App lock protects the app on this phone. It is separate from the password Vault's own unlock on the web.
+The same passcode also opens your [Vault](/mobile-app/vault/) on this phone, after Face ID or your fingerprint.
 
 ## Security
 
-**Signed-in devices** lists where you are signed in. **Sign out this device** or **Sign out of all other devices**
-(the latter asks you to confirm it is you). Passkeys are managed on timelapr.com when the app says they are not
-available in this version.
+- **Sign in with your passcode**: let this phone's passcode sign you in, not only unlock the app
+  ([device passcode](/getting-started/ways-to-sign-in/#device-passcode)). Turning it on may ask you to confirm it is
+  you.
+- **Signed-in devices** lists where you are signed in, with a **New device** badge on devices still in their
+  [72-hour wait](/getting-started/ways-to-sign-in/#a-new-device-waits-72-hours). For such a device, **Was this you?**
+  offers **Yes, that was me** (ends its wait, after you confirm it is you) and **No, sign it out**. **Sign out this
+  device** or **Sign out of all other devices** (the latter asks you to confirm it is you). A notice about a new
+  device opens this screen.
+- Passkeys are managed on timelapr.com when the app says they are not available in this version.
 
 ## Your data and account
 

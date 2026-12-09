@@ -19,8 +19,15 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 
 ## How your details are protected
 
-- **No account password.** You sign in with a code sent to you, a passkey, Apple or Google, so there is no password
-  to steal or reuse. Sensitive actions ask you to confirm again.
+- **No account password.** You sign in with a code sent to you, a passkey, your device passcode (it works only on
+  that device), your phone's approval, Apple or Google, so there is no password to steal or reuse. Sensitive actions
+  ask you to confirm again.
+- **A new device has to wait.** When your account already has a passkey or a device passcode, a device that signs in
+  with only an emailed code (or a text code, Google or Apple) cannot export, delete, approve sharing or change how you
+  sign in for 72 hours, and your other devices ask **Was this you?**. Someone who gets into your email therefore cannot
+  empty your account in a hurry.
+- **A quick check that you're a person** on the website's public forms (Cloudflare Turnstile) slows down automated
+  attempts. It is not switched on everywhere yet.
 - **Encrypted before they are stored.** Every value in your Persona is encrypted with a key that belongs to your
   Persona alone, which is itself locked by a root key kept in a separate key service. Documents and generated forms
   are encrypted the same way. The database holds unreadable text.
@@ -31,6 +38,11 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
   sensitive details until you choose them, and hides them again after 30 seconds.
 - **Sharing is explicit.** A business sees nothing until you approve exactly what is shared, for how long and for
   what purpose, and every view, use and download is recorded for you. Stopping sharing takes effect at once.
+- **Files you share with a business are sealed for its team.** When you approve, each document or filled form is
+  locked with the business's own key, so only its team's devices can open it; Timelapr stores it but cannot open that
+  copy. The request shows the key's fingerprint (for example `ABCD-EFGH-IJKL`), which the business can show you to
+  compare. Timelapr still prepares forms from your Persona, which it can read to serve your requests, and it can see
+  that a file was shared, when, how big and with whom, not what is in it.
 - **AI never sees your values.** When you allow AI, it receives the form's wording (labels, headings, field types)
   with anything that looks like a personal detail removed first, never your Persona details. It runs as Claude on
   Amazon Web Services in Australia.

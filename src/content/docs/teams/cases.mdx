@@ -30,6 +30,21 @@ and everything that follows. Each case gets a reference such as `TL-000123`.
 In the case, **Attach a form** lists your confirmed templates. Attach every form this case needs, in order. Forms
 can only be changed while the case is a draft. A plan limit on cases or forms shows as "Plan limit reached".
 
+**Who fills the forms.** Choose per case: **Your team fills them** (your team prepares the forms from what the client
+shares) or **Your client fills them** (the client fills each form in their own Timelapr, from their Persona, and
+approves what is shared).
+
+Forms can come from:
+
+- **Your template library**: a confirmed template, as above.
+- **Upload a form for your client to fill**: a blank PDF uploaded on the case. It is saved to your library too, and
+  when your client fills it, its fields do not need to be confirmed first. For your team to fill it, check and
+  confirm its fields in the template library first.
+- **Use a link to a PDF form**: a full `https://` link to a blank PDF form. Timelapr downloads it once, checks it like
+  an upload and analyses it (**Download and analyse**). A link to a web page is refused here; add it as a web form.
+- **Web forms**: **Add a web form** with a name your client will recognise and its `https://` address. Timelapr never
+  opens it itself: the client opens it in their own browser and fills it there with Timelapr's help.
+
 ## The information request
 
 Timelapr derives the request from the attached forms: every mapped field becomes a detail to ask for, grouped and
@@ -60,6 +75,12 @@ These terms are frozen the moment the request is sent.
    **Ended** when it expired or you withdrew it (**Invitation withdrawn**).
 
 </Steps>
+
+## Shared files are sealed
+
+A document or filled form your client shares shows **Sealed for your team**. Choosing **Download** opens it in your
+browser with your own key (unlock your Vault if asked), checks it is exactly the file your client shared, and saves
+it. If it says you do not have access yet, an owner or administrator lets you in on the **Team** page.
 
 ## Case status, timeline and closing
 

@@ -23,6 +23,30 @@ many failed attempts in a day for one address pause code sign-in for that addres
 Your session ended on the server: web sessions end after 7 days without use or 30 days in total, and **Sign out of
 all other devices** or an account recovery ends every other session. Sign in again.
 
+### "This is paused on a newly signed-in device"
+
+This device signed in recently with an emailed code, a text code, Google or Apple, and your account already has a
+passkey or a device passcode, so for 72 hours it cannot export, delete, approve sharing or change how you sign in.
+Approve it from a device you already use (**Was this you?** → **Yes, that was me** in **Settings → Security**, or on
+your phone), confirm with a passkey on this device, or wait until the time shown. See
+[A new device waits 72 hours](/getting-started/ways-to-sign-in/#a-new-device-waits-72-hours).
+
+### The code did not arrive, and the email says it was held back
+
+For a sign-in from a country your account has not used, from Tor, or from many new devices at once, Timelapr does not
+send the code when you already have a device you trust. Sign in on that device, or approve the sign-in from it.
+
+### "We could not confirm you are a person"
+
+The quick check on the website's sign-in, sign-up and contact pages did not pass or did not load. Wait a moment,
+complete the check if one appears (sometimes a tick box), and try again. A browser extension that blocks scripts from
+`challenges.cloudflare.com` can stop the check from loading.
+
+### My device passcode no longer works
+
+Five wrong passcodes in a row switch it off on that device. Choose **Sign in another way**, then set a new passcode
+from **Make this device yours** on Home (on the phone, it is the app's passcode).
+
 ### I lost access to my email
 
 Use **Recover your account** on the sign-in page. You need an email code and, if you enabled them, a recovery code.
