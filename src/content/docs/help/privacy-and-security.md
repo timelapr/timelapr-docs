@@ -32,8 +32,8 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
   Persona alone, which is itself locked by a root key kept in a separate key service. Documents and generated forms
   are encrypted the same way. The database holds unreadable text.
 - **The Vault is yours alone.** Its key is made from your vault password on your device. Timelapr cannot reset the
-  password, and cannot open your passwords, cards or notes. The browser extension asks for Touch ID, Windows Hello or
-  your PIN every time it uses them.
+  password, and cannot open your passwords, cards or notes. After you unlock it, it stays open while you are at the
+  computer and locks after 15 minutes without the keyboard or mouse, when the screen locks, or when you choose Lock.
 - **Nothing to read over your shoulder.** Persona hides addresses, other people's names, your date of birth and
   sensitive details until you choose them, and hides them again after 30 seconds.
 - **Sharing is explicit.** A business sees nothing until you approve exactly what is shared, for how long and for

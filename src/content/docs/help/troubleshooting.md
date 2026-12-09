@@ -118,8 +118,15 @@ You removed the device, or it reached the limit of 10 devices. Turn it on again 
 
 ### The Vault keeps asking me to unlock
 
-It asks by itself once per visit. After that, or after it locks (10 minutes without activity, leaving the page, or
-**Lock now**), it waits until you choose **Unlock vault**.
+It asks by itself once, when no Timelapr tab has it open. Once open, other pages and other Timelapr tabs use it without
+asking. It locks in every Timelapr tab after 15 minutes without using Timelapr, on **Lock now**, on sign-out, and when
+the last Timelapr tab closes; after that it waits until you choose **Unlock vault**. In the browser extension it locks
+after 15 minutes without the keyboard or mouse, or when your screen locks.
+
+### I want to take back what the extension filled
+
+In the extension's list after a fill, choose **Undo** beside a field, or **Undo everything Timelapr filled**. A field you
+have typed over since is left as it is.
 
 ## Browser extension
 
