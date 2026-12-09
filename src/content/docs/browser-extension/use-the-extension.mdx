@@ -1,6 +1,6 @@
 ---
 title: Use the browser extension
-description: Connect the extension, set up your Vault on this browser, and fill sign-ins, cards and forms on any website after Touch ID, Windows Hello or your PIN.
+description: Connect the extension, set up your Vault on this browser, unlock once, and fill sign-ins, cards and forms on any website, with Undo.
 sidebar:
   order: 1
 ---
@@ -48,18 +48,28 @@ Vault in Timelapr first: if you do not have one, choose **Set up your Vault**.
 
 </Steps>
 
-## It asks every time
+## Unlock once while you are at the computer
 
-The extension asks for Touch ID, Windows Hello or your PIN **every time** you use your Vault: every time you open the
-popup, and every time you fill from a web page. Nothing stays unlocked after the popup closes. The side panel, which
-stays open, locks when you hide it and two minutes after its last use. **Use your vault password** is always another
-way in.
+After you unlock with Touch ID, Windows Hello or your PIN, the Vault stays unlocked in this browser while you work:
+the popup, the side panel and the menu on web pages all use it, and switching tabs does not lock it. It asks again:
+
+- after **15 minutes without the keyboard or mouse**;
+- when your computer's **screen locks**;
+- when the browser restarts;
+- when you choose **Lock**.
+
+Saving or using a passkey still asks every time. **Use your vault password** is always another way in.
 
 ## In the popup
 
 Once unlocked:
 
-- **Scan this page** fills the form you are looking at from your Persona, after you check each answer.
+- **Scan this page** fills the form you are looking at from your Persona, straight away: there is nothing to tick.
+  The list then shows what was filled, each with **Undo**, and **Undo everything Timelapr filled** takes it all back.
+  Undo empties only a field that still holds what Timelapr wrote, so anything you typed over stays.
+- A field Timelapr is not sure about, or one the website asked browsers not to fill, is not filled by itself: it is
+  listed under **Left for you to decide** with **Fill it**. Fields Timelapr cannot fill (nothing saved yet, a passport
+  number, another person's details) are listed with the reason. Nothing is ever submitted for you.
 - **Vault logins for this site** lists the logins saved for the website in front. **Fill** puts your ID and password
   into its sign-in form (nothing is submitted); **Copy username** and **Copy password** copy them.
 - **Browse your Vault** lists all your logins, cards, passkeys and notes, with search. Values stay hidden until you
@@ -76,8 +86,9 @@ With **Allow on all websites** on, a small Timelapr menu appears under:
 - a **card field** on a payment page, when you have a saved card: **Fill a card from your Vault**;
 - a **personal-details field** on a form (name, address, phone, date of birth): **Fill this form from your Persona**.
 
-Choosing it opens a small Timelapr window for that page. Unlock with Touch ID, Windows Hello or your PIN, pick the
-login or card (or check the Persona answers), and Timelapr fills the page; the window then closes. Nothing is
+Choosing it opens a small Timelapr window for that page. Pick the login or card (for a form, Timelapr fills it as
+**Scan this page** does), and Timelapr fills the page; the window then closes. It asks for Touch ID, Windows Hello or
+your PIN only when the Vault is locked. Nothing is
 submitted for you. **Not now**, or the Escape key, hides the menu for that kind of field until the page is loaded
 again.
 
