@@ -37,22 +37,34 @@ Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
    question, which rows of a table are "address 1, address 2", and which questions only apply if an earlier answer
    was Yes. It then answers each question from your Persona. This usually takes under a minute.
 
-4. **Your form is filled in.** At the top, **Download your filled form** tells you what is left before you can
-   download. Below it, **Before you send it** groups what needs you:
-   - **Answer before you download**: required answers that are still missing or need fixing;
-   - **Sign or complete yourself**: signatures and declarations, always left for you;
-   - **Look over on the form**: answers worth a look (highly sensitive, about someone else, read from a scan, or
-     where Timelapr was unsure);
-   - **Add to your Persona to fill more next time**: details your Persona does not hold yet;
-   - **Attach with your application**: documents the form asks you to attach.
+4. **Your form is filled in.** One line says how far Timelapr got, for example "Filled 41 answers. 6 left for you."
+   **Download your filled form** comes first, so you can open the filled form straight away; it tells you what is
+   left before you can download.
 
-5. **Questions Timelapr could not answer** lists, page by page, the questions your Persona has no answer for. Answer
-   what applies to you and leave the rest. Each answer goes into the form, and you can tick **Save this to my vault**
-   to keep it in your Persona, so the next form that asks the same question is filled for you. Timelapr never ticks
-   Yes or No without something in your Persona that says so (see
-   [Nothing else in this period](/web-app/persona/#nothing-else-in-this-period)).
+5. **Yes or No first.** Questions your Persona does not answer either way come first, such as "Do you have
+   children?". Each says how many more questions its answer decides. One answer can mean a whole part of the form
+   does not apply to you: Timelapr folds that part away and leaves it blank on the form. Timelapr never ticks Yes or
+   No without something in your Persona that says so (see
+   [Nothing else in this period](/web-app/persona/#nothing-else-in-this-period)). Under each answer:
+   - **Remember this** keeps the answer with its question in your Persona, so the next form that asks it is filled
+     for you;
+   - when you answer No to a question about something your Persona keeps a list of (children, previous addresses),
+     **Remember this** records that you have none. You can withdraw it in your Persona at any time.
 
-6. **Change an answer** shows every answer (**Show all answers**). For any field you can:
+6. **Your form, part by part.** What is left is listed in the form's own parts, in the form's own words (or by page,
+   when the form was read without AI), each with how much is filled and how much is left for you. Answer them where
+   they are listed: they stay in place while you work. Below that:
+   - **Complete** names the parts with nothing left;
+   - **Waiting on a Yes or No above** names the parts that only apply after a Yes or No;
+   - **Does not apply to you** holds the parts your answers closed, each with why ("You answered No to “Do you have
+     children?”", or "You said you have none"). Open it to change the answer: the part comes back with anything you
+     had typed in it. Nothing in a closed part is written on the form or saved to your Persona.
+
+   **Before you send it** then lists what else needs you: signatures and declarations, answers worth a look (highly
+   sensitive, about someone else, read from a scan, or where Timelapr was unsure), details your Persona does not hold
+   yet, and documents to attach.
+
+7. **Change an answer** shows every answer (**Show all answers**). For any field you can:
    - leave it when it is right (**This looks right** marks it checked);
    - choose **Where should this answer come from?** to pick a different Persona detail;
    - type your own answer;
@@ -61,7 +73,7 @@ Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
    **Next field to fix** jumps to the next one that needs you. Only a missing required answer or an invalid one stops
    the download.
 
-7. Choose **Fill and download**. Timelapr writes the PDF, keeping each form's own font size, removes any scripts the
+8. Choose **Fill and download**. Timelapr writes the PDF, keeping each form's own font size, removes any scripts the
    original contained, and the file downloads by itself as soon as it is ready. Downloading counts as your approval
    of every answer filled in. The page keeps a **Download filled form** button for later.
 
