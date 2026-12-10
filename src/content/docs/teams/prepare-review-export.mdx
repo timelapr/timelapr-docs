@@ -10,6 +10,20 @@ import { Steps } from '@astrojs/starlight/components'
 Once the client has answered, the case shows **Prepare forms**, **Check the answers**, **Review** and **Export** in
 that order.
 
+## When your team fills: Timelapr fills the forms for you
+
+When your team fills the forms, you no longer need to press anything once the client shares. Timelapr:
+
+- prepares every attached form from what the client shared (by rules only: nothing from a case is ever sent to an AI
+  service), using each shared value without showing it, as **This looks right** does;
+- leaves every answer it could not fill open for your team (it is not asked of the client);
+- creates the PDF of each form, and asks your client to check and approve it.
+
+It does this for the member who sent the request, with their permissions, and only the first time a case is prepared:
+it never replaces answers someone prepared or typed. If anything stops it (a form Timelapr could not read, a value
+that does not pass the form's checks, a client who shared nothing), the case waits for you and the steps below work
+as before. To add an answer left open, enter it and create the PDF again; the client checks the new PDF.
+
 ## Prepare
 
 <Steps>
