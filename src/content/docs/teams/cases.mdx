@@ -10,6 +10,36 @@ import { Steps } from '@astrojs/starlight/components'
 A **case** is one piece of work for one client: the forms it needs, the information request those forms produce,
 and everything that follows. Each case gets a reference such as `TL-000123`.
 
+## Ask a client to fill a form (the quick way)
+
+For most requests, one dialog does everything. On **Cases**, or on a client's page, choose **Ask a client to fill a
+form**:
+
+<Steps>
+
+1. **Client**: find an existing client, or add a new one (name, email address and mobile number).
+
+2. **Form**: choose one from your library, upload a PDF, give a link to a PDF, or give the address of a form on a web
+   page.
+
+3. **Who fills it**: **Our team** (Timelapr fills it from what your client shares; anything it is unsure about is
+   left for you) or **The client** (they fill it in their own Timelapr and send it back).
+
+4. **Who receives the completed form?**: for example, the Department of Home Affairs. Your client sees this before
+   they decide.
+
+5. Choose **Send**. Timelapr creates the case, attaches the form and sends the request. Your client is asked to share
+   only what the form needs, for this case, for 30 days, with no reuse and nothing kept after sharing ends.
+
+</Steps>
+
+You do not need to check every field of a new form first: once Timelapr has read it, your team can fill it.
+Timelapr asks your client only for the details it is sure the form needs; every field it is unsure about stays empty
+in the prepared form for your team to answer. If a step fails after the case was created (for example, the
+workspace has no contact email yet), the dialog names the case so you can finish it on the case page.
+
+To change the terms, add details or ask for documents, open a case the usual way, below.
+
 ## Open a case
 
 <Steps>
@@ -27,7 +57,8 @@ and everything that follows. Each case gets a reference such as `TL-000123`.
 
 ## Attach the forms
 
-In the case, **Attach a form** lists your confirmed templates. Attach every form this case needs, in order. Forms
+In the case, **Attach a form** lists the templates Timelapr has read (confirmed or not). Attach every form this case
+needs, in order. Forms
 can only be changed while the case is a draft. A plan limit on cases or forms shows as "Plan limit reached".
 
 **Who fills the forms.** Choose per case: **Your team fills them** (your team prepares the forms from what the client
@@ -36,10 +67,11 @@ approves what is shared).
 
 Forms can come from:
 
-- **Your template library**: a confirmed template, as above.
-- **Upload a form for your client to fill**: a blank PDF uploaded on the case. It is saved to your library too, and
-  when your client fills it, its fields do not need to be confirmed first. For your team to fill it, check and
-  confirm its fields in the template library first.
+- **Your template library**: a template Timelapr has read, as above. When a template has a confirmed version, that
+  version is used.
+- **Upload a form**: a blank PDF uploaded on the case. It is saved to your library too. When your client fills it, it
+  is attached at once; when your team fills it, it is attached as soon as Timelapr has read it (usually a few
+  seconds). Its fields do not need to be confirmed first.
 - **Use a link to a PDF form**: a full `https://` link to a blank PDF form. Timelapr downloads it once, checks it like
   an upload and analyses it (**Download and analyse**). A link to a web page is refused here; add it as a web form.
 - **Web forms**: **Add a web form** with a name your client will recognise and its `https://` address. Timelapr never
