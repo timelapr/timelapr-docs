@@ -10,6 +10,35 @@ import { Steps } from '@astrojs/starlight/components'
 Once the client has answered, the case shows **Prepare forms**, **Check the answers**, **Review** and **Export** in
 that order.
 
+## When your team fills: Timelapr fills the forms for you
+
+When your team fills the forms, you no longer need to press anything once the client shares. Timelapr:
+
+- prepares every attached form from what the client shared (by rules only: nothing from a case is ever sent to an AI
+  service), using each shared value without showing it, as **This looks right** does;
+- leaves every answer it could not fill open for your team (it is not asked of the client);
+- creates the PDF of each form, and asks your client to check and approve it.
+
+It does this for the member who sent the request, with their permissions, and only the first time a case is prepared:
+it never replaces answers someone prepared or typed. If anything stops it (a form Timelapr could not read, a value
+that does not pass the form's checks, a client who shared nothing), the case waits for you and the steps below work
+as before. To add an answer left open, enter it and create the PDF again; the client checks the new PDF.
+
+**Review before the client sees it.** To have someone on your team look at the forms first, an owner or admin turns on
+**Review before the client sees it** in the workspace settings. Timelapr then fills the forms and sends them for review
+instead of to the client. Once a reviewer approves them, ask the client to check them as usual.
+
+## When you have the completed forms
+
+Once your team has downloaded every filled form, the Prepare screen shows **Finished?**. Downloading the case export
+(the ZIP) counts as downloading every form in it. If you have what you need,
+choose **Release your client's details**: you stop being able to use what they shared, and the filled forms are deleted
+from Timelapr (forms you downloaded stay with you; a retention period you declared still applies). Your client is told
+at the same time that you have the completed form, and can stop sharing themselves.
+
+If nobody does, sharing ends by itself 7 days after the last form was downloaded, and both of you are told. Creating a
+form again, or asking your client for more, starts the 7 days again once the new form is downloaded.
+
 ## Prepare
 
 <Steps>
