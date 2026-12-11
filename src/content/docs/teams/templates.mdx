@@ -1,15 +1,17 @@
 ---
 title: Templates
-description: Upload your blank forms once, confirm how each field maps to the catalogue, and keep versions.
+description: Upload your blank forms once, optionally confirm how each field maps to the catalogue, and keep versions.
 sidebar:
   order: 4
 ---
 
 import { Steps } from '@astrojs/starlight/components'
 
-A **template** is a blank form your team reuses. Timelapr analyses it, matches its fields to the Timelapr catalogue
-of details, and a person confirms the mappings before the template can be attached to a case. An owner,
-administrator or case manager can upload templates.
+A **template** is a blank form your team reuses. Timelapr analyses it and matches its fields to the Timelapr
+catalogue of details. Once it is read, it can be attached to a case. Confirming the mappings is optional: without it,
+Timelapr uses only the matches it is sure of (never one it found on a page image, and never a highly sensitive detail
+suggested by AI), and leaves every other field for your team. A confirmed version uses exactly the mappings a person
+confirmed. An owner, administrator or case manager can upload templates.
 
 ## Upload a template
 
