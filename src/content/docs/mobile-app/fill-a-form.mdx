@@ -16,12 +16,23 @@ import { Steps } from '@astrojs/starlight/components'
 
 3. Wait while the form is read: "Working on it" shows progress. This usually takes under a minute.
 
-4. **Your form is filled in.** Highlighted answers are the ones to look at: required answers still missing, answers
-   to fix, and filled answers worth a check (matched with AI help, highly sensitive, about someone else, or where
-   Timelapr was unsure). **Next field to check** walks you through them; **Show only fields that need me** hides the
-   rest. For any field you can choose **This looks right**, **Change where this comes from** to pick another detail
-   from your Persona, type an answer yourself (tick **Also save to my vault** to keep it), or **Clear this answer**.
-   Only a missing required answer or an invalid one stops the download.
+4. **Your form is filled in.** One line says how much Timelapr filled and how much is left for you. Below it:
+   - **Yes or No first**: the questions that decide which parts of the form apply to you. A No folds away the boxes
+     it would have opened.
+   - The form **part by part**, each with how much is filled and what is left for you. **Waiting on a Yes or No
+     above** names the parts that only apply after one; **Show: does not apply to you** opens the parts your answers
+     closed, each with why.
+   - **Before you send it**: signatures and declarations to complete yourself, answers worth a look on the form
+     (matched with AI help, highly sensitive, about someone else, or where Timelapr was unsure), details your Persona
+     does not hold yet, and notes about the file. Highly sensitive numbers, such as a passport number, are filled
+     only when you choose **Fill it**.
+   - **Show all other answers** lists everything else. For any field you can choose **This looks right**,
+     **Change where this comes from** to pick another detail from your Persona, type an answer yourself (tick
+     **Save this to my Persona** to keep it), or clear it.
+
+   If the PDF has no fillable fields, or is a scan or a photo, a note at the top says how Timelapr found the places
+   to write. Check where each answer landed on the filled form. Only a missing required answer or an invalid one
+   stops the download.
 
 5. Where the form asks for documents, choose one from your Documents for each place.
 
