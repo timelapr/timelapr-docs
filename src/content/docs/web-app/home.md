@@ -1,6 +1,6 @@
 ---
 title: Home and Core
-description: "Your overview: Persona completeness, documents about to expire, and the health of your passwords."
+description: "Your overview: Persona completeness and reminders, documents about to expire, and the health of your passwords."
 sidebar:
   order: 1
 ---
@@ -10,9 +10,16 @@ the two things that feed it.
 
 ## Persona completeness
 
-How much of the essential details that forms ask for you have added. It counts what is filled in, not whether it is
-correct. **Still to add** lists what is missing with a link to add it; when nothing is missing it says
-"Everything is filled in". Only required details count: optional ones never lower the score.
+How much of the essentials forms ask for you have answered, over eleven parts such as **Born**, **Work**,
+**Children** and **Home today**. It counts what is filled in, not whether it is correct, and a part that does not
+apply to you counts once you say so. **Still to add** lists each open part by name with a link to it; a part that may
+not apply says how to answer it. Optional details never lower the score. See
+[Your Persona at 100%](/getting-started/your-persona-at-100/).
+
+## Persona reminder
+
+While your Persona is below 100%, about one sign-in in three shows a card here suggesting one open part, with
+**Fill it now** and **Later**. Turn these off in **Settings → Profile → Persona reminders**.
 
 ## Password health
 

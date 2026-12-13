@@ -10,8 +10,9 @@ sidebar:
 ## Profile
 
 Your display name (up to 120 characters), your language and time zone, whether Timelapr may use AI assistance for
-your forms (optional, change it any time; it only affects how fields are matched, never what is sent), and whether
-you want occasional news by email.
+your forms (optional, change it any time; it only affects how fields are matched, never what is sent), whether
+you want occasional news by email, and **Persona reminders** (on until you turn them off; see
+[Your Persona at 100%](/getting-started/your-persona-at-100/#reminders)).
 
 ## Security
 
