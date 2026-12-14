@@ -25,8 +25,9 @@ when you say so. You enter a detail once and use it everywhere.
 - **Timelapr Solo** is for you as an individual. Every account starts with a 14-day trial of Solo.
 - **Timelapr Unite** is for a small business that completes forms for its clients: a workspace, your own form
   templates, consent requests to clients, second-person review and export. See [Timelapr Unite](/teams/start-a-workspace/).
-- **Timelapr Nuclear** (families, up to 5 people) and **Timelapr Quantum** (companies: single sign-on and a company
-  Vault) are coming and cannot be bought yet.
+- **Timelapr Nuclear** is for a family of up to 5 people: everyone keeps their own Persona and Vault, shares only
+  what they choose, and the family shares one allowance and one bill. See [Timelapr Nuclear](/nuclear/start-a-family/).
+- **Timelapr Quantum** (companies: single sign-on and a company Vault) is coming and cannot be bought yet.
 
 Plans and prices are on the [plans page](/help/plans-and-pricing/).
 

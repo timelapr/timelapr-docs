@@ -1,6 +1,6 @@
 ---
 title: Plans and pricing
-description: Timelapr Solo and its 14-day trial, extra forms, Unite, and the plans that are coming.
+description: Timelapr Solo and its 14-day trial, extra forms, Nuclear for families, Unite, and the plan that is coming.
 sidebar:
   order: 1
 ---
@@ -31,6 +31,13 @@ new forms needs Solo or extra forms, and new uploads stop at 50 MB of storage.
 subscription. **Referrals**: share your link from Settings → Plan; when someone signs up through it you both get 5
 free completed forms, for up to 10 people.
 
+## For your family: Timelapr Nuclear
+
+**A$14.99 per month** for a family of up to 5 people. Everyone keeps their own Persona and Vault; the family shares
+60 completed forms a month and 5 GB of storage, and one person pays. Each person shares only what they choose:
+passwords, notes, documents and filled forms, with everyone or chosen people. Cards are not shared. A new family
+starts with a 14-day trial. See [Timelapr Nuclear](/nuclear/start-a-family/).
+
 ## For your business: Timelapr Unite
 
 **A$99 per month** for a small business of up to 5 people: team roles, 100 cases and 400 completed forms a month,
@@ -40,10 +47,6 @@ settings, and 20 GB of storage. Every workspace starts with a 14-day trial.
 
 ## Coming soon
 
-- **Timelapr Nuclear**, for a family of up to 5: everyone has their own Persona and Vault, you choose what to share
-  (a home address, the streaming password) and nobody sees the rest, on one bill.
-- **Timelapr Quantum**, for enterprises: single sign-on with your identity provider, accounts created and removed
-  with your directory, a company Vault with shared collections and access by group, central policies, offboarding
-  in one step, and an audit history of who opened or changed shared items without the secrets.
-
-Neither can be bought yet.
+**Timelapr Quantum**, for enterprises: single sign-on with your identity provider, accounts created and removed with
+your directory, a company Vault with shared collections and access by group, central policies, offboarding in one
+step, and an audit history of who opened or changed shared items without the secrets. It cannot be bought yet.

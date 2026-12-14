@@ -30,6 +30,7 @@ export default defineConfig({
           label: 'Browser extension',
           items: [{ autogenerate: { directory: 'browser-extension' } }],
         },
+        { label: 'Timelapr Nuclear', items: [{ autogenerate: { directory: 'nuclear' } }] },
         { label: 'Timelapr Unite', items: [{ autogenerate: { directory: 'teams' } }] },
         { label: 'Help', items: [{ autogenerate: { directory: 'help' } }] },
       ],
