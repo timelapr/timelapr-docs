@@ -1,0 +1,61 @@
+---
+title: Share with your family
+description: Share passwords, notes, documents and filled forms with everyone or with chosen people, and stop at any time.
+sidebar:
+  order: 3
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+Nothing is shared until you share it. Each time, you choose **Everyone in the family** (people who join later get it
+too) or **People I choose**.
+
+| What you share | Where you share it | How it is protected |
+|---|---|---|
+| **Passwords** and **secure notes** from your Vault | Web app, iPhone and Android app | Sealed on your device for the people you choose. Timelapr cannot read them. |
+| **Documents** (for example a passport scan) | Web app: Vault → Documents | The people you choose can download it. Timelapr keeps it as it keeps your documents today, encrypted at rest with keys Timelapr manages. |
+| **Filled forms** | Web app: the filled form's result page | The same as documents. |
+
+Cards (payment cards and ID cards) are not shared.
+
+## Share something
+
+<Steps>
+
+1. Open your Vault (passwords and notes need it unlocked), or Vault → Documents, or a filled form.
+
+2. Select **Share** on the item. On the phone, open the password or note and tap **Share with family**. The Share
+   button shows only when someone else is in the family.
+
+3. Choose **Everyone in the family** or **People I choose**, then **Share**.
+
+</Steps>
+
+Your item is then marked **Shared with family** or, for example, **Shared with 2 people**. Select it again to see who
+it is shared with, or to **Stop sharing**. Stopping removes it for everyone it was shared with; it stays yours.
+
+**Changes follow.** When you change a shared password or note in your Vault, the people it is shared with see the
+change the next time your Vault is open. Only you can change it. The master can also stop any sharing in the family.
+
+## What is shared with you
+
+- **Web app:** Vault → Passwords and Notes show **Shared with you** below your own items: show, copy, read only.
+  Documents and filled forms shared with you are listed in **Settings → Family** under **Shared in the family**, where
+  you download them.
+- **iPhone and Android app:** **Shared with you** under Passwords and Notes, to show and copy. Shared passwords are
+  also offered by iPhone AutoFill while your Vault is open.
+- **Browser extension:** shared passwords and notes are listed after your own, marked **Shared by** and the person's
+  name, to show, copy and fill. Sharing itself happens in the web app or on the phone.
+
+## "Waiting for a family member's device to share this with you"
+
+A password or note is sealed on the sharer's device, and only a device can seal it for you. When you join a family,
+or set up your Vault for the first time, things shared with "Everyone in the family" wait until someone who has them
+next opens their Vault. It happens on its own; nobody has to do anything. In the list of people, someone who has not
+yet opened their Vault in the family shows **gets it once they open their Vault**.
+
+## Whose keys are these?
+
+Each person's device makes its own sharing key when they open their Vault in the family. Timelapr's server stores and
+hands out the public part of each person's key, so the server is trusted to hand out the right keys. The apps do not
+yet show a key fingerprint for two people to compare.

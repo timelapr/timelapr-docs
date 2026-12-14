@@ -50,4 +50,9 @@ you a link to share: when someone signs up through it, you both receive 5 free c
 Payments are not set up yet. Until they are, the page shows the plans Timelapr is planning and nothing can be bought.
 :::
 
+## Family
+
+Start a Timelapr Nuclear family, invite people, see the family's plan and who pays, and everything shared in the
+family. See [Start a family](/nuclear/start-a-family/).
+
 Workspace settings for Timelapr Unite are separate: see [Billing and settings](/teams/billing-and-settings/).
