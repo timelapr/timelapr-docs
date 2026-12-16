@@ -44,8 +44,8 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
   compare. Timelapr still prepares forms from your Persona, which it can read to serve your requests, and it can see
   that a file was shared, when, how big and with whom, not what is in it.
 - **AI never sees your values.** When you allow AI, it receives the form's wording (labels, headings, field types)
-  with anything that looks like a personal detail removed first, never your Persona details. It runs as Claude on
-  Amazon Web Services in Australia.
+  with anything that looks like a personal detail removed first, never your Persona details. The AI model is run
+  by Amazon Web Services in Australia.
 - **Deleting means deleting.** Deleting a record, a document, a form or your account removes the data and destroys
   its keys. Records a business keeps of what you shared stay without your name.
 - **Nothing of yours in logs or notifications.** Notifications and emails say what happened and never contain a
