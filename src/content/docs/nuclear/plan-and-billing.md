@@ -16,7 +16,7 @@ switched on, which the Family page tells you plainly. Amounts are in Australian 
 | People | Up to 5 | Up to 5 |
 | Completed forms | 60 a month, shared | 60 a month, shared |
 | Document storage | 5 GB, shared | 5 GB, shared |
-| Each person's own Persona and Vault | Yes | Yes |
+| Each person's own Persona and Crypt | Yes | Yes |
 | Sharing in the family | Yes | Yes |
 
 **Settings → Family** shows the family's plan (trial, active or ending), how much of the month's allowance the
@@ -37,5 +37,5 @@ family has used, and who pays.
 
 ## When the family has no plan
 
-After the trial, or when a subscription ends, the family stays together and everyone keeps their Persona, Vault and
+After the trial, or when a subscription ends, the family stays together and everyone keeps their Persona, Crypt and
 everything shared. Completing new forms needs Nuclear again, or a person's own extra forms.

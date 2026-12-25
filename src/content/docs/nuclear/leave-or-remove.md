@@ -10,7 +10,7 @@ sidebar:
 A member leaves from **Settings → Family → Leave the family**. The master removes someone with **Remove** next to
 their name.
 
-- They keep their own account, Persona and Vault, untouched.
+- They keep their own account, Persona and Crypt, untouched.
 - Everything shared with them stops being available to them at once, and what they shared stops being shared.
 - They get **14 days at Solo's allowance**, unless they have a Solo plan of their own, to choose a plan.
 - If they paid for the family, the family's plan ends at the end of the paid month. See
@@ -18,7 +18,7 @@ their name.
 
 **Passwords they could see.** Someone who was in the family may have copied a password while it was shared with
 them. After they go, a password you shared with them is marked **Change advised**: change it at the website, then in
-your Vault. The next time your Vault is open, your device seals your shared passwords and notes under a new key for
+your Crypt. The next time your Crypt is open, your device seals your shared passwords and notes under a new key for
 the people who remain.
 
 ## Hand over the master role

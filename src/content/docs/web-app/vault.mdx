@@ -1,50 +1,51 @@
 ---
-title: Vault
-description: Passwords, cards, passkey records, secure notes and documents behind one lock, opened with your sign-in passkey (Face ID, Touch ID, Windows Hello), a PIN for the browser, or your vault password.
+title: Crypt
+description: Passwords, cards, passkey records, secure notes and documents behind one lock, opened with your sign-in passkey (Face ID, Touch ID, Windows Hello), a PIN for the browser, or your Crypt password.
 sidebar:
   order: 5
 ---
 
 import { Steps } from '@astrojs/starlight/components'
 
-The **Vault** is separate from your Persona and works differently. Its tabs are **Passwords**, **Cards**,
-**Passkeys**, **Notes**, **Documents** and **Settings**, and every tab opens only after you unlock it.
+The **Crypt** (called the Vault before December 2026) is separate from your Persona and works differently. Its tabs are
+**Credentials**, **Cards**, **Notes**, **Documents** and **Settings**, and every tab opens only after you unlock it.
+**Credentials** holds two lists, **Passwords** and **Passkeys**: choose one in the small row under the tabs.
 
-- Passwords, cards, passkey records and notes are encrypted on your device with a key made from your vault password;
+- Passwords, cards, passkey records and notes are encrypted on your device with a key made from your Crypt password;
   Timelapr's servers only ever store the encrypted result. Nobody at Timelapr can open them, and a business never sees
   them.
 - [Documents](/web-app/documents/) are encrypted on Timelapr's servers instead, so Timelapr can read them when you fill
-  a form. The Vault's lock keeps them off the screen until you open it.
+  a form. The Crypt's lock keeps them off the screen until you open it.
 
-## Set up your Vault
+## Set up your Crypt
 
 <Steps>
 
-1. Open **Vault**. The first time, it shows **Set up your vault password**.
+1. Open **Crypt**. The first time, it shows **Set up your Crypt password**.
 
-2. Choose a **Vault password** and type it again. Make it long and different from anything else; Timelapr cannot
-   reset it. Choose **Create my vault**.
+2. Choose a **Crypt password** and type it again. Make it long and different from anything else; Timelapr cannot
+   reset it. Choose **Create my Crypt**.
 
 3. **Keep your recovery key**: Timelapr shows it once. Copy it, then write it down or save it somewhere safe, away
    from the device, and tick the box to say you have. "Without the password and this key, nobody can open the
-   vault" is literally true, including Timelapr.
+   Crypt" is literally true, including Timelapr.
 
-4. Choose **Open my vault**.
+4. Choose **Open my Crypt**.
 
 </Steps>
 
-## Open your Vault
+## Open your Crypt
 
-Once open, the Vault stays open in this browser while you use Timelapr: other pages, a reload and **other Timelapr
+Once open, the Crypt stays open in this browser while you use Timelapr: other pages, a reload and **other Timelapr
 tabs** open it without asking (the open tab hands it to the new one; nothing is saved on the computer). It locks in
 every Timelapr tab together after **15 minutes without using Timelapr**, when you choose **Lock now**, when you sign
-out, and when you close the last Timelapr tab. **Your vault is locked** offers the ways to open it:
+out, and when you close the last Timelapr tab. **Your Crypt is locked** offers the ways to open it:
 
 - On a **trusted device** (below), the main button is **Unlock with Touch ID** (or Face ID, Windows Hello or your
   fingerprint), or a box for **your 6-digit PIN for this browser**.
-- On any other device, for example a new Windows laptop, it starts with your **vault password** and asks how to open
+- On any other device, for example a new Windows laptop, it starts with your **Crypt password** and asks how to open
   it next time on this device (see [Trust this device](#trust-this-device)).
-- **Use my vault password instead** and **Use my recovery key instead** are always there.
+- **Use my Crypt password instead** and **Use my recovery key instead** are always there.
 - **Use my phone or another device** asks for a passkey on your phone or a security key: the browser shows a code to
   scan with your phone. It works when the phone has your Timelapr passkey, for example an iPhone that shares passwords
   with your Mac.
@@ -52,58 +53,58 @@ out, and when you close the last Timelapr tab. **Your vault is locked** offers t
 A wrong password shakes the field and says so; nothing is counted against you.
 
 **When it asks by itself:** Face ID, Touch ID or your fingerprint starts by itself once per visit, when you come to the
-Vault from another page. Moving between the Vault's tabs, or after it has locked, it waits until you choose
-**Unlock vault** or the unlock button, so it never keeps asking.
+Crypt from another page. Moving between the Crypt's tabs, or after it has locked, it waits until you choose
+**Unlock Crypt** or the unlock button, so it never keeps asking.
 
 ### Trust this device
 
-The first time you open the Vault in a browser, under your vault password it asks **Next time on this device, open it
+The first time you open the Crypt in a browser, under your Crypt password it asks **Next time on this device, open it
 with**:
 
 - **Touch ID** (or Windows Hello, Face ID, fingerprint), **with the passkey you sign in with**: one passkey signs you in
-  and opens the Vault. If this device has no Timelapr passkey yet, the option reads **add a passkey for this device**:
+  and opens the Crypt. If this device has no Timelapr passkey yet, the option reads **add a passkey for this device**:
   you sign in once more with an emailed code first (see [Ways to sign in](/getting-started/ways-to-sign-in/#passkey)).
 - **A 6-digit PIN for this browser**: type it twice. PINs like 000000 or 123456 are refused. It works in this browser
-  only; five wrong PINs remove it, and your vault password always works.
-- **My vault password, every time**: for a shared computer. The browser remembers this choice.
+  only; five wrong PINs remove it, and your Crypt password always works.
+- **My Crypt password, every time**: for a shared computer. The browser remembers this choice.
 
 Then choose **Unlock**. Without Touch ID, Face ID, Windows Hello or a fingerprint, the PIN is chosen for you.
 
-**When your passkey cannot open the Vault in this browser.** Some passkeys sign you in but cannot open the Vault: on
-Windows, Windows Hello can only on recent Windows 11 updates, and not reliably in every browser yet. The Vault then
+**When your passkey cannot open the Crypt in this browser.** Some passkeys sign you in but cannot open the Crypt: on
+Windows, Windows Hello can only on recent Windows 11 updates, and not reliably in every browser yet. The Crypt then
 stays locked, says so, and switches to the PIN with your password still typed: set a PIN and choose **Unlock**.
 
-A wrong PIN says how many tries are left. After the vault password is changed, an older PIN no longer works: open
-the Vault with your password and set a new one.
+A wrong PIN says how many tries are left. After the Crypt password is changed, an older PIN no longer works: open
+the Crypt with your password and set a new one.
 
-You can also set, change or remove the PIN in the Vault's **Settings** under **A PIN for this browser**, which lists
+You can also set, change or remove the PIN in the Crypt's **Settings** under **A PIN for this browser**, which lists
 every browser that keeps one (this one is marked **(this browser)**). Up to 10 browsers.
 
 ### Open it with your passkey
 
-Your Timelapr passkey unlocks the Vault as well as signing you in: one passkey on each device, no second one to keep.
-The Vault still locks and asks to be unlocked as before; it simply uses the same passkey.
+Your Timelapr passkey unlocks the Crypt as well as signing you in: one passkey on each device, no second one to keep.
+The Crypt still locks and asks to be unlocked as before; it simply uses the same passkey.
 
 <Steps>
 
-1. Open the Vault with your password on the device you want to set up.
+1. Open the Crypt with your password on the device you want to set up.
 
-2. In the Vault's settings, under **Unlock with Face ID, Touch ID or fingerprint**, type your vault password in
-   **Vault password (to turn it on for this device)** and choose **Turn on Touch ID** (or Face ID, Windows Hello, or
+2. In the Crypt's settings, under **Unlock with Face ID, Touch ID or fingerprint**, type your Crypt password in
+   **Crypt password (to turn it on for this device)** and choose **Turn on Touch ID** (or Face ID, Windows Hello, or
    fingerprint).
 
 3. Your device asks for your Timelapr passkey. No new passkey is made. It then appears as **Passkey on Mac** (or
-   your device) under **Devices that can unlock your vault**.
+   your device) under **Devices that can unlock your Crypt**.
 
 4. No passkey for Timelapr on this device yet? Choose **Add a passkey for this device**: you sign in once more with
-   an emailed code, then the new passkey signs you in and opens the Vault from then on. If the passkey cannot open the
-   Vault in this browser, the message says so: set a PIN for this browser instead, just below.
+   an emailed code, then the new passkey signs you in and opens the Crypt from then on. If the passkey cannot open the
+   Crypt in this browser, the message says so: set a PIN for this browser instead, just below.
 
 </Steps>
 
-A passkey that syncs (iCloud Keychain, Google Password Manager) opens the Vault on every device it syncs to, without
+A passkey that syncs (iCloud Keychain, Google Password Manager) opens the Crypt on every device it syncs to, without
 setting it up again there. Windows Hello passkeys stay on one computer, so set up each Windows computer once.
-Removing a passkey in **Settings → Security** also stops it opening the Vault; your vault password still works.
+Removing a passkey in **Settings → Security** also stops it opening the Crypt; your Crypt password still works.
 
 "This device has no Face ID, Touch ID or fingerprint the browser can use" means this browser or device cannot do
 it; the password still works. On Windows it usually means Windows Hello is not set up: in Windows, open **Settings**,
@@ -111,10 +112,12 @@ then **Accounts**, then **Sign-in options**, set up a **PIN (Windows Hello)** (a
 computer has them), then reload the page. Each device is set up on its own: turning it on for your Mac does not turn
 it on for your Windows laptop.
 
-Up to 10 devices can be set up. Remove one from the same list; "That device can no longer open your vault with
-biometrics" confirms it. Your vault password and recovery key keep working everywhere.
+Up to 10 devices can be set up. Remove one from the same list; "That device can no longer open your Crypt with
+biometrics" confirms it. Your Crypt password and recovery key keep working everywhere.
 
-## Passwords
+## Credentials
+
+### Passwords
 
 - **Add a password**: the web page address, your primary login ID (email, phone or user name), optionally a
   secondary one, and the password. **Generate** makes a strong random one.
@@ -151,27 +154,28 @@ Each card looks like the card in your wallet: the number shows as its last four 
 The browser extension can fill a card into a shop's payment form: see
 [Use the browser extension](/browser-extension/use-the-extension/#fill-on-the-page).
 
-## Passkeys
+### Passkeys
 
-Your passkeys stay where you made them (your phone, laptop or security key); the Vault cannot copy them. The
-**Passkeys** tab is a record of where each passkey is, so you know which device to pick up when a site asks.
+Your passkeys stay where you made them (your phone, laptop or security key); the Crypt cannot copy them. The
+**Passkeys** list under **Credentials** is a record of where each passkey is, so you know which device to pick up when
+a site asks.
 
 ## Notes
 
 Private text such as membership numbers, Wi-Fi details, backup codes or instructions. Give each a title; the text
-is unreadable while the Vault is closed. Archive a note you no longer need, or delete it for good.
+is unreadable while the Crypt is closed. Archive a note you no longer need, or delete it for good.
 
 ## Documents
 
-Your passports, licences and certificates are the **Documents** tab of the Vault. See [Documents](/web-app/documents/).
+Your passports, licences and certificates are the **Documents** tab of the Crypt. See [Documents](/web-app/documents/).
 
 ## Settings
 
-**Change the vault password** (current password, new password, type it again) and **Delete the vault**. Deleting
+**Change the Crypt password** (current password, new password, type it again) and **Delete the Crypt**. Deleting
 removes every item and cannot be undone; your Persona is not affected.
 
-## If you forget your vault password
+## If you forget your Crypt password
 
-Open the Vault with **Use my recovery key instead**, then change the password in Settings. If you have lost both
-the password and the recovery key, the Vault cannot be opened by anyone, including Timelapr; the only option is to
+Open the Crypt with **Use my recovery key instead**, then change the password in Settings. If you have lost both
+the password and the recovery key, the Crypt cannot be opened by anyone, including Timelapr; the only option is to
 delete it and start again.
