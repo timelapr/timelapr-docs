@@ -24,7 +24,7 @@ or your device PIN. Nothing to type, nothing to guess, and it only works on the 
   minutes: **Sign in again to add a passkey** emails you a code (or lets you use a passkey you already have). The code
   allows adding that one passkey within 5 minutes, nothing else. Timelapr then emails you that a passkey was added; if
   it was not you, remove it in **Settings → Security** and contact us.
-- The same passkey also opens your [Vault](/web-app/vault/#open-it-with-your-passkey): there is no second passkey
+- The same passkey also opens your [Crypt](/web-app/vault/#open-it-with-your-passkey): there is no second passkey
   to keep.
 - To sign in, choose **Sign in with a passkey** on the sign-in page. On Windows it says **Sign in with Windows Hello**,
   and on a Mac **Sign in with Touch ID**; a passkey on your phone or a security key works from the same button.
@@ -59,7 +59,7 @@ code). The Timelapr app on your phone shows **A browser wants to sign in**:
    same on both screens; otherwise **No, it is different**.
 3. Confirm it is you with Face ID, Touch ID, your fingerprint or the app's passcode.
 
-The computer is then signed in, and your [Vault](/web-app/vault/) opens there too, sent from your phone to that one
+The computer is then signed in, and your [Crypt](/web-app/vault/) opens there too, sent from your phone to that one
 browser in a form that only it can open.
 
 ## A new device waits 72 hours

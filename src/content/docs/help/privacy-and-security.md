@@ -13,8 +13,8 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 
 | Data | You | A business you share with | Timelapr staff |
 |---|---|---|---|
-| Your Persona and documents | Yes (documents open after you unlock your Vault) | Only the items you approve, for the agreed period, masked in their screens and used to fill their forms | No ordinary access. Values are encrypted; the system decrypts them only to serve your own signed-in requests. |
-| Your Vault (passwords, cards, notes) | Yes | Never | Never: it is encrypted on your device, and the servers hold only the encrypted result. |
+| Your Persona and documents | Yes (documents open after you unlock your Crypt) | Only the items you approve, for the agreed period, masked in their screens and used to fill their forms | No ordinary access. Values are encrypted; the system decrypts them only to serve your own signed-in requests. |
+| Your Crypt (passwords, cards, notes) | Yes | Never | Never: it is encrypted on your device, and the servers hold only the encrypted result. |
 | What you shared, when, and who looked | Yes, under Sharing | Their own record of the case | Operational records only |
 
 ## How your details are protected
@@ -31,7 +31,7 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 - **Encrypted before they are stored.** Every value in your Persona is encrypted with a key that belongs to your
   Persona alone, which is itself locked by a root key kept in a separate key service. Documents and generated forms
   are encrypted the same way. The database holds unreadable text.
-- **The Vault is yours alone.** Its key is made from your vault password on your device. Timelapr cannot reset the
+- **The Crypt is yours alone.** Its key is made from your Crypt password on your device. Timelapr cannot reset the
   password, and cannot open your passwords, cards or notes. After you unlock it, it stays open while you are at the
   computer and locks after 15 minutes without the keyboard or mouse, when the screen locks, or when you choose Lock.
 - **Nothing to read over your shoulder.** Persona hides addresses, other people's names, your date of birth and
@@ -55,11 +55,11 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 
 The website sets no cookies on its public pages. When you sign in it sets a sign-in cookie that page scripts cannot
 read, and a short-lived one during Apple or Google sign-in. A few conveniences stay in your browser only (your light
-or dark choice, a referral code for 30 days, the counts from your password check, which devices can open your Vault
+or dark choice, a referral code for 30 days, the counts from your password check, which devices can open your Crypt
 with biometrics). There are no advertising or analytics cookies. The privacy notice has the full list.
 
 ## What you should do
 
-Add a passkey, save your recovery codes, keep your Vault's recovery key somewhere safe, and review **Signed-in
+Add a passkey, save your recovery codes, keep your Crypt's recovery key somewhere safe, and review **Signed-in
 devices** now and then. If you ever lose your mailbox, recover your account and let the 24-hour hold run: it exists
 to stop someone who got into your email from emptying your account in a hurry.

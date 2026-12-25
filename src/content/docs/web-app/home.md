@@ -23,9 +23,9 @@ While your Persona is below 100%, about one sign-in in three shows a card here s
 
 ## Password health
 
-If you have set up the [Vault](/web-app/vault/), Home shows the result of your last password check: how many of your
+If you have set up the [Crypt](/web-app/vault/), Home shows the result of your last password check: how many of your
 saved passwords were found in known breaches, how many are reused, how many are weak, and when you checked. The
-check runs inside the Vault (**Check your passwords**); Home only remembers the counts, never the passwords.
+check runs inside the Crypt (**Check your passwords**); Home only remembers the counts, never the passwords.
 
 The wording: **Looking strong**, **Getting there** or **Needs attention**. "Not checked against known breaches yet"
 means you have not run the check.

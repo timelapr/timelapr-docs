@@ -22,9 +22,9 @@ Every new account starts with a **14-day trial** of Solo. There is no free plan.
 | Your reusable Persona | Yes | Yes |
 | Fillable, flat and scanned PDFs and photos | Yes | Yes |
 | Share with businesses you approve | Yes | Yes |
-| Vault for passwords, cards and notes | Yes | Yes |
+| Crypt for passwords, cards and notes | Yes | Yes |
 
-**After the trial, without Solo:** your Persona, Vault and passwords keep working and nothing is deleted. Completing
+**After the trial, without Solo:** your Persona, Crypt and passwords keep working and nothing is deleted. Completing
 new forms needs Solo or extra forms, and new uploads stop at 50 MB of storage.
 
 **Need a few more forms?** Buy 5 extra completed forms for A$4.99 at any time, with or without Solo, without a
@@ -33,7 +33,7 @@ free completed forms, for up to 10 people.
 
 ## For your family: Timelapr Nuclear
 
-**A$14.99 per month** for a family of up to 5 people. Everyone keeps their own Persona and Vault; the family shares
+**A$14.99 per month** for a family of up to 5 people. Everyone keeps their own Persona and Crypt; the family shares
 60 completed forms a month and 5 GB of storage, and one person pays. Each person shares only what they choose:
 passwords, notes, documents and filled forms, with everyone or chosen people. Cards are not shared. A new family
 starts with a 14-day trial. See [Timelapr Nuclear](/nuclear/start-a-family/).
@@ -48,5 +48,5 @@ settings, and 20 GB of storage. Every workspace starts with a 14-day trial.
 ## Coming soon
 
 **Timelapr Quantum**, for enterprises: single sign-on with your identity provider, accounts created and removed with
-your directory, a company Vault with shared collections and access by group, central policies, offboarding in one
+your directory, a company Crypt with shared collections and access by group, central policies, offboarding in one
 step, and an audit history of who opened or changed shared items without the secrets. It cannot be bought yet.

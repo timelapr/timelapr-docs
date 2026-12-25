@@ -79,7 +79,7 @@ the sender has one. Nothing was used from your plan.
 ### "You have used all of your completed forms"
 
 The 14-day trial includes up to 20 completed forms. After it, completing forms needs Timelapr Solo or extra forms,
-which can be bought once payments are switched on; the plan page says so. Your Persona and Vault keep working.
+which can be bought once payments are switched on; the plan page says so. Your Persona and Crypt keep working.
 
 ## Sharing
 
@@ -92,35 +92,35 @@ to the right one. Three mismatched attempts end the invitation.
 
 It expired (14 days), was withdrawn, or has already been answered. Ask the business to send a new one.
 
-## Vault
+## Crypt
 
-### I forgot my vault password
+### I forgot my Crypt password
 
-Open the Vault with **Use my recovery key instead**, then change the password in the Vault's settings. Without the
-password and the recovery key the Vault cannot be opened by anyone, including Timelapr.
+Open the Crypt with **Use my recovery key instead**, then change the password in the Crypt's settings. Without the
+password and the recovery key the Crypt cannot be opened by anyone, including Timelapr.
 
 ### Windows offers only a phone or a security key
 
 Windows Hello is not set up on that computer. In Windows, open **Settings**, then **Accounts**, then **Sign-in
 options**, set up a **PIN (Windows Hello)** (and your fingerprint or face if the computer has them), then reload the
-page. For the Vault, also turn Windows Hello on for that computer in the Vault's settings; until then the Vault starts
-with your vault password.
+page. For the Crypt, also turn Windows Hello on for that computer in the Crypt's settings; until then the Crypt starts
+with your Crypt password.
 
 ### Face ID, Touch ID or my fingerprint is not offered
 
-Biometric unlock is set up per device: open the Vault with your password on that device and turn it on under
-**Devices that can unlock your vault**. It needs a browser and device that support passkeys with biometrics; on
+Biometric unlock is set up per device: open the Crypt with your password on that device and turn it on under
+**Devices that can unlock your Crypt**. It needs a browser and device that support passkeys with biometrics; on
 some older browsers only the password works.
 
-### "That device can no longer open your vault with biometrics"
+### "That device can no longer open your Crypt with biometrics"
 
 You removed the device, or it reached the limit of 10 devices. Turn it on again from that device.
 
-### The Vault keeps asking me to unlock
+### The Crypt keeps asking me to unlock
 
 It asks by itself once, when no Timelapr tab has it open. Once open, other pages and other Timelapr tabs use it without
 asking. It locks in every Timelapr tab after 15 minutes without using Timelapr, on **Lock now**, on sign-out, and when
-the last Timelapr tab closes; after that it waits until you choose **Unlock vault**. In the browser extension it locks
+the last Timelapr tab closes; after that it waits until you choose **Unlock Crypt**. In the browser extension it locks
 after 15 minutes without the keyboard or mouse, or when your screen locks.
 
 ### I want to take back what the extension filled
@@ -133,13 +133,13 @@ have typed over since is left as it is.
 ### No Timelapr menu appears under a sign-in field
 
 The menu shows only when **Allow on all websites** is on (bottom of the popup), and only on sites with a saved login.
-Open your Vault in the popup once on this browser so the extension learns which sites those are, then reload the page.
+Open your Crypt in the popup once on this browser so the extension learns which sites those are, then reload the page.
 If you chose **Not now** on that page, reload it.
 
 ### A card did not fill
 
 Some shops put the card fields inside their payment provider's own box, which no extension can reach. Copy the number
-from **Browse your Vault** and paste it.
+from **Browse your Crypt** and paste it.
 
 ## Timelapr Unite
 
