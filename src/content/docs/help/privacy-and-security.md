@@ -31,9 +31,12 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 - **Encrypted before they are stored.** Every value in your Persona is encrypted with a key that belongs to your
   Persona alone, which is itself locked by a root key kept in a separate key service. Documents and generated forms
   are encrypted the same way. The database holds unreadable text.
-- **The Crypt is yours alone.** Its key is made from your Crypt password on your device. Timelapr cannot reset the
-  password, and cannot open your passwords, cards or notes. After you unlock it, it stays open while you are at the
-  computer and locks after 15 minutes without the keyboard or mouse, when the screen locks, or when you choose Lock.
+- **The Crypt is yours alone.** Its key is made on your device (and a Crypt password is optional). Timelapr cannot reset
+  anything for you and cannot open your passwords, cards or notes. Your recovery key is shown once; if you lose every
+  device and the key, nobody can open the Crypt. Signing in opens it, and it never asks while you are using Timelapr:
+  after **1, 2, 5, 10 or 15 minutes** without use (15 unless you choose, in **Settings → Security → When to ask
+  again**) it asks once more, and **Lock now** locks it at once. On a shared computer, tick **This is a shared
+  computer** and it locks as soon as you close Timelapr.
 - **Nothing to read over your shoulder.** Persona hides addresses, other people's names, your date of birth and
   sensitive details until you choose them, and hides them again after 30 seconds.
 - **Sharing is explicit.** A business sees nothing until you approve exactly what is shared, for how long and for
@@ -43,9 +46,16 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
   copy. The request shows the key's fingerprint (for example `ABCD-EFGH-IJKL`), which the business can show you to
   compare. Timelapr still prepares forms from your Persona, which it can read to serve your requests, and it can see
   that a file was shared, when, how big and with whom, not what is in it.
-- **AI never sees your values.** When you allow AI, it receives the form's wording (labels, headings, field types)
-  with anything that looks like a personal detail removed first, never your Persona details. The AI model is run
-  by Amazon Web Services in Australia.
+- **AI never sees your values.** You choose in **Settings → Profile** whether Timelapr may use AI: **Ask me each time**
+  (the default), **Allow AI assistance** or **Do not use AI**. When AI is used, it receives the form's wording (labels,
+  headings, field types) with anything that looks like a personal detail removed first, never your Persona details.
+  On the live Timelapr service the AI model is run by Amazon Web Services in Australia and stays there. On Timelapr's
+  test site it is Claude, from Anthropic, outside Australia, and the page says so before you choose.
+- **Safety is your choice.** The **Safety** ring and page check what Timelapr can check about your account and saved
+  passwords. The password check sends no password anywhere (only the first 5 characters of a scrambled fingerprint
+  leave your device). The **Dark web check** of your sign-in email address is off until you turn it on: when it is on,
+  only that email address goes to a breach-checking service outside Australia, which keeps the addresses it is asked
+  about in its own logs. Turning it off stops the checks and deletes what was found.
 - **Deleting means deleting.** Deleting a record, a document, a form or your account removes the data and destroys
   its keys. Records a business keeps of what you shared stay without your name.
 - **Nothing of yours in logs or notifications.** Notifications and emails say what happened and never contain a
@@ -53,10 +63,13 @@ drafts pending legal review. Timelapr makes no compliance or certification claim
 
 ## Cookies and browser storage
 
-The website sets no cookies on its public pages. When you sign in it sets a sign-in cookie that page scripts cannot
-read, and a short-lived one during Apple or Google sign-in. A few conveniences stay in your browser only (your light
-or dark choice, a referral code for 30 days, the counts from your password check, which devices can open your Crypt
-with biometrics). There are no advertising or analytics cookies. The privacy notice has the full list.
+The website sets no cookies on its public pages, so there is **no cookie pop-up**. When you sign in it sets one
+sign-in cookie that page scripts cannot read, and a short-lived one during Apple or Google sign-in. A few conveniences
+stay in your browser only (your light or dark choice, a referral code for 30 days, the counts from your password
+check, which devices can open your Crypt with biometrics, how long to wait before asking again). There are no
+advertising or analytics cookies. The list is under **Cookies** in the footer of every page, in the privacy notice.
+If your browser blocks cookies, the sign-in and sign-up pages say **Cookies are blocked for Timelapr**: signing in needs
+the one cookie that keeps you signed in, so allow cookies for timelapr.com and reload.
 
 ## What you should do
 

@@ -69,7 +69,35 @@ On a Mac, a two-finger swipe that starts at the very right edge of the trackpad 
 Mac's own gesture, and no website can stop it. Start the swipe nearer the middle of the trackpad, or turn the gesture
 off in System Settings, Trackpad, More Gestures.
 
+### Cookies are blocked for Timelapr
+
+Your browser is blocking cookies for timelapr.com, and signing in needs the one cookie that keeps you signed in. Allow
+cookies for the site in your browser's settings and reload. Timelapr shows no cookie pop-up; the list of cookies is under
+**Cookies** in the footer.
+
+## Safety
+
+### The Safety ring says "Checking your account" or shows no password results
+
+The password results come from a check run in your Crypt on this browser. Open the Crypt, then on **Safety** choose
+**Check now** (or **Show which ones**). Only the counts are kept, in this browser. Items that do not apply yet, such as
+passwords before you have any, are left out of the score.
+
+### The Dark web check says my email address is not verified
+
+Only a confirmed email address can be checked. Confirm your address by signing in with an emailed code, then try **Turn on** again.
+
 ## Forms
+
+### A form box was left blank for me, or says my Persona has only the month or the year
+
+Timelapr never makes up a day. If a form asks for the day and your Persona holds only a month or a year for that date,
+the box is left for you. Type it on the form, or add the exact date to the record in your Persona.
+
+### The form says AI is off, or fewer answers were filled
+
+Check **Settings → Profile → How should Timelapr use AI?**. With **Do not use AI**, only the built-in rules fill a form.
+With **Ask me each time**, the Fill page asks before the first form. Your Persona details are never sent to AI either way.
 
 ### "Timelapr could not find any fields to fill in this document"
 
@@ -96,20 +124,21 @@ It expired (14 days), was withdrawn, or has already been answered. Ask the busin
 
 ### I forgot my Crypt password
 
-Open the Crypt with **Use my recovery key instead**, then change the password in the Crypt's settings. Without the
-password and the recovery key the Crypt cannot be opened by anyone, including Timelapr.
+A Crypt password is optional. Open the Crypt another way (your passkey, your passcode, **Approve on a device I already
+use**, or **Use my recovery key instead**), then set a new password in the Crypt's **Settings**. Without every device
+and the recovery key, the Crypt cannot be opened by anyone, including Timelapr.
 
 ### Windows offers only a phone or a security key
 
 Windows Hello is not set up on that computer. In Windows, open **Settings**, then **Accounts**, then **Sign-in
 options**, set up a **PIN (Windows Hello)** (and your fingerprint or face if the computer has them), then reload the
-page. For the Crypt, also turn Windows Hello on for that computer in the Crypt's settings; until then the Crypt starts
-with your Crypt password.
+page. For the Crypt, also turn Windows Hello on for that computer in the Crypt's settings; until then the Crypt opens with
+your passcode, another device of yours or your recovery key.
 
 ### Face ID, Touch ID or my fingerprint is not offered
 
-Biometric unlock is set up per device: open the Crypt with your password on that device and turn it on under
-**Devices that can unlock your Crypt**. It needs a browser and device that support passkeys with biometrics; on
+Biometric unlock is set up per device: open the Crypt on that device (with your passcode, another device or your
+recovery key) and turn it on under **Devices that can unlock your Crypt**. It needs a browser and device that support passkeys with biometrics; on
 some older browsers only the password works.
 
 ### "That device can no longer open your Crypt with biometrics"
@@ -118,10 +147,12 @@ You removed the device, or it reached the limit of 10 devices. Turn it on again 
 
 ### The Crypt keeps asking me to unlock
 
-It asks by itself once, when no Timelapr tab has it open. Once open, other pages and other Timelapr tabs use it without
-asking. It locks in every Timelapr tab after 15 minutes without using Timelapr, on **Lock now**, on sign-out, and when
-the last Timelapr tab closes; after that it waits until you choose **Unlock Crypt**. In the browser extension it locks
-after 15 minutes without the keyboard or mouse, or when your screen locks.
+Signing in with your passkey or passcode opens it, and while you use Timelapr it does not ask again: other pages and
+other Timelapr tabs use it without asking. It asks once after your own time without use, **1, 2, 5, 10 or 15 minutes**
+(15 unless you choose). If that is too often, pick a longer time in **Settings → Security → When to ask again**. It also
+locks on **Lock now** and on sign-out, and a sign-in by emailed code, Google or Apple cannot open it, so those ask once
+more. If you ticked **This is a shared computer** at sign-in, it locks when the last Timelapr tab closes. The browser
+extension follows the same time and opens separately from the website.
 
 ### I want to take back what the extension filled
 

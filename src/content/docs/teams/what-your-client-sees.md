@@ -21,11 +21,30 @@ The invitation is bound to the email address you entered for the client. They si
 account with that address; another address sees "This invitation was sent to a different email address". Three
 attempts from mismatched accounts end the invitation, and you see why.
 
+## Nothing to pay
+
+A client you invite takes part for free. They are not asked to choose a plan or pay to answer your case. A form they
+fill for your case is counted against your workspace's monthly completed forms, not their own allowance; if your
+workspace has reached its limit for the month, they are told your plan has reached its limit, never asked to pay.
+Files they send for the case do not use their own storage. They still get Timelapr's usual trial for their own use,
+but nothing in your invitation mentions plans or prices.
+
 ## Choosing what to share
 
 For every item, the client sees which of their own details would be sent, can pick another record, type a new
 value or upload a file, or leave the item out. A detail you added by hand shows your justification. Reuse is their
-choice, item by item. Then a summary, and **Approve** or **Decline** with a reason.
+choice, item by item. Then a summary, and **Approve and share** or **Decline** with a reason. **See every detail**
+shows the exact list their approval covers.
+
+**Details not in their Persona yet.** A new client's Persona is often empty. The review then offers **Answer them one
+at a time**: each missing detail is one question ("Question 2 of 9"), in the order of your request, with **Back**,
+**Next** and **Skip**. Skipped details stay open for you to ask about. An answer is used for this request only,
+unless the client ticks **Also keep this in my Persona**. They can also choose **See everything at once**.
+
+**Histories.** For each history you asked for, the client sees one section with your reason and the records that fall
+in the period, most recent first, each ticked. Records with no dates are listed apart and unticked. Gaps in homes or
+jobs are shown with a link to add the missing record in their Persona. They can share the ticked records, choose
+**I had none in this period**, or not share the history.
 
 ## After approval
 

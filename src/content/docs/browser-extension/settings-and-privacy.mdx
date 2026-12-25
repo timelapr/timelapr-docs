@@ -1,0 +1,40 @@
+---
+title: Extension settings and privacy
+description: Keeping answers, identity numbers, permissions, what the extension can see, and disconnecting.
+sidebar:
+  order: 6
+---
+
+## Keep answers you type on websites
+
+**Keep answers you type on websites** is a setting in your Timelapr profile on the web. It is on by default. On a page
+you fill with the extension, what you type where Timelapr had nothing is kept, encrypted, in your Persona, so the next
+website or form that asks the same is filled for you. Passwords, card numbers and codes are never kept, and neither are
+answers on sensitive topics such as health or beliefs. Turn it off and nothing you type on websites is kept.
+
+## Identity numbers
+
+Passport and licence numbers are filled by the extension only when you have turned on **Let the extension use your
+open Crypt** (in your Crypt on the Timelapr website; you confirm it is you once) and your Crypt is open in the
+extension. They are filled only on secure (https) pages, and not on a new device during its first days. If a number is not
+filled, the extension says why, and you type it yourself. Each identity-number fill is listed in your activity on the web.
+
+## What the extension can see
+
+- **Permissions**: the extension asks for the browser's `activeTab`, `scripting`, `storage`, `alarms`, `sidePanel` and
+  `idle` permissions. `idle` tells it only whether the computer is active, idle or locked. It has no host permissions
+  until you choose **Allow on all websites**, and then only to show its menu and handle passkeys.
+- **Nothing runs in the background on pages** until you click, apart from the in-page menu once you allow it.
+- Your fingerprint or face never leaves your computer.
+- A web page cannot read inside the Timelapr menu, and only Timelapr's own website may send the extension a message,
+  and only to lock it.
+
+## Turn in-page filling off
+
+At the bottom of the popup, **Turn off in-page filling** removes the menu from web pages and Timelapr stops keeping
+passkeys. **Allow on all websites** turns it back on.
+
+## Disconnect
+
+**Disconnect** removes everything the extension kept on this browser, and Timelapr forgets its PIN. See
+[Unlock and lock](/browser-extension/unlock-and-lock/).

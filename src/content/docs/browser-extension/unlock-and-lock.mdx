@@ -1,0 +1,55 @@
+---
+title: Unlock and lock
+description: Set up your Crypt on this browser, unlock with Touch ID, Windows Hello or a PIN, and when the extension locks again.
+sidebar:
+  order: 2
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+## Set up your Crypt on this browser
+
+The first time you open the extension after connecting, it asks **Set up your Crypt on this browser**. You need a
+Crypt in Timelapr first. It opens once with a secret you already have, then your computer takes over.
+
+<Steps>
+
+1. Type your **Crypt password** once. If you never set one, the box asks for your **recovery key** instead.
+
+2. Keep **Unlock with Touch ID** (on a Mac) or **Unlock with Windows Hello** (on Windows) ticked, so your computer's
+   own check unlocks the Crypt. Your fingerprint or face never leaves your computer.
+
+3. Under **Your 6-digit PIN**, type a PIN twice. It is required, so there is always a way in where Touch ID or Windows
+   Hello is not available, and it is yours alone: everyone in a family sets their own. PINs like 000000 or 123456 are
+   refused. Five wrong PINs remove it; you then unlock with your Crypt password or recovery key and set a new one.
+
+4. Choose **Unlock and save**.
+
+</Steps>
+
+Forgot your PIN or password? **Open Timelapr** takes you to your Crypt, where you can open it another way and make a
+new recovery key; then set up this browser again.
+
+## While you are at the computer
+
+After you unlock with Touch ID, Windows Hello or your PIN, the Crypt stays unlocked in this browser while you work:
+the popup, the side panel and the Timelapr menu on web pages all use it, and switching tabs does not lock it. It asks
+again:
+
+- after the minutes you chose, with no keyboard or mouse use, or while your computer's **screen is locked** for that
+  long;
+- when the browser restarts;
+- when you choose **Lock** (in the account menu);
+- when you lock Timelapr on the web or the phone app, or sign out or delete your Crypt on the web.
+
+You choose the minutes in Timelapr on the web, under **Crypt → Settings**: 1, 2, 5, 10 or 15, and it is 15 unless you
+change it. It is one setting for all your devices. The same choice applies to the phone app.
+
+**Unlock settings** (at the bottom of the popup) says when it will ask again, and lets you turn Touch ID or Windows
+Hello on or off and change your PIN, for this browser only. The PIN can be changed but not removed.
+
+**Use your Crypt password** (or **Use my recovery key**) is always another way in. Saving or using a passkey still asks
+every time.
+
+
+The extension never hands your open Crypt to a web page, including Timelapr's own pages.

@@ -5,9 +5,10 @@ sidebar:
   order: 2
 ---
 
-:::caution[Indicative only]
-Prices are ideas Timelapr is testing, not final prices. Whether Nuclear can be bought depends on whether payments are
-switched on, which the Family page tells you plainly. Amounts are in Australian dollars.
+:::caution[Payments are not switched on yet]
+Stripe is not connected, so Nuclear cannot be bought today: the **Subscribe to Timelapr Nuclear** button describes
+what will happen once payments are on. The 14-day trial works. Prices are ideas Timelapr is testing, not final
+prices. Amounts are in Australian dollars.
 :::
 
 | | 14-day trial | Nuclear |
@@ -19,7 +20,7 @@ switched on, which the Family page tells you plainly. Amounts are in Australian 
 | Each person's own Persona and Crypt | Yes | Yes |
 | Sharing in the family | Yes | Yes |
 
-**Settings → Family** shows the family's plan (trial, active or ending), how much of the month's allowance the
+**Settings → Family** shows the family's plan (a **Trial** badge during the trial, then active or ending), how much of the month's allowance the
 family has used, and who pays.
 
 ## Who pays

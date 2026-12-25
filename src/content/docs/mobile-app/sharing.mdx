@@ -21,11 +21,13 @@ import { Steps } from '@astrojs/starlight/components'
 
 3. If you are not signed in, sign in with the email address the invitation was sent to.
 
-4. **Choose what to share.** Each item shows the detail that would be sent; pick a different record, type a new
-   value, or leave an item out. Items about other people and highly sensitive items are confirmed one by one. If
-   asked **Use for other applications too?**, decide whether later cases may reuse this answer.
+4. Choose **Choose what to share** (or **Decline**). Each item shows the detail that would be sent; pick a different
+   record, type a new value, or leave an item out. Items about other people and highly sensitive items are confirmed
+   one by one. If asked **Use for other applications too?**, decide whether later cases may reuse this answer.
 
-5. Read **What was shared**, then **Approve** or **Decline** with a reason.
+5. Check the summary of what will be shared and what will not, then choose **Approve and share**. **Go back and
+   change** returns to your choices; **Decline instead** asks for a reason. Highly sensitive details need you to
+   confirm it is you first, and nothing is shared until you do. **What was shared** then shows what went.
 
 </Steps>
 
@@ -35,12 +37,13 @@ Some steps, such as uploading a file for a document the business asked for, may 
 ## Forms to approve
 
 When a business has Timelapr fill forms from what you shared, you check each form before the business can use it
-(the business never sees your details). The **Forms to approve** card at the top of the Sharing tab shows how many
-are waiting.
+(the business never sees your details). The **Forms to approve** card at the top of the Sharing screen
+(**Check 2 forms**, or **Open forms to approve** when none are waiting) shows how many are waiting. The same screen
+opens from **Profile → Sharing → Forms to approve**.
 
 <Steps>
 
-1. Open **Forms to approve** and choose **Open** on each form. The finished PDF opens in the share sheet so you can
+1. Open **Forms to approve** and choose **Open** followed by the form's name. The finished PDF opens in the share sheet so you can
    read it; the copy is deleted when the sheet closes.
 
 2. Tick **I have opened and checked this form**, then **Approve**. Or choose **Ask for changes**, say what is wrong
@@ -48,9 +51,12 @@ are waiting.
 
 </Steps>
 
-## The Sharing tab
+## The Sharing screen
 
-**All sharing** lists each sharing as **Being shared** or **Not sharing**. Open one for **What was shared**, **When
+Sharing is not a tab: it opens above the tabs, from **What you share** on Home or on Profile. Requests you have not
+answered yet are listed first as **New request** (or **Opened, not answered**), each with **Review the request**.
+Below them, each sharing shows as **Sharing**, **Stopped** or **Expired**, with **Reusable** when later cases may use
+it. Choose **View details** on one for **What was shared**, **When
 sharing ends**, **Who has looked at it** ("Nobody has opened it yet" until they do), **Where this is used**, and
 **Stop sharing for this case**. Stopping takes effect at once; the app explains that copies the business already
-exported cannot be recalled. **Refresh what you have shared** reloads the list.
+exported cannot be recalled. **Refresh** reloads the list. A notice about a new request or a form to approve opens the right screen.

@@ -1,6 +1,6 @@
 ---
 title: Use the browser extension
-description: Connect the extension, set up your Crypt on this browser, unlock once, and fill sign-ins, cards and forms on any website, with Undo.
+description: What the Timelapr extension does, and how to connect it to your account with a passkey, your phone or an emailed code.
 sidebar:
   order: 1
 ---
@@ -8,107 +8,53 @@ sidebar:
 import { Steps } from '@astrojs/starlight/components'
 
 :::note
-The Timelapr extension for Chrome and Edge is not in the Chrome Web Store yet. This page describes how it works once
-it is available.
+The Timelapr extension for Chrome and Edge is not in the Chrome Web Store yet. These pages describe how it works once
+it is available. It needs Chrome or Edge version 127 or later.
 :::
 
-Clicking the Timelapr button in your browser's toolbar opens a small window. The arrow at the top enlarges it; **Open
-in side panel** keeps Timelapr open beside the page; the account menu opens the full Timelapr app in a new tab.
+The extension fills web pages from your Persona and your Crypt, only when you ask, and never submits anything for you.
+Click the Timelapr button in your browser's toolbar to open a small window (the popup). In it:
+
+- The arrow at the top enlarges the popup. **Open in side panel** keeps Timelapr open beside the page, which is where
+  you answer what your Persona lacks (see [Fill a web form](/browser-extension/fill-a-web-form/)).
+- The account menu opens the full Timelapr app in a new tab (**Open Timelapr in a new tab**) and has **Lock**.
+- Once connected, the popup is headed **Fill this page** and shows **Connected as** your account.
+
+The other pages in this section:
+
+- [Unlock and lock](/browser-extension/unlock-and-lock/): how the Crypt opens in your browser and when it locks.
+- [Fill a web form](/browser-extension/fill-a-web-form/): **Scan this page**, **Fill this form from your Persona**, Undo,
+  and answering what your Persona lacks.
+- [Sign in, cards and passkeys](/browser-extension/sign-in-and-passwords/): the in-page menu, new passwords, cards at
+  checkout, family logins and passkeys.
+- [Change a password](/browser-extension/change-a-password/): **Change your password**, **Update my Crypt** and
+  **Keep my old password**.
+- [Extension settings and privacy](/browser-extension/settings-and-privacy/): keeping answers, identity numbers,
+  permissions and **Disconnect**.
 
 ## Connect it once
 
-Choose one of the ways on **Connect to Timelapr**:
+The first time, the popup says **Connect to Timelapr**: "Fill forms from your Persona and open your Crypt in this
+browser. Nothing is read or filled until you click." Choose one of the ways, passkey first:
 
-- **Sign in with Touch ID** (or Windows Hello): opens Timelapr in a new tab, where your passkey approves this browser.
-  Paste the code the extension shows (it is copied for you) and choose **Approve**.
-- **Approve on my phone**: in the Timelapr app, go to **Profile**, then **Connect a browser**, type the code and approve.
-- **Sign in with email instead**: type your email address, then the 6-digit code Timelapr emails you.
+- **Sign in with Touch ID** (or **Sign in with Windows Hello**): opens a Timelapr tab at the connect page, where your
+  passkey approves this browser with one check. The popup shows **Finish in the Timelapr tab** and a code; the code is
+  copied for you. Paste it in the tab and choose **Approve**. If you lose the tab, **Open Timelapr again**.
+- **Approve on my phone**: in the Timelapr app, go to **Profile → Security → Connect a browser**, type the code and
+  approve it. With no phone app, **Approve in Timelapr on the web**, then open the extension again.
+- **Sign in with email instead**: type your email address, then the 6-digit code Timelapr emails you. This works only
+  for an account that already exists; if you are new, create your account in the app first.
 
-Right after connecting, the extension asks once whether it may **Fill right on web pages?** (see
-[Fill on the page](#fill-on-the-page)). Choose **Allow on all websites** or **Not now**; you can change it later at the
-bottom of the popup.
+If you cancel in Timelapr, the popup says the connection was declined. A code that expires needs a new start.
 
-## Set up your Crypt on this browser
+Right after connecting, the extension asks once whether it may fill right on web pages (**Allow on all websites** or
+**Not now**; see [Sign in, cards and passkeys](/browser-extension/sign-in-and-passwords/)). You can change it later at
+the bottom of the popup.
 
-The first time you open the extension after connecting, it asks you to set up your Crypt on this browser. You need a
-Crypt in Timelapr first: if you do not have one, choose **Set up your Crypt**.
-
-<Steps>
-
-1. Type your **Crypt password** once.
-
-2. Keep **Unlock with Touch ID** (on a Mac) or **Unlock with Windows Hello** (on Windows) ticked, so your computer's
-   own check unlocks the Crypt. Your fingerprint or face never leaves your computer.
-
-3. Under **Your 6-digit PIN**, type a PIN twice. It is required, so there is always a way in where Touch ID or Windows
-   Hello is not available, and it is yours alone: everyone in a family sets their own. PINs like 000000 or 123456 are
-   refused. Five wrong PINs remove it; you then unlock with your Crypt password and set a new one.
-
-4. Choose **Unlock and save**.
-
-</Steps>
-
-## Unlock once while you are at the computer
-
-After you unlock with Touch ID, Windows Hello or your PIN, the Crypt stays unlocked in this browser while you work:
-the popup, the side panel and the menu on web pages all use it, and switching tabs does not lock it. It asks again:
-
-- after **15 minutes without the keyboard or mouse**;
-- when your computer's **screen locks**;
-- when the browser restarts;
-- when you choose **Lock**.
-
-Saving or using a passkey still asks every time. **Use your Crypt password** is always another way in.
-
-## In the popup
-
-Once unlocked:
-
-- **Scan this page** fills the form you are looking at from your Persona, straight away: there is nothing to tick.
-  The list then shows what was filled, each with **Undo**, and **Undo everything Timelapr filled** takes it all back.
-  Undo empties only a field that still holds what Timelapr wrote, so anything you typed over stays.
-- A field Timelapr is not sure about, or one the website asked browsers not to fill, is not filled by itself: it is
-  listed under **Left for you to decide** with **Fill it**. Fields Timelapr cannot fill (nothing saved yet, a passport
-  number, another person's details) are listed with the reason. Nothing is ever submitted for you.
-- **Crypt logins for this site** lists the logins saved for the website in front. **Fill** puts your ID and password
-  into its sign-in form (nothing is submitted); **Copy username** and **Copy password** copy them.
-- **Browse your Crypt** lists all your logins, cards, passkeys and notes, with search. Values stay hidden until you
-  choose **Show**; the copy buttons copy without showing them. Leaving the list hides everything again. A card can be
-  filled into the payment page in front with **Fill**.
-- **Lock** locks at once. **Unlock settings** turns Touch ID or Windows Hello on or off and changes your PIN, for this
-  browser only.
-
-## Fill on the page
-
-With **Allow on all websites** on, a small Timelapr menu appears under:
-
-- a **sign-in field** on a site where you have a saved login: **Sign in with Timelapr**;
-- a **card field** on a payment page, when you have a saved card: **Fill a card from your Crypt**;
-- a **personal-details field** on a form (name, address, phone, date of birth): **Fill this form from your Persona**.
-
-Choosing it opens a small Timelapr window for that page. Pick the login or card (for a form, Timelapr fills it as
-**Scan this page** does), and Timelapr fills the page; the window then closes. It asks for Touch ID, Windows Hello or
-your PIN only when the Crypt is locked. Nothing is
-submitted for you. **Not now**, or the Escape key, hides the menu for that kind of field until the page is loaded
-again.
-
-The menu itself holds none of your details, and accepts a click only when the browser reports it fully visible: a page
-cannot hide it or click it for you. Sign-in menus appear once you have opened your Crypt in the popup at least once on
-this browser, which is when the extension learns which sites you have logins for (it keeps only scrambled site
-names).
-
-Card fields that a shop puts inside its payment provider's own box (common at large checkouts) cannot be reached by
-any extension. Use the copy buttons in **Browse your Crypt** and paste there instead.
-
-Chrome asks you to let Timelapr "read and change all your data on all websites" to show this menu. Timelapr only
-watches for those fields and for passkey requests, and fills only when you choose.
-
-## Passkeys
-
-With **Allow on all websites** on, Timelapr can also keep passkeys for websites. When a site asks to create one, a
-Timelapr window asks you to unlock and approve **Save passkey**; when a site where Timelapr keeps a passkey asks you to
-sign in, you unlock and pick the passkey. You can always choose to save or use a passkey somewhere else instead.
+Then the extension asks you to [set up your Crypt on this browser](/browser-extension/unlock-and-lock/#set-up-your-crypt-on-this-browser).
+You need a Crypt in Timelapr first; if you do not have one, choose **Set up your Crypt** in the popup.
 
 ## Disconnect
 
-**Disconnect** removes everything the extension kept on this browser, and Timelapr forgets its PIN.
+**Disconnect** at the bottom of the popup removes everything the extension kept on this browser, including its PIN.
+Your account and Crypt are not touched.

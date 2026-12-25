@@ -9,7 +9,7 @@ Timelapr has no account password. You sign in with one of these, and you can use
 
 ## Email code
 
-Type your email address and choose **Email me a code**, then type the 6-digit code from the email. The code works
+Type your email address and choose **Email me a sign-in code**, then type the 6-digit code from the email. The code works
 for 10 minutes and for one sign-in only. A notice is emailed whenever a new device signs in.
 
 ## Passkey
@@ -24,8 +24,9 @@ or your device PIN. Nothing to type, nothing to guess, and it only works on the 
   minutes: **Sign in again to add a passkey** emails you a code (or lets you use a passkey you already have). The code
   allows adding that one passkey within 5 minutes, nothing else. Timelapr then emails you that a passkey was added; if
   it was not you, remove it in **Settings → Security** and contact us.
-- The same passkey also opens your [Crypt](/web-app/vault/#open-it-with-your-passkey): there is no second passkey
-  to keep.
+- The same passkey also opens your [Crypt](/web-app/vault/#open-it-with-your-passkey): signing in with it opens the
+  Crypt too, so there is no second passkey to keep and no second prompt. A code by email, Google or Apple cannot open
+  the Crypt, so those ask once more.
 - To sign in, choose **Sign in with a passkey** on the sign-in page. On Windows it says **Sign in with Windows Hello**,
   and on a Mac **Sign in with Touch ID**; a passkey on your phone or a security key works from the same button.
 - Windows offers only "iPhone, iPad or Android device" or "Security key" until Windows Hello is set up: in Windows,
@@ -109,6 +110,11 @@ Security → Google**. Disconnecting it later leaves email codes and passkeys wo
 Once you have added and confirmed an Australian mobile number in **Settings → Security → Text message codes**, you
 can ask for the code by text instead of email. Text codes are not switched on in every environment yet; the option
 only appears when it is available.
+
+## "This is a shared computer"
+
+On the sign-in page, tick **This is a shared computer** and Timelapr keeps nothing on that browser to open your Crypt
+again: it locks as soon as you close the last Timelapr tab. Sign out when you are done.
 
 ## "Confirm it is you"
 
