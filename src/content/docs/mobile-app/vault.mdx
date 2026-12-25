@@ -1,84 +1,129 @@
 ---
 title: Crypt on your phone
-description: Passwords, cards, passkey records and secure notes, encrypted on your phone and opened with Face ID, Touch ID or your fingerprint.
+description: Passwords, passkey records, cards and notes, encrypted on your phone and opened with the same unlock as the app.
 sidebar:
   order: 6
 ---
 
 import { Steps, Tabs, TabItem } from '@astrojs/starlight/components'
 
-The **Crypt** tab holds the same Crypt as the web app: your website logins, payment cards, passkey records and
-secure notes. Everything in it is encrypted on your phone with a key made from your Crypt password; Timelapr's
-servers store only the encrypted result and cannot open it, and a business never sees it.
+The **Crypt** tab holds the same Crypt as the web app: your website logins, passkey records, payment and other cards,
+and secure notes. Everything in it is locked with a key that only you have. Timelapr's servers store only the
+encrypted result and cannot open it, and a business never sees it.
 
-## Set up or open your Crypt
+## Your key and your recovery key
 
-If you already set up the Crypt on the web, the phone asks for your **Crypt password** the first time (or your
-recovery key, with **Use my recovery key instead**). Otherwise the tab shows **Set up your Crypt password**: choose a
-password of at least 12 characters, type it again, choose **Create my Crypt**, and **keep your recovery key**: copy
-it or write it down, tick that you have, and choose **Open my Crypt**. Without the password and this key, nobody can
-open the Crypt, including Timelapr.
+You do not have to choose a Crypt password on the phone. When you first sign in, **Make this device yours** asks for a
+6-digit passcode (see [Sign in on your phone](/mobile-app/sign-in/)). If you are new, your Crypt key is made on the
+phone at that point and the app shows **Save your recovery key**:
 
-The Crypt locks after 10 minutes without a touch, whenever you leave the app, and when you choose **Lock the Crypt**.
-The locked Crypt opens with, in this order: Face ID, Touch ID or your fingerprint; **Use my passcode for the Crypt**
-(the 6-digit passcode of the [app lock](/mobile-app/profile-and-security/#app-lock)); your Crypt password; your
-recovery key.
+- It is one key for all your devices. It opens your Crypt when no device of yours can. It is shown only now, and
+  Timelapr has no copy.
+- Choose **Save a copy** or **Copy**, then type the last characters of your saved copy to show you have it, and choose
+  **I have saved it**. **I will save it later** is there, but Home keeps a **Save your recovery key** card until you do.
 
-## Open it with your face or fingerprint
+Without a device that opens your Crypt, or this key, nobody can open the Crypt, including Timelapr.
+
+## Opening the Crypt
+
+The Crypt opens when you unlock the app: Face ID, Touch ID or your fingerprint, or your 6-digit Timelapr passcode. You
+are never asked again while you are using the app; it asks after the time you chose in **When to ask again**, each
+time you open the app after closing it, and after more than 2 minutes in another app. See
+[Locking and unlocking](/mobile-app/profile-and-security/#locking-and-unlocking). The padlock at the top right of every
+screen locks the app and the Crypt at once.
+
+If the Crypt is still locked when you open the tab, **Your Crypt is locked** offers, in this order: **Use Face ID**
+(or Touch ID, or your fingerprint), **Use my passcode**, **Use a device I already use**, **Use my Crypt password**
+(if you set one) and **Use my recovery key**. A card on the Crypt tab can also offer **One unlock for the app and the
+Crypt**, so that your passcode or Face ID opens both.
+
+## Open your Crypt on a new phone
+
+If your account already has a Crypt key from another device, a new phone opens it once, from **Open your Crypt on this
+phone**. From then on this phone's own Face ID or passcode opens it. Choose how:
 
 <Steps>
 
-1. Open the Crypt with your password, then choose **Settings** in the Crypt.
+1. **Use a device I already use** and **Ask my other device**. The new phone shows 6 digits.
 
-2. Under **Unlock with Face ID** (or Touch ID, or your fingerprint), type your Crypt password and choose **Turn on
-   Face ID**. Your phone asks for its biometric check once to confirm.
+2. On the device you already use, the app shows **Open your Crypt on a new iPhone?** (or the browser or phone). Only
+   say yes if you are setting it up yourself, right now. Choose **Continue**, type the 6 digits the new device shows
+   and confirm it is you. If someone told you the digits, or sent them to you, say no: they would get into your
+   Crypt. **No, it was not me** and **No, do not open it** refuse the request.
 
-3. From then on, the locked Crypt offers **Unlock with Face ID** first. If that fails or you cancel it, **Use my
-   Crypt password instead** appears; the recovery key is always offered too.
+3. The new phone says **Approved** and opens the Crypt.
 
 </Steps>
 
-<Tabs syncKey="platform">
-  <TabItem label="iPhone and iPad" icon="apple">
-    The phone's secret is kept in the iOS Keychain behind Face ID or Touch ID, for this device only (it is never
-    backed up or copied to another device). Removing the phone from **Devices that can unlock your Crypt**, here or
-    on the web, makes that secret useless.
-  </TabItem>
-  <TabItem label="Android" icon="android">
-    The phone's secret is kept in the Android Keystore-backed store behind your fingerprint or face unlock, for this
-    device only. Removing the phone from **Devices that can unlock your Crypt**, here or on the web, makes that
-    secret useless.
-  </TabItem>
-</Tabs>
+You can also type your **Crypt password** (if you set one) or your **recovery key**. **Later** skips it: your Persona
+and forms work without it, and the Crypt asks when you open it. If you ask several times in a row, wait a few minutes
+or open it another way. If the new device is still in its 72-hour wait, approving it from a device you already use
+also ends that wait.
 
-Your phone appears in the web app's device list as "iPhone", "iPad" or "Android phone". Up to 10 devices can be set
-up across phones and browsers.
+## The sections
 
-## Passwords, cards, passkeys and notes
+Swipe sideways, or tap, to move between the four sections of the **Crypt section** wheel. Each shows how many items it
+holds.
 
-The Crypt's sections work as on the web ([Crypt](/web-app/vault/)): **Credentials**, **Cards**, **Notes** and
-**Settings**. Swipe sideways, or tap the arrows, to move between them. **Credentials** has a switch at the top,
-**Passwords** or **Passkeys**: tap one to see that list.
+### Credentials
 
-- **Passwords** (under Credentials): add a login (web page address, login ID, password with **Generate**), search by site or login,
-  **Copy the password**, and **Check your passwords** against known breaches (only the first five characters of a
-  scrambled form of each password leave the phone). The result shows in your Core on Home.
-- **Cards**, in four folders: **Financial** (debit and credit cards), **Government** (driver licence, Medicare,
-  NDIS, concession cards), **Crypto** (crypto debit cards) and **Rewards** (loyalty cards such as flybuys). Each card
-  is drawn like the kind of card it is, with its number hidden until you tap the eye; a payment card shows its number,
-  expiry and code for 30 seconds. A rewards card can show its member number as a barcode for the checkout.
-  **Also use for forms** on a government card copies its number (and expiry) into your Persona, so forms can use it.
-  Expired cards move to **Archived** by themselves, where you can **Delete permanently**. Government and rewards cards
-  are never offered on a payment form.
-- **Passkeys** (under Credentials): a record of where each passkey lives, so you know which device to pick up.
-- **Notes**: private text, locked while the Crypt is closed; archive or delete for good.
+**Credentials** has a switch at the top, **Passwords** or **Passkeys**.
 
-## Settings
+- **Passwords**: add a login (**Add a password**: web page address, login ID, password with **Generate**), search by
+  site or login, and **Copy the password**. **Check your passwords** compares your saved passwords with known breaches
+  (only the first five characters of a scrambled form of each password leave the phone); weak ones are marked
+  **Weak**. The result shows on the [Safety screen](/mobile-app/home-and-details/#safety). To change a password,
+  open the login: **Change password on the site** opens the site's own change-password page, and Timelapr has a new
+  strong password ready to copy. Until you save it, your old password stays in your Crypt.
+- **Passkeys**: a record of where each passkey lives (**Add a passkey record**), so you know which device to pick up.
 
-**Change the Crypt password** (it also makes a new recovery key; the old key stops working) and **Delete the
-Crypt**, which removes every item on every device and asks you to confirm it is you. Your Persona is not affected.
+### Cards
 
-## AutoFill in other apps (iPhone)
+Cards are in four folders: **Financial** (debit and credit cards), **Government** (driver licence, Medicare, NDIS,
+concession cards), **Crypto** (crypto debit cards) and **Rewards** (loyalty cards such as flybuys).
+
+- **Financial** and **Crypto** cards have two lists, **In use** and **Archived**. A payment card shows its number,
+  expiry and code for 30 seconds when you choose to see it. **Move to Archived** keeps a card out of the way;
+  **Back in use** returns it; **Delete permanently** removes it. An expired card is marked **Expired** and moves to
+  Archived by itself.
+- **Government** and **Rewards** cards are drawn like the kind of card they are, with the number hidden until you tap
+  the eye. A rewards card can show its member number as a barcode for the checkout. **Also use for forms** on a
+  government card copies its number (and expiry) into your Persona, so forms can use it. You can **Archive** or
+  **Delete** a card.
+
+Government and rewards cards are never offered on a payment form.
+
+### Notes
+
+Private text, locked while the Crypt is closed. **Add a note**, **Archive** it (switch on **Show archived** to see
+archived notes) or delete it for good.
+
+### Settings
+
+- **Devices that open your Crypt**: each opens it with its own Face ID, Touch ID, fingerprint or Windows Hello.
+  **Remove** a device you no longer use. Up to 10 devices can be set up across phones and browsers.
+- **Recovery key**: **Make a new recovery key**. It replaces the old one, which stops working.
+- **Crypt password**: optional. **Add a Crypt password**, **Change the Crypt password** or **Remove the Crypt
+  password**.
+- **Delete the Crypt**: removes every item on every device and asks you to confirm it is you. Your Persona is not
+  affected.
+
+Your phone appears in the web app's device list as "iPhone", "iPad" or "Android phone". Turn Face ID, Touch ID or your
+fingerprint on or off in **Profile → Security → Unlock with Face ID**.
+
+## Share with family
+
+If you are on Timelapr Nuclear (a family of up to five), a password or a note has **Share with family**. Choose
+**Everyone in the family** (people who join later get it too) or **People I choose**, then **Share**. It is sealed on
+your phone for the people you choose, and Timelapr cannot read it. When you change it in your Crypt, they see the change.
+**Stop sharing** ends it. Anyone you share a password with can copy it; if someone who could see it leaves the family,
+the app asks you to change it.
+
+Items shared with you are listed under your own, marked **Shared by** and the person's name, to copy and, on the
+iPhone, to fill. Only the person who shared an item can change it. A person who has not opened their Crypt on a family
+device yet gets the item the next time one opens. To add people to the family, use the web app (Settings, Family).
+
+## AutoFill in other apps
 
 Timelapr can fill your Crypt's logins in Safari and in other apps, like the iPhone's own Passwords app does.
 
@@ -88,4 +133,17 @@ Timelapr can fill your Crypt's logins in Safari and in other apps, like the iPho
 
 Each password is kept for AutoFill in the iPhone's Keychain, on this phone only and never backed up, and the iPhone
 asks for Face ID, Touch ID or your passcode every time one is filled. Everything is removed when you turn AutoFill off,
-sign out, or delete the Crypt. Android's autofill is not available yet.
+sign out, or delete the Crypt.
+
+<Tabs syncKey="platform">
+  <TabItem label="iPhone and iPad" icon="apple">
+    The phone's secret is kept in the iOS Keychain behind Face ID or Touch ID, for this device only (it is never
+    backed up or copied to another device). Removing the phone from **Devices that open your Crypt**, here or on the
+    web, makes that secret useless.
+  </TabItem>
+  <TabItem label="Android" icon="android">
+    The phone's secret is kept in the Android Keystore-backed store behind your fingerprint or face unlock, for this
+    device only. Removing the phone from **Devices that open your Crypt**, here or on the web, makes that secret
+    useless. AutoFill for Android is built but has not been tested on a phone yet.
+  </TabItem>
+</Tabs>

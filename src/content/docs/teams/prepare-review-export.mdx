@@ -24,9 +24,10 @@ it never replaces answers someone prepared or typed. If anything stops it (a for
 that does not pass the form's checks, a client who shared nothing), the case waits for you and the steps below work
 as before. To add an answer left open, enter it and create the PDF again; the client checks the new PDF.
 
-**Review before the client sees it.** To have someone on your team look at the forms first, an owner or admin turns on
-**Review before the client sees it** in the workspace settings. Timelapr then fills the forms and sends them for review
-instead of to the client. Once a reviewer approves them, ask the client to check them as usual.
+**Review before the client sees it.** To have someone on your team look at the forms first, an owner or administrator
+turns on **A team member reviews filled forms first** (in the **Review before the client sees it** card in Settings).
+It is off by default. Timelapr then fills the forms and sends them for review instead of to the client. Once a
+reviewer approves them, the client is asked to check them as usual; the client's own check always stays.
 
 ## When you have the completed forms
 
@@ -46,7 +47,8 @@ form again, or asking your client for more, starts the 7 days again once the new
 1. Open the case and choose **Prepare forms**, then **Start preparing**. Timelapr fills each attached form from the
    information the client shared, by rules only: nothing from a case is ever sent to an AI service.
 
-2. Open each form and go through its answers. Rows show the field, where the answer comes from and its status. For
+2. Open each form and go through its answers. Rows show the field, where the answer comes from (which client detail
+   and version it was filled from) and its status. For
    each row you can accept it (**This looks right**), **Enter a value** of your own where the form needs something
    only your business knows (it is marked **A business value**), or leave it for later. Client values stay masked.
 
@@ -80,14 +82,19 @@ see the status on the case; nothing can be exported until the client has approve
 
 <Steps>
 
-1. Open **Export**. **Export the approved forms** builds one package: the finished PDFs and a manifest that says
-   where every answer came from. The manifest holds no answers.
+1. Open **Export**. Under **Documents to include**, untick any shared document the case does not need: fewer
+   documents leave Timelapr. Choose **Export approved forms** (**Export again** if the case was exported before).
+   It builds one package: the finished PDFs and a manifest that says where every answer came from. The manifest
+   holds no answers.
 
-2. Choose **Download ZIP**. "Download started. Your client has been told." The client sees the export in their
-   sharing history as a copy that left Timelapr. Documents your client shared are sealed for your team: your browser
-   opens them with your own key (unlock your Crypt if asked) and saves the package with the opened files.
+2. Choose **Download ZIP**. Exporting and downloading ask you to **Confirm it is you** (a fresh sign-in check). "Download started. Your client has been told." The client sees the export in their sharing
+   history as a copy that left Timelapr. Each export can be downloaded for seven days, while your client's sharing
+   is still active. Documents and filled forms your client shared are sealed for your team: your browser opens them
+   with your own key (unlock your Crypt if asked) and saves the package with the opened files.
 
 </Steps>
+
+Your role needs to be case manager, administrator or owner to export; others see "Your role cannot export".
 
 Exported copies are outside Timelapr: if the client later stops sharing, those copies are not recalled, and the
 client is told so. Keep them as you would any client file.

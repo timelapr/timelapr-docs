@@ -1,59 +1,87 @@
 ---
-title: Profile, app lock and your data
-description: Your name, AI choice, Persona reminders, notifications, app lock, signed-in devices, and downloading or deleting your account.
+title: Profile, locking and your data
+description: Your name, AI choice, reminders, notifications, locking and unlocking, signed-in devices, and downloading or deleting your account.
 sidebar:
   order: 8
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components'
 
-The **Profile** tab holds your account settings on the phone.
+The **Profile** tab holds your account settings on the phone, in this order: **Your account**, **How Timelapr uses AI**,
+**Persona reminders**, **Your plan**, **Invite friends**, **Sharing**, **Security**, **Notifications** and **Your data
+and account**, with **Sign out** at the bottom.
 
 ## Your account
 
 **Display name** (up to 120 characters; **Save name**), and **How Timelapr uses AI**: AI helps read documents and
-fill forms, answers matched with AI help are highlighted for you to check, and you can change this at any time.
+fill forms, you still check every answer, and you can change this at any time.
 
 **Persona reminders**: **Remind me to complete my Persona** is on until you turn it off. It is the same setting as on
 the web. See [Your Persona at 100%](/getting-started/your-persona-at-100/#reminders).
+
+**Your plan** shows your plan, the completed forms you have used, storage and credits.
 
 ## Invite friends
 
 Your referral link, with **Share your link** to send it through any app. When a friend creates an account through
 it you both receive free completed forms (the card says how many, and for how many friends).
 
+## Sharing
+
+**What you share** and **Forms to approve** open [Sharing](/mobile-app/sharing/).
+
 ## Notifications
 
-**Allow notifications** to be reminded before a document expires and to hear about security changes. A notification
-shows a short title only, never your details. If notifications are off for Timelapr, **Open device settings** takes
-you to the switch.
+**View notifications** opens your list (**Mark all as read**, **Show more**); it shows how many are unread. **Allow
+notifications** switches on push, to be reminded before a document expires and to hear about security changes. A
+push notification shows only "You have a new update", never your details. Open the app to see what it is about. If
+notifications are off for Timelapr, **Open device settings** takes you to the switch.
 
-## App lock
+<a id="app-lock"></a>
 
-The app lock is always on. You chose its 6-digit passcode when you first signed in (**Make this device yours**), and
-the app covers the screen in the app switcher so nothing is readable there. **Timelapr is locked** opens it with:
+## Locking and unlocking
 
-1. Face ID, Touch ID or your fingerprint, if you allowed it;
+Timelapr locks your Persona and your Crypt behind one unlock. You set it up with a 6-digit passcode when you first
+signed in (**Make this device yours**), and the app covers the screen in the app switcher so nothing is readable
+there.
+
+**When it asks:**
+
+- When you open the app after closing it fully (Face ID, Touch ID, your fingerprint or your passcode).
+- When you have been in another app for more than 2 minutes (shorter if you chose a shorter time below). The two
+  minutes are so you can paste something there.
+- After the time you chose in **When to ask again** without a touch. It never asks while you are using the app.
+- Straight away when you tap the padlock **Lock Timelapr** at the top right of every screen. It closes, and the app
+  and the Crypt lock together. Nothing asks for Face ID until you tap **Unlock**.
+
+**When to ask again** (under **Security**) is **1 minute**, **2 minutes**, **5 minutes**, **10 minutes** or **15
+minutes**; the default is 15. It applies to all your devices, and the extension uses it too.
+
+**Timelapr is locked** opens with:
+
+1. Face ID, Touch ID or your fingerprint, if you allowed it (**Unlock**, or **Unlock with Face ID**);
 2. **Use my passcode**: your 6-digit passcode;
 3. **Email me a code**: a code to your email address opens the app lock only, never your Crypt.
 
 Five wrong passcodes remove the passcode from this phone; the app then stays locked until biometrics or an emailed
-code opens it; then you can choose a new one. **Sign out instead** is always there.
+code opens it, and you can choose a new one. **Sign out instead** is always there.
 
 <Tabs syncKey="platform">
   <TabItem label="iPhone and iPad" icon="apple">
-    Uses Face ID or Touch ID, with your device passcode as the fallback. The first time, iOS asks: "Timelapr uses
+    Uses Face ID or Touch ID, with the Timelapr passcode as the back-up. The first time, iOS asks: "Timelapr uses
     Face ID to unlock the app and keep your Persona and Crypt private."
   </TabItem>
   <TabItem label="Android" icon="android">
-    Uses your fingerprint or face unlock, with your screen lock (PIN, pattern or password) as the fallback.
+    Uses your fingerprint or face unlock, with the Timelapr passcode as the back-up.
   </TabItem>
 </Tabs>
 
-The same passcode also opens your [Crypt](/mobile-app/vault/) on this phone, after Face ID or your fingerprint.
-
 ## Security
 
+- **Unlock with Face ID** (or Touch ID, or your fingerprint): opens the app and your Crypt together. Your passcode keeps
+  working as the back-up.
+- **Change passcode**: type your current passcode, then a new one twice. The new passcode opens the app and your
+  Crypt on this device.
 - **Sign in with your passcode**: let this phone's passcode sign you in, not only unlock the app
   ([device passcode](/getting-started/ways-to-sign-in/#device-passcode)). Turning it on may ask you to confirm it is
   you.
@@ -62,7 +90,14 @@ The same passcode also opens your [Crypt](/mobile-app/vault/) on this phone, aft
   offers **Yes, that was me** (ends its wait, after you confirm it is you) and **No, sign it out**. **Sign out this
   device** or **Sign out of all other devices** (the latter asks you to confirm it is you). A notice about a new
   device opens this screen.
-- Passkeys are managed on timelapr.com when the app says they are not available in this version.
+- **Connect a browser**: type the code the browser extension shows and approve it. See
+  [Use the browser extension](/browser-extension/use-the-extension/).
+- Passkeys can be used to sign in and to confirm sensitive actions when this version of the app supports them;
+  otherwise the app says so and you add one on timelapr.com.
+
+Your phone also approves things for your other devices: a sign-in on a computer
+([Sign in on your phone](/mobile-app/sign-in/#approving-a-sign-in-on-a-computer)) and a request to open your Crypt on a
+new device ([Crypt on your phone](/mobile-app/vault/#open-your-crypt-on-a-new-phone)).
 
 ## Your data and account
 
@@ -70,4 +105,4 @@ The same passcode also opens your [Crypt](/mobile-app/vault/) on this phone, aft
   minute) and opens the share sheet. You can ask for 3 copies a day; each link works once within 24 hours.
 - **Delete my account** schedules deletion 14 days ahead. Until then the app shows "Your account is scheduled for
   deletion" with **Cancel the deletion**. After that, "The deletion has started and can no longer be cancelled."
-- **Sign out on this device** ends this session only.
+- **Sign out** ends this session only.

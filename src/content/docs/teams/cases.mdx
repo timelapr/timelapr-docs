@@ -63,7 +63,8 @@ can only be changed while the case is a draft. A plan limit on cases or forms sh
 
 **Who fills the forms.** Choose per case: **Your team fills them** (your team prepares the forms from what the client
 shares) or **Your client fills them** (the client fills each form in their own Timelapr, from their Persona, and
-approves what is shared).
+approves what is shared). Either way, a form completed for the case counts against your workspace's monthly
+completed forms, never against your client's own plan.
 
 Forms can come from:
 
@@ -82,9 +83,17 @@ Forms can come from:
 Timelapr derives the request from the attached forms: every mapped field becomes a detail to ask for, grouped and
 labelled in plain words, with the reason ("needed for" the form) written for the client.
 
-- **Add a detail to the request** for something the forms do not ask for. Choose it from the catalogue and write
-  **Why do you need this?** (20 to 500 characters); the client reads your reason. Restricted identifiers can never
-  be requested.
+- **Add a detail** (and **Add a document**) for something the forms do not ask for. Choose it from the catalogue and
+  write **Why do you need this?** (20 to 500 characters); the client reads your reason. Restricted identifiers can
+  never be requested.
+- **Add a history** asks for every record of one kind over a period, such as every home in the last 5 years. Choose
+  the kind (Homes, Jobs, Study, Travel, Other names, Citizenships, Visas or Identity documents), the period (the last
+  1, 2, 3, 5 or 10 years, or the whole life), write why (20 to 500 characters), and say whether the client must
+  provide it. Up to 10 histories per request. Highly sensitive details are never part of a history: ask for those one
+  by one. A history appears under **Also requested** with a **History** badge, and a case that asks only for details
+  and histories can be sent without any form. Your client sees each history as its own section and can share the
+  records in the period, say "I had none in this period", or leave it out. Once shared, each detail is named like
+  "Home 1: City".
 - Mark details **Required**, ask for **documents** by kind with a justification, and add a **Note to your client**.
 - **Request settings** set the terms the client agrees to: the **access period** (1 to 365 days, 90 by default),
   whether you ask to **reuse** the answer for later cases (with **What the reuse would cover**, 20 to 300
@@ -101,7 +110,8 @@ These terms are frozen the moment the request is sent.
    email address.
 
 2. Choose **Send**. "Request sent to your client" confirms it; the client receives an invitation link that works
-   for 14 days.
+   for 14 days. The client is not asked to pay or choose a plan to answer: see
+   [What your client sees](/teams/what-your-client-sees/).
 
 3. Watch the invitation's status: **Sent**, **Opened**, **Answered** or **Declined** (with the client's reason), or
    **Ended** when it expired or you withdrew it (**Invitation withdrawn**).
@@ -110,15 +120,43 @@ These terms are frozen the moment the request is sent.
 
 ## Shared files are sealed
 
-A document or filled form your client shares shows **Sealed for your team**. Choosing **Download** opens it in your
-browser with your own key (unlock your Crypt if asked), checks it is exactly the file your client shared, and saves
-it. If it says you do not have access yet, an owner or administrator lets you in on the **Team** page.
+A document or filled form your client shares shows **Sealed for your team**. Timelapr's server seals it with your
+workspace's public key when your client approves it, and holds no key that opens it. Choosing **Download** opens it
+in your browser with your own key (unlock your Crypt if asked), checks it is exactly the file your client shared, and
+saves it. If it says you do not have access yet, an owner or administrator lets you in on the **Team** page.
+See [Sealed files](/teams/team-and-roles/#sealed-files).
+
+## What the case still needs
+
+Once the request has gone to your client, the case shows **What the case still needs**: everything the case asked
+for, and who acts next. It is about whether the information is complete for your review. It does not say whether an
+application will succeed. At the top it says, for example, "8 of 11 required things are ready." ("All 11 required
+things are ready." when they are), with a progress bar.
+
+The list has three groups:
+
+- **For your team**: things that are stuck, with why and what to do. If your client did not share something, ask
+  again, mark it not applicable, or go ahead without it.
+- **Waiting for your client**: things your client has not answered yet.
+- **Done**: things that are provided or marked not applicable.
+
+People who can edit the case can mark a row **Not applicable** or **Depends on something**. A dialog asks for a
+reason or note of 10 to 280 characters; **your client never sees it**. **Take back** removes the mark. Marking the
+last missing thing as not applicable can make the case **Ready for processing** by itself, and taking the mark back
+returns it to **Information incomplete** if something is missing again. Once preparation has started a mark is
+recorded but does not change the case.
+
+**Check before the review** lists what to look at in what the client shared, for members who may see the shared
+information: an identity document or visa that is **out of date** (its expiry date has passed), and **gaps between
+homes** (days between two shared homes that no home covers). It shows the record's name and one sentence, never a
+value or a date. A check does not change the figure or the case status.
 
 ## Case status, timeline and closing
 
 The case moves through **Draft → Invitation sent → Awaiting client → Ready for processing** (or **Information
 incomplete**, when the client left something out) **→ Processing → Awaiting review → Approved → Exported →
-Closed**. The **Case timeline** records every step with who did it.
+Closed**. When your team fills the forms, Timelapr goes ahead by itself once the client shares, so you may see the
+case move on without pressing anything. The **Case timeline** records every step with who did it.
 
 If the client left some details out, you can **Ask your client for more** (a follow-up request) or let the case go
 ahead without them ("The case goes ahead without the missing information", for someone who can edit the case).

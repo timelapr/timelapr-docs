@@ -1,6 +1,6 @@
 ---
 title: Install the app
-description: The Timelapr app for iPhone and Android, what it needs, and where to get it.
+description: The Timelapr app for iPhone and Android, what it needs, and what is in it.
 sidebar:
   order: 1
 ---
@@ -11,36 +11,50 @@ The Timelapr app is a native app for iPhone and Android, not a wrapped website. 
 web app: what you add on your phone is in your Persona on the web a moment later, and the other way round.
 
 :::caution[Availability]
-The app is being prepared for the App Store and Google Play. Until it is listed there, it cannot be installed by the
-public; these pages describe the app as it is built, so they are ready when it is.
+The app is not in the App Store or Google Play yet, so the public cannot install it today. These pages describe the
+app as it is built, so they are ready when it is listed. The iPhone app is the one that has been tested on real
+phones. Push notifications and AutoFill on Android are built but have not been tested on an Android phone yet.
 :::
 
 <Tabs syncKey="platform">
   <TabItem label="iPhone and iPad" icon="apple">
-    - Search for **Timelapr** in the App Store and install it. The app runs on iPhone and iPad.
-    - For **app lock** you need Face ID or Touch ID set up on the device, or a device passcode.
+    - When it is listed, search for **Timelapr** in the App Store.
+    - To unlock the app you need Face ID or Touch ID set up on the device, or a device passcode. Timelapr also asks
+      you for its own 6-digit passcode.
     - The app asks for the **camera** only when you choose to take a photo of a document, and reads a photo from
       your library only when you choose one. It never asks for your contacts, location or microphone.
   </TabItem>
   <TabItem label="Android" icon="android">
-    - Search for **Timelapr** in Google Play and install it.
-    - For **app lock** you need a fingerprint, face unlock or screen lock set up on the device.
+    - When it is listed, search for **Timelapr** in Google Play.
+    - To unlock the app you need a fingerprint, face unlock or screen lock set up on the device. Timelapr also asks
+      you for its own 6-digit passcode.
     - The app asks for the **camera** only when you choose to take a photo of a document. It does not ask for
       storage, microphone or location permissions.
   </TabItem>
 </Tabs>
 
-## What the app does
+## What is in the app
 
-Everything on the web except Timelapr Unite: **Home** with your Core, your **Persona**, **Documents** with the
-camera, **Fill Form**, your **Crypt** (passwords, cards, passkey records and notes, opened with Face ID, Touch ID or
-your fingerprint), **Sharing** with the forms businesses ask you to approve, notifications, and your **Profile** with
-app lock, your signed-in devices and your referral link. Timelapr Unite (workspaces) is on the web; the phone app
-links you there where it matters.
+Five tabs sit in a bar at the bottom of the screen:
+
+| Tab | What it holds |
+|---|---|
+| **Home** | Two rings, **Persona** (how complete it is) and **Safety**; **Profile completeness**; **Upcoming expiries**; your plan; shortcuts. See [Home and your details](/mobile-app/home-and-details/). |
+| **Persona** | Your details, as a ring of chapters, with **Documents** at the top. |
+| **Fill Form** | Fill a PDF form from your Persona. See [Fill a form on your phone](/mobile-app/fill-a-form/). |
+| **Crypt** | Passwords, passkey records, cards and notes. See [Crypt on your phone](/mobile-app/vault/). |
+| **Profile** | Your account, security, notifications, privacy, your plan and your referral link. |
+
+Some screens open above the tabs: [Documents](/mobile-app/documents/), [Sharing](/mobile-app/sharing/) (from Home and
+Profile) and your notifications (**View notifications** in Profile). Timelapr Unite (workspaces for businesses) is on
+the web; the phone app links you there where it matters.
 
 ## Keeping it safe on a phone
 
 - Your sign-in is kept in the device's secure storage and removed when you sign out.
-- With [app lock](/mobile-app/profile-and-security/#app-lock) on, the app locks when you open it and after 30
-  seconds in the background, and hides its contents in the app switcher.
+- The app asks for Face ID, Touch ID, your fingerprint or your Timelapr passcode when you open it after closing it,
+  and after you have been away from it for more than 2 minutes. A padlock at the top right of every screen locks it at
+  once. See [Locking and unlocking](/mobile-app/profile-and-security/#locking-and-unlocking).
+- The app hides its contents in the app switcher.
 - Files you download are deleted from the phone after the share sheet closes.
+- A notification shows only "You have a new update". Open the app to see what it is about.

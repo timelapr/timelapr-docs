@@ -1,23 +1,30 @@
 ---
 title: Settings
-description: Profile, sign-in methods and devices, privacy and your data, and your plan.
+description: Profile and AI choice, sign-in methods, devices and when Timelapr asks again, your plan, family and privacy.
 sidebar:
   order: 7
 ---
 
-**Settings** has four sections, listed on the left.
+**Settings** has five sections, listed on the left: **Profile**, **Security**, **Plan**, **Family** and **Privacy**.
 
 ## Profile
 
-Your display name (up to 120 characters), your language and time zone, whether Timelapr may use AI assistance for
-your forms (optional, change it any time; it only affects how fields are matched, never what is sent), whether
-you want occasional news by email, and **Persona reminders** (on until you turn them off; see
-[Your Persona at 100%](/getting-started/your-persona-at-100/#reminders)).
+- **Display name** (up to 120 characters), **Language and region** and **Time zone**.
+- **How should Timelapr use AI?**: **Ask me each time** (the default), **Allow AI assistance** or **Do not use AI**. It
+  affects only how form fields are matched, never what is sent about you. See
+  [AI and your forms](/web-app/fill-a-form/#ai-and-your-forms). On the live service AI stays in Australia.
+- **Email me occasional Timelapr news**.
+- **Persona reminders** (on until you turn them off; see
+  [Your Persona at 100%](/getting-started/your-persona-at-100/#reminders)).
+- **Keep answers you type on websites**: with the browser extension, what you type where Timelapr had nothing is kept,
+  encrypted, in your Persona, so the next website or form is filled for you. Passwords, card numbers and codes are never
+  kept.
 
 ## Security
 
 | Card | What you can do |
 |---|---|
+| **When to ask again** | How long Timelapr may go unused before it asks for Face ID, Touch ID or your passcode again: **1 minute**, **2 minutes**, **5 minutes**, **10 minutes** or **15 minutes** (15 unless you choose). Timelapr never asks while you are using it, and the choice applies to all your devices. See [Open your Crypt](/web-app/vault/#open-your-crypt). |
 | **Passkeys** | Add a passkey, rename it (for example "Work laptop") or remove it. Removing asks you to confirm it is you. |
 | **Text message codes** | Add an Australian mobile number; Timelapr texts a code to confirm it is yours. Afterwards you can sign in with a texted code where available. Removing the number stops text codes; email codes and passkeys keep working. |
 | **Google** | Connect or disconnect a Google account. Disconnecting stops Google sign-in for this account only. |

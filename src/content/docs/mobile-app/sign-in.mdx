@@ -7,35 +7,43 @@ sidebar:
 
 import { Steps } from '@astrojs/starlight/components'
 
+## Create an account
+
 <Steps>
 
-1. Open the app. On the welcome screen type your **email address** and choose **Email me a code**. "Enter once. Use
+1. Open the app and choose **Create an account**. Type your **email address**, tick **I accept the terms of use** and
+   **I accept the privacy notice** (each has a link to read it), then choose **Create account**. "Enter once. Use
    everywhere." means it: there is no password.
 
-2. Type the 6-digit code from the email. **Send a new code** if it did not arrive; use the newest email.
+2. Type the 6-digit code from the email and choose **Confirm and continue**. **Send a new code** sends another; use
+   the newest email.
 
-3. New to Timelapr? Tick **I accept the terms of use** and **I accept the privacy notice** (both open to read), then
-   choose **Continue**.
+3. The app asks **What should we call you?** (a first name or nickname; it is only shown to you and the people you
+   choose to share with), **How should Timelapr use AI?** (not ticked unless you choose it) and whether to **Email me
+   occasional Timelapr news (optional)**. Choose **Continue to Timelapr**.
 
-4. On first sign-in the app asks **What should we call you?** (a first name or nickname; it is only shown to you and
-   the people you choose to share with), **How should Timelapr use AI?** (not ticked unless you choose it) and
-   whether to **Email me occasional Timelapr news**. Choose **Continue to Timelapr**.
+4. **Make this device yours**: choose a 6-digit passcode and type it again. It opens Timelapr and your Crypt on this
+   phone, and it can sign you in here again without an emailed code. Runs like 123456 and repeats like 112233 are
+   refused. Choose **Save and use Face ID** (or Touch ID, or your fingerprint) to let your face or finger open the
+   app too, or **Save, passcode only**.
 
-5. **Make this device yours**: choose a 6-digit passcode and type it again. It unlocks the app on this phone, and can
-   sign you in here later. Runs like 123456 and repeats like 112233 are refused. **Save passcode** also lets Face ID,
-   Touch ID or your fingerprint open the app; **Save, passcode only** does not.
+5. If you are new to Timelapr, your Crypt key is made on the phone and the app shows your **recovery key**. See
+   [Crypt on your phone](/mobile-app/vault/#your-key-and-your-recovery-key).
+
+6. Home opens **Let's build your Persona**: the same questions as on the web, one part at a time. See
+   [Your Persona at 100%](/getting-started/your-persona-at-100/).
 
 </Steps>
 
-**Sign in with a passkey** appears when passkeys are available in your version of the app. Where the app says
-"Passkeys are not available in this version of the app", add and use passkeys on timelapr.com for now.
+## Sign in again
 
-## Sign in with your device passcode
+Type your email address and choose **Email me a code**, then the 6 digits and **Sign in**. If this phone already has
+a passcode that can sign you in, the screen asks for **Your passcode** first, with **Sign in another way** below it.
+**Sign in with a passkey** appears when passkeys are available in your version of the app; where it is not, add and
+use passkeys on timelapr.com. **Use my device passcode** is also offered after an emailed code.
 
-When this phone's passcode can sign you in (turn it on in **Profile → Security → Sign in with your passcode**), the
-sign-in screen asks for **Your passcode** first, with **Sign in another way** below it. After an emailed code it also
-offers **Use my device passcode**. Five wrong passcodes switch it off on this phone. See
-[Device passcode](/getting-started/ways-to-sign-in/#device-passcode).
+Turn the passcode sign-in on or off in **Profile → Security → Sign in with your passcode**. Five wrong passcodes
+switch it off on this phone. See [Device passcode](/getting-started/ways-to-sign-in/#device-passcode).
 
 ## A new phone waits 72 hours
 
@@ -46,8 +54,15 @@ before it can export, delete, approve sharing or change how you sign in. Approve
 
 ## Approving a sign-in on a computer
 
-When a computer asks **Approve on my phone**, this phone shows **A browser wants to sign in**. Check the code matches,
-then confirm it is you. See [Approve on my phone](/getting-started/ways-to-sign-in/#approve-on-my-phone).
+When a computer asks **Approve on my phone**, this phone shows **A browser wants to sign in** ("Only continue if you
+are signing in on a laptop or computer right now"). Choose **Continue**, then check that **Does the laptop show this
+code?** matches the code on the computer and choose **Yes, it matches** (or **No, it is different**). Last, confirm
+it is you, with Face ID or your passcode. **No, it was not me** ends the request. See
+[Approve on my phone](/getting-started/ways-to-sign-in/#approve-on-my-phone) and, for the extension,
+[Connect the extension](/browser-extension/use-the-extension/#connect-it-once).
+
+To connect a browser from the phone instead, go to **Profile → Security → Connect a browser**, type the code the
+extension shows and approve it.
 
 ## Staying signed in
 
@@ -57,5 +72,4 @@ account): sign in again with a code.
 
 ## Switching accounts
 
-On the welcome screen, **Use a different email** starts again. From inside the app, **Profile → Sign out on this
-device**.
+On the sign-in screen, **Use a different email** starts again. From inside the app, **Profile → Sign out**.

@@ -9,16 +9,19 @@ import { Steps } from '@astrojs/starlight/components'
 
 <Steps>
 
-1. Open the **Fill Form** tab and choose **Choose a PDF**. Pick the form from your files.
+1. Open the **Fill Form** tab (**Upload a form**) and choose **Choose a PDF**. Pick the form from your files.
 
-2. Decide whether to tick **Use AI assistance for this form** (the AI service only ever sees field labels, never
-   your details), then choose **Upload**.
+2. Decide whether to tick **Use AI assistance for this form**, then choose **Upload**. Timelapr always starts with
+   its built-in rules, which match fields to your Persona without any AI. If you tick the box, the form's wording
+   (field names, labels and types) is also sent to an AI provider to help with fields the rules could not match. Your
+   saved details are never sent for matching. The form itself can contain personal or third-party information, so
+   the provider may see what is printed on it. On production, form reading by AI runs in Australia only.
 
 3. Wait while the form is read: "Working on it" shows progress. This usually takes under a minute.
 
 4. **Your form is filled in.** One line says how much Timelapr filled and how much is left for you. Below it:
    - **Yes or No first**: the questions that decide which parts of the form apply to you. A No folds away the boxes
-     it would have opened.
+     it would have opened. **Remember this** keeps a No answered from a list in your Persona (for example "Do you have children?") for next time.
    - The form **part by part**, each with how much is filled and what is left for you. **Waiting on a Yes or No
      above** names the parts that only apply after one; **Show: does not apply to you** opens the parts your answers
      closed, each with why.
@@ -30,9 +33,13 @@ import { Steps } from '@astrojs/starlight/components'
      **Change where this comes from** to pick another detail from your Persona, type an answer yourself (tick
      **Save this to my Persona** to keep it), or clear it.
 
-   If the PDF has no fillable fields, or is a scan or a photo, a note at the top says how Timelapr found the places
-   to write. Check where each answer landed on the filled form. Only a missing required answer or an invalid one
-   stops the download.
+   Fillable PDFs (the kind with boxes you can tap and type into) work best. A flat or scanned PDF is read by where
+   its boxes sit on the page, and every answer placed that way is marked for you to check. A password-protected PDF
+   can't be filled, and Timelapr says why. Check where each answer landed on the filled form. Only a missing required answer or an invalid one stops the
+   download.
+
+   A box that asks for your **Occupation** uses the job title of your current job when your Personal details has no
+   occupation.
 
 5. Where the form asks for documents, choose one from your Documents for each place.
 
@@ -46,5 +53,5 @@ import { Steps } from '@astrojs/starlight/components'
 **All forms** lists what you have filled, with how long Timelapr keeps each (30 days for the upload and your
 answers, 90 days for the finished PDF). **Fill another form** starts again; **Delete this form** removes one now.
 
-**Completed forms used** shows your plan's allowance (up to 20 during the 14-day trial, 20 a month on Solo). If reading a form
+**Completed forms used** shows your plan's allowance (see **Your plan** on Home and Profile for your numbers). If reading a form
 fails, nothing is used from your plan, and the app offers **Try another form**.

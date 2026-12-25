@@ -27,11 +27,12 @@ Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
 
 1. Open **Fill**, choose **Upload a form**, then the file, and **Upload and read this form**.
 
-2. The first time, Timelapr asks **Use AI to understand your forms?** With AI, Timelapr reads what each field asks for
-   and fills it from your Persona. Only the form's wording (labels, headings, field types) is sent, to an AI model
-   run by Amazon Web Services in Australia, with anything that looks like a personal detail removed first. Your Persona
-   details are never sent: Timelapr fills them in itself. Choose **Yes, use AI** or **No, built-in rules only**.
-   Timelapr asks once; change it any time in Settings.
+2. If your AI setting is **Ask me each time** (the default), Timelapr asks **Use AI to understand your forms?** With
+   AI, Timelapr reads what each field asks for and fills it from your Persona. Only the form's wording (labels,
+   headings, field types) is sent, with anything that looks like a personal detail removed first. Your Persona details
+   are never sent: Timelapr fills them in itself. Choose **Yes, use AI** or **No, built-in rules only**. Timelapr asks
+   once and remembers your choice; change it any time in **Settings → Profile**. If you already chose, the page shows
+   whether AI assistance is on or off, with **Change in Settings**. See [AI and your forms](#ai-and-your-forms).
 
 3. Timelapr reads the whole form first, as a list of questions: which boxes belong to one Yes/No or choice
    question, which rows of a table are "address 1, address 2", and which questions only apply if an earlier answer
@@ -56,7 +57,20 @@ Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
    answers No only when you have said there was nothing else for a span covering the whole period. An older record
    is never taken as a No, and a record without dates leaves the question for you.
 
-6. **Your form, part by part.** What is left is listed in the form's own parts, under the form's own headings (by
+6. **Answer them one at a time.** For a form with many questions, **We read the whole form** offers **Answer them one
+   at a time**. It shows one printed question at a time, with where it is on the form (for example "Part 2 · Question
+   5 · page 3"), the quick Yes/No checks first, and how many are left. A Yes or No takes one tap (**Yes** or **No**);
+   other questions show their boxes and **Next**. Each answer goes straight onto the form. Parts that do not apply to
+   you are skipped, as the form itself says. Where a form has room for several people or children, Timelapr asks **Is
+   there another child to add?** (**Yes, add child 2** or **No, that is everyone**) before each one after the first.
+   **Skip for now, I will write it by hand** leaves a question blank, and **See everything at once** goes back to the
+   full list.
+
+   At the end, **Still right?** lists the answers reused from what you told Timelapr on earlier forms and kept in your
+   Persona. Choose **All still right**, or **Change** beside one. You can ignore the one-at-a-time screen and use the
+   list below instead.
+
+7. **Your form, part by part.** What is left is listed in the form's own parts, under the form's own headings (by
    page where a form has no headings Timelapr can read), each with how much is filled and how much is left for you.
    A Yes or No answer folds the boxes it opens: say you have no other citizenship, and the rows about other
    citizenships are folded away. Answer what is left where it is listed: it stays in place while you work. Below
@@ -71,7 +85,7 @@ Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
    sensitive, about someone else, read from a scan, or where Timelapr was unsure), details your Persona does not hold
    yet, and documents to attach.
 
-7. **Change an answer** shows every answer (**Show all answers**). For any field you can:
+8. **Change an answer** shows every answer (**Show all answers**). For any field you can:
    - leave it when it is right (**This looks right** marks it checked);
    - choose **Where should this answer come from?** to pick a different Persona detail;
    - type your own answer;
@@ -80,7 +94,7 @@ Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
    **Next field to fix** jumps to the next one that needs you. Only a missing required answer or an invalid one stops
    the download.
 
-8. Choose **Fill and download**. Timelapr writes the PDF, keeping each form's own font size, removes any scripts the
+9. Choose **Fill and download**. Timelapr writes the PDF, keeping each form's own font size, removes any scripts the
    original contained, and the file downloads by itself as soon as it is ready. Downloading counts as your approval
    of every answer filled in. The page keeps a **Download filled form** button for later.
 
@@ -88,6 +102,40 @@ Up to 25 MB and 50 pages. Encrypted and password-protected PDFs are refused.
    `tenancy-application_filled_20261130_1045.pdf` (the time is in your profile's time zone).
 
 </Steps>
+
+## Where an answer came from
+
+Under each answer, one line says where it came from, so you can judge it:
+
+- **From your Persona: Passport - Document number (version 3, you confirmed it on 4 Nov 2026)**: the Persona detail
+  the answer uses and its version. A version you have not looked at says "not reviewed yet". A detail Timelapr worked
+  out from others says how.
+- **Changed by you from your Persona: ... (version N).**: you typed over a filled answer. The line then says what
+  happens to your Persona: **You saved it to your Persona**, **For this form only: your Persona keeps its value**, or
+  that your Persona keeps its value unless you save the answer to it.
+- **Typed by you**, for an answer in a box Timelapr had nothing for.
+- **Matched with AI help: please check it**, **Timelapr is not very sure about this match**, **Highly sensitive**,
+  **About someone else** and **Several Persona records match** mark answers that deserve a second look.
+
+A box asking for **Occupation** uses the occupation in your personal details. If there is none, it uses the job title
+of your current job, and the source line says so. With two current jobs, only past jobs, or a current job without a
+title, the box is left for you.
+
+A form never gets a made-up day: where your Persona holds only a month or a year and the form asks for the day, the box
+is left for you and says why. See
+[Dates you only know to the month or year](/web-app/persona/#dates-you-only-know-to-the-month-or-year).
+
+## AI and your forms
+
+Whether Timelapr may use AI on your forms is your choice, under **Settings → Profile → How should Timelapr use AI?**:
+**Ask me each time**, **Allow AI assistance** or **Do not use AI**. With AI off, only Timelapr's built-in rules fill a
+form, and some forms get fewer answers. AI only helps read what a box asks for: it never receives your Persona details,
+and anything it suggests is a reference to a kind of detail, not a value. Answers matched with AI help are highlighted
+for you to check.
+
+On the live Timelapr service, AI runs on an AI model operated by Amazon Web Services in Australia, and your forms'
+wording stays in Australia. On Timelapr's test site (staging) it uses Claude, an AI model from Anthropic that runs
+outside Australia, and the page says so before you choose.
 
 ## Form history
 

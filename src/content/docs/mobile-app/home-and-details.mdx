@@ -1,6 +1,6 @@
 ---
 title: Home and your details
-description: The Home tab, and the Persona tab where your details live on the phone.
+description: The Home tab with its two rings, Safety, and the Persona tab where your details live on the phone.
 sidebar:
   order: 3
 ---
@@ -9,42 +9,76 @@ import { Steps } from '@astrojs/starlight/components'
 
 ## Home
 
-The first tab shows your **Core** (one score from how complete your Persona is and how safe your saved passwords
-are, with **Check your passwords** leading to the Crypt), **Profile completeness** (how much of the essentials forms ask
-for you have answered, part by part; it counts what is filled in, not whether it is correct, and a part that may not
-apply to you has **Does not apply to you? Say so**), **Upcoming expiries**
-(documents about to expire or already expired) and three shortcuts: **Add your details**, **Fill a form** and
-**Upload a document**.
+The first tab greets you ("Welcome back") and shows:
+
+- **Persona and Safety**: two rings.
+  - The **Persona** ring is how much of the essentials forms ask for you have answered. Tap it to open your Persona.
+  - The **Safety** ring is a percentage over "Safe", with a few words under it: **Looking strong**, **Getting there**,
+    **Needs attention** or **At risk**. Tap it to open [the Safety screen](#safety).
+- Four buttons: **Fill a form**, **Add your details**, **Upload a document** and **What you share**.
+- **Profile completeness**: how much of the essentials you have answered, part by part. It counts what is filled in,
+  not whether it is correct, and a part that may not apply to you has **Does not apply to you? Say so**.
+- **Upcoming expiries**: documents about to expire or already expired.
+- **Your plan**: your plan, how many completed forms you have used, storage and credits.
+
+If you have not made your Crypt key yet, or not confirmed that you saved your recovery key, a card at the top says so
+(**Set up your Crypt** or **Save your recovery key**).
 
 After your first sign-in, Home opens **Let's build your Persona**: the same questions as on the web, one part at a
 time. While your Persona is below 100%, opening or unlocking the app sometimes shows a sheet suggesting one open part
 (about one time in three). See [Your Persona at 100%](/getting-started/your-persona-at-100/).
 
+## Safety
+
+The **Safety** screen shows **Your safety score**. It counts what Timelapr can check, so a high score is a good
+sign, not a guarantee. Under it:
+
+- **Fix next** lists what is still to do, the things that count most first. These can be: add a passkey for signing
+  in, save your recovery key, get Timelapr on your phone, saved passwords found in known data breaches, logins that
+  share a password, and weak passwords. Each says why it matters.
+- **Already done** lists what you have already sorted.
+
+To check your saved passwords, open your Crypt first. **Check now** compares them with a public list of passwords
+seen in data breaches, and looks for reused and weak ones. Only the first 5 characters of a scrambled form of each
+password leave the phone, and only the counts are kept on it.
+
+For a login that needs changing, two buttons help:
+
+- **Change password** opens the site's own change-password page in your browser.
+- **Save the new password** opens that login in your Crypt with a strong new password ready. Copy it, use it on the
+  site, then save it. Until you save it, your old password stays in your Crypt.
+
+### Dark web check
+
+The **Dark web check** is optional and off until you turn it on. It checks whether your sign-in email address is in
+known data breaches, now and then once a week. Choose **Turn on**, read what it does, and choose **I agree, check my
+email**. The result reads **Not found on the dark web** or **Found on the dark web**. For each breach you can choose
+**Change password** and **Mark as dealt with** (or **Mark as still to deal with**). **Turn off** stops it. Your email
+address must be verified to use it. Have I Been Pwned is named only in the small credit under the results.
+
 ## Your details: the Persona tab
 
-Your details are under the **Persona** tab, the same data as on the web. A **Documents** card at the top opens your
-documents. Below it, a quick start of the record types and what each is for:
+Your details are under the **Persona** tab, the same data as on the web.
 
-| Record | What the app says |
-|---|---|
-| **Personal details** | Your name and date of birth are what most forms ask for first. |
-| **Contact details** | An email address and a mobile number save a lot of typing. |
-| **Addresses** | Add where you live once, and every form that asks can use it. |
-| **Identity documents** | Add a passport or licence number for forms that need one. Numbers are hidden until you reveal them. |
-| **Education** | Schools, courses and qualifications, ready for applications. |
-| **Employment** | Employers and roles, ready for applications and references. |
-| **Household members** | Partners, children and other people who share your household. |
-| **Emergency contacts** | Someone to call in an emergency. |
-| **Additional information** | Anything else you fill in often, such as a membership number. |
+- A **Documents** card at the top, with **Open documents**.
+- A ring of **chapters**, one for each part of a life: **Born**, **Names**, **Learning**, **Work**,
+  **Relationships**, **Parents and siblings**, **Travel**, **Homes** and **Citizenship and documents**. Swipe sideways
+  to turn the ring one chapter, or tap a card on the side or an arrow. Under the ring are the chapter's name and how
+  many records it holds. VoiceOver and TalkBack treat it as one adjustable control.
+- Under the ring, the records of the chapter in front, each with how complete it is, and a button to add another
+  (for example **Add an address**, **Add education**, **Add employment**, **Add a family member**).
+- **Get ready for more forms**: choose what you expect to fill in (visas, study, school, renting, jobs, health or
+  payments) and answer what those forms ask, once.
+- **Search your Persona** below that.
 
 ### Add or edit a record
 
 <Steps>
 
-1. Choose the record type, or open an existing record and choose **Edit**.
+1. Choose the add button of the chapter, or open an existing record and choose **Edit**.
 
 2. Fill in the fields. Dates are typed day first (DD/MM/YYYY); countries come from a list. Records about someone
-   else (household members, emergency contacts) are marked **About another person**.
+   else (family members, contacts) are marked **About another person**.
 
 3. Choose **Save**.
 
@@ -53,12 +87,18 @@ documents. Below it, a quick start of the record types and what each is for:
 **History** on a field shows older values and where each came from; **Confirmed by you** marks a value you have
 checked. Deleting a record asks you to confirm.
 
+### Copy a value
+
+Every value in your Persona has a small copy button beside it. Choose it to copy the value to paste into another app.
+It says "Copied" for a moment, and the copy leaves the clipboard after two minutes. On the iPhone the system removes
+it even if Timelapr is no longer running.
+
 ### Hidden values
 
 Highly sensitive values such as a passport number show as **Hidden until you confirm it is you**. Choose **Reveal**;
-the app asks you to confirm (your passkey where available, otherwise a fresh email code), shows the value for 30
-seconds and then hides it again. Every reveal is recorded.
+the app asks you to confirm it is you, shows the value for 30 seconds and then hides it again. The copy button copies
+a hidden value without showing it, once you have confirmed. Every reveal is recorded.
 
 ### Search
 
-**Search your Persona** at the top of the tab. Type at least two characters: a name, a city or a passport.
+**Search your Persona** at the top of the results. Type at least two characters: a name, a city or a passport.
