@@ -37,7 +37,7 @@ free completed forms, for up to 10 people.
 **A$14.99 per month** for a family of up to 5 people. Everyone keeps their own Persona and Crypt; the family shares
 60 completed forms a month and 5 GB of storage, and one person pays. Each person shares only what they choose:
 passwords, notes, documents and filled forms, with everyone or chosen people. Shared passwords and notes are sealed on your devices, so Timelapr cannot read them. Cards are not shared. A new family
-starts with a 14-day trial. Someone who leaves keeps their own Persona and Crypt and gets 14 days at Solo's allowance to choose a plan of their own. See [Timelapr Nuclear](/nuclear/start-a-family/).
+starts with a 14-day trial. Someone who leaves keeps their own Persona and Crypt. The first time, they get 14 days at Solo's allowance to choose a plan of their own. See [Timelapr Nuclear](/nuclear/start-a-family/).
 
 ## For your business: Timelapr Unite
 
