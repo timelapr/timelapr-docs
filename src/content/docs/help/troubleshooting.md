@@ -167,6 +167,23 @@ The menu shows only when **Allow on all websites** is on (bottom of the popup), 
 Open your Crypt in the popup once on this browser so the extension learns which sites those are, then reload the page.
 If you chose **Not now** on that page, reload it.
 
+### The extension says "The Crypt is locked."
+
+The extension reads your Persona only while your Crypt is open in it. Unlock in the popup (Touch ID, Windows Hello or
+your PIN) and the fill continues. It locks after your own time without use; pick a longer time in **Settings →
+Security → When to ask again**.
+
+### The extension asks me to connect again
+
+The connection lasts 7 days, or 2 days without use. Connect again with your passkey, your phone or an emailed code,
+then set up your Crypt on this browser again with a PIN. Nothing in your account or your Crypt is lost.
+
+### "The page changed, so this field was left alone."
+
+The site changed that box's wording after Timelapr read the page, or two boxes have the same wording. Choose **Scan
+this page** again, or type that one yourself. See
+[Pages that move while you fill](/browser-extension/fill-a-web-form/#pages-that-move-while-you-fill).
+
 ### A card did not fill
 
 Some shops put the card fields inside their payment provider's own box, which no extension can reach. Copy the number

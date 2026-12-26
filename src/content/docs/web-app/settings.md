@@ -33,7 +33,7 @@ sidebar:
 | **Signed-in devices** | Where you are signed in, with **This device** marked and a **New device** badge on devices still waiting. Sign out one device, or **Sign out of all other devices**. |
 | **Device passcodes** | Devices where a 6-digit [device passcode](/getting-started/ways-to-sign-in/#device-passcode) signs you in. **Remove** one; removing your last passkey or device passcode asks you to tick **I still have my recovery codes**. |
 | **Recovery codes** | Generate 10 single-use codes. **Save these codes now**: they are shown once. Generating a new set replaces the old one. |
-| **Autofill activity** | What the browser extension filled, once you have one connected. |
+| **Autofill activity** | What the browser extension filled, and the answers you typed that it kept, once you have one connected. "Asked while your Crypt was locked" means the extension asked for your details while the Crypt was locked and got nothing; if that was not you, sign the extension out. |
 
 ## Privacy
 
