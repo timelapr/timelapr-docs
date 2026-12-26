@@ -12,7 +12,8 @@ their name.
 
 - They keep their own account, Persona and Crypt, untouched.
 - Everything shared with them stops being available to them at once, and what they shared stops being shared.
-- They get **14 days at Solo's allowance**, unless they have a Solo plan of their own, to choose a plan.
+- The first time they leave a family, they get **14 days at Solo's allowance** to choose a plan, unless they have a
+  Solo plan of their own. A person gets these 14 days once.
 - If they paid for the family, the family's plan ends at the end of the paid month. See
   [The family's plan and who pays](/nuclear/plan-and-billing/).
 
@@ -32,4 +33,4 @@ A master who wants to leave first makes someone else the master.
 
 When the master is the only person left, **End the family** ends it. Its trial or subscription stops at once. If a
 master deletes their account without handing over the role, the family ends too: everyone else moves to 14 days at
-Solo's allowance, and all sharing stops.
+Solo's allowance (if they have not had those 14 days before), and all sharing stops.
