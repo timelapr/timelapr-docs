@@ -56,8 +56,9 @@ On a computer's sign-in page, choose **Approve on my phone** (or **Approve on my
 code). The Timelapr app on your phone shows **A browser wants to sign in**:
 
 1. If you did not start it, choose **No, it was not me**.
-2. The phone asks **Does the laptop show this code?** Choose **Yes, it matches** only when the 6-digit number is the
-   same on both screens; otherwise **No, it is different**.
+2. The computer shows a 6-digit code. The phone asks you to **Type the code from your laptop**: type those six
+   digits. The phone never shows the code itself, so only someone looking at the computer can approve. If someone told
+   you the code or sent it to you, choose **No, do not sign in**. Three wrong codes refuse the sign-in.
 3. Confirm it is you with Face ID, Touch ID, your fingerprint or the app's passcode.
 
 The computer is then signed in, and your [Crypt](/web-app/vault/) opens there too, sent from your phone to that one
@@ -67,12 +68,14 @@ browser in a form that only it can open.
 
 When your account already has a passkey or a device passcode, signing in on a **new device** with an emailed code, a
 text message code, Google or Apple starts a 72-hour wait on that device. During it, that device cannot export or
-delete your account, approve sharing, add or remove passkeys and ways to sign in, connect other devices, make
-recovery codes, or sign other devices out. Filling forms and using your details work as usual.
+delete your account, approve sharing, add or remove passkeys and ways to sign in, connect other devices, approve a
+sign-in on a computer (**Approve on my phone**), make recovery codes, or sign other devices out. Filling forms and
+using your details work as usual.
 
 - Your other devices get a notice, **Was this you?**, by email, on your phone and in **Settings → Security**.
-  **Yes, that was me** ends the wait (it asks you to confirm it is you). **No, sign it out** signs that device out and
-  pauses sensitive actions on your account for 72 hours, because whoever signed in there had a code from your email.
+  **Yes, that was me** ends the wait (it asks you to confirm it is you). **No, sign it out** signs that device out,
+  with any computer it had signed in, and pauses sensitive actions on your account for 72 hours, because whoever
+  signed in there had a code from your email.
 - On the new device itself, confirming with a passkey ends the wait as well.
 - Your first device is not asked to wait, so that you can set up a passkey or device passcode.
 - Sometimes Timelapr does not send the code at all, for example for a sign-in from a country your account has not
