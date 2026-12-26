@@ -49,9 +49,13 @@ outline goes away once the field is filled. The groups:
 **Show on page** scrolls to a field. Passport and licence numbers can be filled only in the
 conditions in [Extension settings and privacy](/browser-extension/settings-and-privacy/#identity-numbers).
 
-If Timelapr finds no fields, the popup says why: the form may be in a separate frame of the page or inside a page
-component Timelapr does not read yet, something covers or cuts off the box, or the site does not let anyone type into
-it right now. Pages that are not ordinary web pages, not on HTTPS, or addressed by an IP number are not filled.
+**A form inside a frame.** Some pages show their form inside a frame (a page within the page). When the page itself has
+no fields, Timelapr looks in the page's frames from the same site and fills the form there, with Undo and keeping
+watch as usual. Frames from another site are never read or filled.
+
+If Timelapr finds no fields, the popup says why: the form may be in a frame from another site (the popup names it) or
+inside a page component Timelapr does not read yet, something covers or cuts off the box, or the site does not let
+anyone type into it right now. Pages that are not ordinary web pages, not on HTTPS, or addressed by an IP number are not filled.
 
 ## Answer what your Persona lacks
 
