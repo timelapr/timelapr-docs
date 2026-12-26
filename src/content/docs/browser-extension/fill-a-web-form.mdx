@@ -28,6 +28,10 @@ The result is headed **Filled N of M** and lists each field, with:
 
 Timelapr fills a form once you click. It does not read pages in the background.
 
+**If your Crypt has locked** (after your time without use), the fill says "The Crypt is locked." Unlock it and the fill
+continues. While the Crypt is locked the extension cannot read your Persona, and answers you type on a page are not
+kept. See [Unlock and lock](/browser-extension/unlock-and-lock/).
+
 ## What is left for you
 
 Fields Timelapr did not complete are listed under **Needs your attention**, and outlined in orange on the page. The
@@ -62,8 +66,19 @@ While it keeps watch, Timelapr never fills a passport or licence number by itsel
 whose question changes is answered again only after you press Enter or a button on the page, as a chat that asks one
 question at a time needs.
 
-If a box already has something in it, it is left alone; if your answer is longer than the box allows, or the page has
-changed, the panel says so and you type it on the page.
+If a box already has something in it, it is left alone; if your answer is longer than the box allows, the panel says
+so and you type it on the page.
+
+## Pages that move while you fill
+
+Some sites redraw their boxes or add new ones while a form is being filled; many job-application sites do. Timelapr
+puts each value into the box whose own wording it read, so the rest of the page can move, and scrolling makes no
+difference. A value stays when the page redraws its box with the same words. While Timelapr keeps watch in the side
+panel, a box that moved at the wrong moment is tried again a few times.
+
+Two cases are left for you, so that a value never lands under the wrong label: a box whose wording changed after
+Timelapr read the page, and two boxes with exactly the same wording. The list says "The page changed, so this field
+was left alone." Choose **Scan this page** again, or type it on the page.
 
 ## Keep answers for next time
 
