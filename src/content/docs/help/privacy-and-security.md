@@ -6,8 +6,9 @@ sidebar:
 ---
 
 This page explains the design in everyday language. The formal documents are the
-[privacy notice](https://timelapr.com/privacy) and the [terms of use](https://timelapr.com/terms), both marked as
-drafts pending legal review. Timelapr makes no compliance or certification claim.
+[Privacy policy](https://timelapr.com/privacy) and the [Terms of use](https://timelapr.com/terms), written for the beta
+(version 2026-12-28-beta, effective 28 December 2026). Timelapr is in beta and makes no compliance or certification
+claim. You accept both when you create an account, and again after any change.
 
 ## Who can see what
 

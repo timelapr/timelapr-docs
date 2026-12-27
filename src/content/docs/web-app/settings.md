@@ -49,12 +49,11 @@ sidebar:
 
 ## Plan
 
-**Your plan**, **Completed forms used** this period and your **Credits** (extra forms). From here you change plan,
-buy extra forms, or open Stripe's secure billing page for invoices and your payment method. **Referral link** gives
+**Your plan**, **Completed forms used** this period and your **Credits** (extra forms). While Timelapr is in beta, it is free, and nothing can be bought. Here you can **Show your interest** in a plan, or **Withdraw interest**. **Referral link** gives
 you a link to share: when someone signs up through it, you both receive 5 free completed forms (up to 10 referrals).
 
 :::note
-Payments are not set up yet. Until they are, the page shows the plans Timelapr is planning and nothing can be bought.
+Prices shown are indicative, in Australian dollars. Nothing is charged during the beta.
 :::
 
 ## Family

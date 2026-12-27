@@ -31,6 +31,6 @@ A master who wants to leave first makes someone else the master.
 
 ## End the family
 
-When the master is the only person left, **End the family** ends it. Its trial or subscription stops at once. If a
+When the master is the only person left, **End the family** ends it. Its plan stops at once. If a
 master deletes their account without handing over the role, the family ends too: everyone else moves to 14 days at
 Solo's allowance (if they have not had those 14 days before), and all sharing stops.
