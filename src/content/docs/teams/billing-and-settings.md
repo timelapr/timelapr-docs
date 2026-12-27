@@ -1,6 +1,6 @@
 ---
 title: Billing and settings
-description: The Unite plan, the trial, who can change billing, and the workspace settings.
+description: The Unite plan in the beta, who can change billing, and the workspace settings.
 sidebar:
   order: 10
 ---
@@ -18,15 +18,10 @@ sidebar:
 
 ## Plan and billing
 
-Every workspace starts on a 14-day **Unite trial** with smaller limits than the paid plan (3 people, 10 cases, 5
-forms per case and 10 completed forms for the trial). **Billing** (owner only) shows the **Current plan**, usage, and
-the choice **Choose Unite** (A$99 per month, indicative). Once a plan is paid, **Manage billing** opens Stripe's
-secure billing page for invoices, payment method and cancellation. Administrators see the
-plan but not the billing details ("Only the workspace owner can change billing"); other roles see the summary only.
-
-When a trial ends without a plan, the workspace shows **This workspace has no active plan**: your data stays, but
-new cases and forms wait until a plan is chosen. A failed payment shows a grace period and an overdue badge; ask a
-workspace owner to update the payment method.
+While Timelapr is in beta, every workspace gets Unite free, with the Unite limits. **Billing** (owner only) shows the
+**Current plan**, usage, and **Show your interest** in Unite (A$99 per month, indicative). Choose **Withdraw
+interest** to take it back. Nothing can be bought and nothing is charged during the beta. Administrators see the plan
+but not the billing details ("Only the workspace owner can change billing"); other roles see the summary only.
 
 **Unite includes**: up to 5 people with team roles, 100 cases a month, up to 10 forms per case, 400 completed forms a
 month (this includes forms your invited clients complete for your cases: they never pay for them), client invitations
@@ -34,6 +29,6 @@ and consent requests, your own templates, masked client details with client appr
 second-person review, audit export and audit history settings, and 20 GB of storage.
 
 :::note
-Payments are not switched on yet (Stripe is not connected), so plans cannot be bought today and the buttons above do not take a payment. Prices are indicative and in Australian dollars. See
+Timelapr is in beta: plans cannot be bought yet. Prices are indicative and in Australian dollars. See
 [Plans and pricing](/help/plans-and-pricing/).
 :::

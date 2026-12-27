@@ -106,8 +106,7 @@ the sender has one. Nothing was used from your plan.
 
 ### "You have used all of your completed forms"
 
-The 14-day trial includes up to 20 completed forms. After it, completing forms needs Timelapr Solo or extra forms,
-which can be bought once payments are switched on; the plan page says so. Your Persona and Crypt keep working.
+Solo includes 20 completed forms a month, free during the beta. Extra forms cannot be bought yet; the plan page says so. Your Persona and Crypt keep working.
 
 ## Sharing
 
@@ -197,7 +196,7 @@ Add the workspace's contact email in Settings first; clients and invitees see it
 
 ### "Plan limit reached"
 
-The workspace has used this month's cases or forms, or the trial has ended without a plan. An owner can check
+The workspace has used this month's cases or forms, or the workspace's beta allowance is used up. An owner can check
 Billing.
 
 ### "Only an owner can change this"

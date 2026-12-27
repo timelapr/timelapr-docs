@@ -26,7 +26,7 @@ attempts from mismatched accounts end the invitation, and you see why.
 A client you invite takes part for free. They are not asked to choose a plan or pay to answer your case. A form they
 fill for your case is counted against your workspace's monthly completed forms, not their own allowance; if your
 workspace has reached its limit for the month, they are told your plan has reached its limit, never asked to pay.
-Files they send for the case do not use their own storage. They still get Timelapr's usual trial for their own use,
+Files they send for the case do not use their own storage. They can still have their own free beta account,
 but nothing in your invitation mentions plans or prices.
 
 ## Choosing what to share

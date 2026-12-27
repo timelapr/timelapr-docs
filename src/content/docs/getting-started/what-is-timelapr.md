@@ -22,7 +22,7 @@ when you say so. You enter a detail once and use it everywhere.
 
 ## Who it is for
 
-- **Timelapr Solo** is for you as an individual. Every account starts with a 14-day trial of Solo.
+- **Timelapr Solo** is for you as an individual. It is free while Timelapr is in beta.
 - **Timelapr Unite** is for a small business that completes forms for its clients: a workspace, your own form
   templates, consent requests to clients, second-person review and export. See [Timelapr Unite](/teams/start-a-workspace/).
 - **Timelapr Nuclear** is for a family of up to 5 people: everyone keeps their own Persona and Crypt, shares only

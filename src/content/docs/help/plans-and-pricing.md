@@ -1,53 +1,50 @@
 ---
 title: Plans and pricing
-description: Timelapr Solo and its 14-day trial, extra forms, Nuclear for families, Unite, and the plan that is coming.
+description: Timelapr is in beta and free. The plans being planned, indicative prices, and how to show your interest.
 sidebar:
   order: 1
 ---
 
-:::caution[Indicative only]
-These plans and prices are ideas Timelapr is testing, not final prices. Whether a plan can be bought depends on
-whether payments are switched on, which the app tells you plainly. Amounts are in Australian dollars.
+:::caution[Timelapr is in beta]
+Timelapr is invite-only and **free while in beta**. Nothing can be bought, no card is needed and nothing is charged.
+Things may change. Prices below are **indicative, in Australian dollars**, and are not final.
 :::
 
-## For you: Timelapr Solo
+## What you get in the beta
 
-Every new account starts with a **14-day trial** of Solo, and no card is needed to start. There is no free plan.
+Everyone gets full access to the plan that fits them, free. The plan's limits still apply: for example, Solo allows 20
+completed forms a month. You can see your plan and what you have used in **Settings → Plan**.
 
-| | 14-day trial | Solo |
-|---|---|---|
-| Price | Free for 14 days | A$5.99 per month (about A$59 a year) |
-| Completed forms | Up to 20 | 20 a month |
-| Document storage | 1 GB | 1 GB |
-| Your reusable Persona | Yes | Yes |
-| Fillable, flat and scanned PDFs and photos | Yes | Yes |
-| Share with businesses you approve | Yes | Yes |
-| Crypt for passwords, cards and notes | Yes | Yes |
-| Browser extension and iPhone app (in testing) | Yes | Yes |
+## Show your interest
 
-**After the trial, without Solo:** your Persona, Crypt and passwords keep working and nothing is deleted. Completing
-new forms needs Solo or extra forms, and new uploads stop at 50 MB of storage.
+Every button that would buy, upgrade or start a trial says **Show your interest** while the beta lasts. Choose it for
+the plan you want and Timelapr records it. You see: "Thanks. We'll email you when the plan opens. Nothing is charged
+during the beta." Choose **Withdraw interest** to take it back. Timelapr uses this to decide which plans to open first.
+On the public pricing page, **Show your interest** takes you to create an account first.
 
-**Need a few more forms?** Buy 5 extra completed forms for A$4.99 at any time, with or without Solo, without a
-subscription. **Referrals**: share your link from Settings → Plan; when someone signs up through it you both get 5
-free completed forms, for up to 10 people.
+## The plans (indicative)
 
-## For your family: Timelapr Nuclear
+| Plan | For | Indicative price | Main limits |
+|---|---|---|---|
+| **Timelapr Solo** | You | A$5.99 per month | 20 completed forms a month, 1 GB of documents |
+| **Timelapr Nuclear** | Your family, up to 5 people | A$14.99 per month | 60 completed forms a month shared, 5 GB shared |
+| **Timelapr Unite** | A small business, up to 5 people | A$99 per month | 100 cases and 400 completed forms a month, 20 GB |
 
-**A$14.99 per month** for a family of up to 5 people. Everyone keeps their own Persona and Crypt; the family shares
-60 completed forms a month and 5 GB of storage, and one person pays. Each person shares only what they choose:
-passwords, notes, documents and filled forms, with everyone or chosen people. Shared passwords and notes are sealed on your devices, so Timelapr cannot read them. Cards are not shared. A new family
-starts with a 14-day trial. Someone who leaves keeps their own Persona and Crypt. The first time, they get 14 days at Solo's allowance to choose a plan of their own. See [Timelapr Nuclear](/nuclear/start-a-family/).
+Solo includes your reusable Persona, fillable, flat and scanned PDFs and photos, sharing with businesses you approve,
+Crypt for passwords, cards and notes, and the browser extension and iPhone app (both in testing).
 
-## For your business: Timelapr Unite
-
-**A$99 per month** for a small business of up to 5 people: team roles, 100 cases and 400 completed forms a month,
-client invitations and consent requests, your own form templates with several forms per case, masked client details
-with client approval of every finished form, second-person review before export, audit export and audit history
-settings, and 20 GB of storage. Every workspace starts with a 14-day trial. A client you invite to a case takes part in that case for free: the business's plan covers it. See [Timelapr Unite](/teams/start-a-workspace/).
+Nuclear: everyone keeps their own Persona and Crypt, and each person shares only what they choose. See
+[Timelapr Nuclear](/nuclear/start-a-family/). Unite adds team roles, client invitations and consent requests, your own
+form templates, masked client details with client approval, second-person review and audit export. A client you invite
+to a case takes part for free. See [Timelapr Unite](/teams/start-a-workspace/).
 
 ## Coming soon
 
-**Timelapr Quantum**, for enterprises, is planned and not offered yet. It is meant to bring single sign-on with your identity provider, accounts created and removed with
-your directory, a company Crypt with shared collections and access by group, central policies, offboarding in one
-step, and an audit history of who opened or changed shared items without the secrets. It cannot be bought yet.
+**Timelapr Quantum**, for enterprises, is planned and not offered yet. It is meant to bring single sign-on with your
+identity provider, accounts created and removed with your directory, a company Crypt with shared collections and
+access by group, central policies, offboarding in one step, and an audit history of who opened or changed shared items
+without the secrets. You cannot show interest in it yet.
+
+## When the beta ends
+
+Timelapr will tell you before paid plans open. The plan and price details above may change by then.
