@@ -62,8 +62,8 @@ The page then has three parts:
 - **Fix next** lists what is still to do, the ones that count most first, each with a button: **Add a passkey**, **Save
   your recovery key**, **How to get the app**, or for passwords **Show which ones** (when your Crypt is open) or **Open
   your Crypt to see which ones** (when it is locked). For each login named, **Change password** opens that site's own
-  change-password page in a new tab, and **Save the new password** opens that login in your Crypt with a strong new
-  password ready to save. If you have not run a password check yet, **Check your saved passwords** offers **Check now**.
+  change-password page in a new tab, and **Save the new password** opens that login in your Crypt with **Make a new password**
+  (**Save and copy** saves it first, then copies it). If you have not run a password check yet, **Check your saved passwords** offers **Check now**.
 - **Already done** lists what is in order.
 - **Dark web check** is optional (below).
 
