@@ -83,6 +83,28 @@ question at a time needs.
 If a box already has something in it, it is left alone; if your answer is longer than the box allows, the panel says
 so and you type it on the page.
 
+## Forms over several pages
+
+Long forms (job applications, government forms) often ask over several pages. Fill the first page from the side panel,
+then press **Next** (or **Continue**) on the site yourself: when the next page of the same site opens in the same tab,
+Timelapr fills it too, the same way it keeps watch, and keeps watching it. The side panel says "Go to the next page of
+this form and Timelapr fills it too. It never presses Next or sends the form for you." and, from the second page, a
+running line such as "Step 2 on example.com · 6 filled so far." Choose **Stop filling the next pages** to stop.
+
+Timelapr never presses a button on the site and never sends the form. **Undo** works on the page in front of you only;
+what was filled on earlier pages stays as it is.
+
+A next page is not filled by itself, and the side panel says why, when:
+
+- it is on another site, or in another tab;
+- it looks like a payment, checkout, sign-in or choose-a-password page;
+- you did not reach it from the page before (by a button, a link or Enter);
+- more than 15 minutes passed since Timelapr last filled a page of the form;
+- the form already had 20 pages filled this way;
+- you chose **Done**, or the Crypt locked.
+
+Press **Scan this page** to fill such a page yourself. Going back, reloading and forms inside a frame are not carried on.
+
 ## Pages that move while you fill
 
 Some sites redraw their boxes or add new ones while a form is being filled; many job-application sites do. Timelapr
