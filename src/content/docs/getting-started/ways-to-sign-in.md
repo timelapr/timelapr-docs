@@ -37,7 +37,8 @@ or your device PIN. Nothing to type, nothing to guess, and it only works on the 
 ## Device passcode
 
 A device passcode is 6 digits that sign you in **on one device only**. It works together with a key that Timelapr
-makes on that device and that never leaves it, so the 6 digits are no use anywhere else.
+makes on that device and that never leaves it, so the 6 digits are no use anywhere else. Each device has its own
+passcode: your phone, your laptop and your tablet can each have a different one, on the same account.
 
 - **On a computer:** after you sign in, the home page offers **Make this device yours**. Choose a 6-digit passcode
   there (or a passkey). Next time, the sign-in page asks for **Your device passcode**, with **Sign in another way**
@@ -87,12 +88,13 @@ using your details work as usual.
 On the website's sign-in, sign-up, join, invitation and Help contact pages, Cloudflare may run a quick check that
 you're a person before Timelapr sends a code or a message. Usually you see nothing; sometimes it asks you to tick a
 box. If you see "We could not confirm you are a person", wait a moment, complete the check if one appears, and try
-again. The phone app and the browser extension do not show it. The check is not switched on everywhere yet.
+again. The phone app and the browser extension do not show it.
 
 ## Apple
 
 Choose **Sign in with Apple** on the sign-in page (**Sign up with Apple** when you create an account), or connect your
-Apple Account to an existing Timelapr account in **Settings → Security → Apple**.
+Apple Account to an existing Timelapr account in **Settings → Security → Apple**. The iPhone app has the same button
+on its sign-in and **Create an account** screens ([Apple or Google on the iPhone](/mobile-app/sign-in/#apple-or-google-on-the-iphone)).
 
 - Timelapr asks Apple only for your email address, not your name. If you choose **Hide My Email**, Apple gives
   Timelapr a private relay address that forwards to you; Timelapr's emails (sign-in codes, notices) reach you through
@@ -106,7 +108,9 @@ Apple Account to an existing Timelapr account in **Settings → Security → App
 ## Google
 
 Choose **Continue with Google** on the sign-in page, or connect Google to an existing account in **Settings →
-Security → Google**. Disconnecting it later leaves email codes and passkeys working.
+Security → Google**. Disconnecting it later leaves email codes and passkeys working. In the iPhone app, choose **Sign in
+with Google** on the sign-in screen (**Continue with Google** on **Create an account**): Google's own page opens in a secure sheet
+([Apple or Google on the iPhone](/mobile-app/sign-in/#apple-or-google-on-the-iphone)).
 
 ## Text message code
 
