@@ -13,7 +13,7 @@ Things may change. Prices below are **indicative, in Australian dollars**, and a
 ## What you get in the beta
 
 Everyone gets full access to the plan that fits them, free. The plan's limits still apply: for example, Solo allows 20
-completed forms a month. You can see your plan and what you have used in **Settings → Plan**.
+completed forms a month. You can see your plan and what you have used in **Profile → Plan**.
 
 ## Show your interest
 

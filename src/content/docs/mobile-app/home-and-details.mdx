@@ -1,6 +1,6 @@
 ---
 title: Home and your details
-description: The Home tab with its two rings, Safety, and the Persona tab where your details live on the phone.
+description: The Home tab with its Safety ring, the Safety screen, and the Persona tab where your details live on the phone.
 sidebar:
   order: 3
 ---
@@ -11,14 +11,11 @@ import { Steps } from '@astrojs/starlight/components'
 
 The first tab greets you ("Welcome back") and shows:
 
-- **Persona and Safety**: two rings.
-  - The **Persona** ring is how much of the essentials forms ask for you have answered. Tap it to open your Persona.
-  - The **Safety** ring is a percentage over "Safe", with a few words under it: **Looking strong**, **Getting there**,
-    **Needs attention** or **At risk**. Tap it to open [the Safety screen](#safety).
+- **Safety**: one ring, a percentage over "Safe", with a few words beside it: **Looking strong**, **Getting there**,
+  **Needs attention** or **At risk**. Tap it to open [the Safety screen](#safety). The Persona ring is in the
+  **Persona** tab.
 - Four buttons: **Fill a form**, **Add your details**, **Upload a document** and **What you share**.
-- **Profile completeness**: how much of the essentials you have answered, part by part. It counts what is filled in,
-  not whether it is correct, and a part that may not apply to you has **Does not apply to you? Say so**.
-- **Upcoming expiries**: documents about to expire or already expired.
+- **Upcoming expiries**: documents that expire in the next 6 months. One that has already expired is not listed.
 - **Your plan**: your plan, how many completed forms you have used, storage and credits.
 
 If you have not made your Crypt key yet, or not confirmed that you saved your recovery key, a card at the top says so
@@ -61,6 +58,9 @@ address must be verified to use it. Have I Been Pwned is named only in the small
 Your details are under the **Persona** tab, the same data as on the web.
 
 - A **Documents** card at the top, with **Open documents**.
+- **Persona completeness**: the Persona ring, how much of the essentials forms ask for you have answered. It counts
+  what is filled in, not whether it is correct. **Show what is still to add** lists the open parts; a part that may not
+  apply to you has **Does not apply to you? Say so**.
 - A ring of **chapters**, one for each part of a life: **Born**, **Names**, **Learning**, **Work**,
   **Relationships**, **Parents and siblings**, **Travel**, **Homes** and **Citizenship and documents**. Swipe sideways
   to turn the ring one chapter, or tap a card on the side or an arrow. Under the ring are the chapter's name and how

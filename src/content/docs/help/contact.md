@@ -16,4 +16,4 @@ When you write to us, please include:
 - the exact message the app showed, if there was one.
 
 For privacy questions, such as a copy of your data or deleting your account, you can do both yourself in
-**Settings → Privacy** ([web](/web-app/settings/#privacy), [phone](/mobile-app/profile-and-security/#your-data-and-account)).
+**Profile → Privacy** ([web](/web-app/settings/#privacy), [phone](/mobile-app/profile-and-security/#your-data-and-account)).

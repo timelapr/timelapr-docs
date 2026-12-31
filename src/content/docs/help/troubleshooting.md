@@ -27,7 +27,7 @@ all other devices** or an account recovery ends every other session. Sign in aga
 
 This device signed in recently with an emailed code, a text code, Google or Apple, and your account already has a
 passkey or a device passcode, so for 72 hours it cannot export, delete, approve sharing or change how you sign in.
-Approve it from a device you already use (**Was this you?** → **Yes, that was me** in **Settings → Security**, or on
+Approve it from a device you already use (**Was this you?** → **Yes, that was me** in **Profile → Security**, or on
 your phone), confirm with a passkey on this device, or wait until the time shown. See
 [A new device waits 72 hours](/getting-started/ways-to-sign-in/#a-new-device-waits-72-hours).
 
@@ -96,7 +96,7 @@ the box is left for you. Type it on the form, or add the exact date to the recor
 
 ### The form says AI is off, or fewer answers were filled
 
-Check **Settings → Profile → How should Timelapr use AI?**. With **Do not use AI**, only the built-in rules fill a form.
+Check **Profile → Account → How should Timelapr use AI?**. With **Do not use AI**, only the built-in rules fill a form.
 With **Ask me each time**, the Fill page asks before the first form. Your Persona details are never sent to AI either way.
 
 ### "Timelapr could not find any fields to fill in this document"
@@ -148,7 +148,7 @@ You removed the device, or it reached the limit of 10 devices. Turn it on again 
 
 Signing in with your passkey or passcode opens it, and while you use Timelapr it does not ask again: other pages and
 other Timelapr tabs use it without asking. It asks once after your own time without use, **1, 2, 5, 10 or 15 minutes**
-(15 unless you choose). If that is too often, pick a longer time in **Settings → Security → When to ask again**. It also
+(15 unless you choose). If that is too often, pick a longer time in **Profile → Security → When to ask again**. It also
 locks on **Lock now** and on sign-out, and a sign-in by emailed code, Google or Apple cannot open it, so those ask once
 more. If you ticked **This is a shared computer** at sign-in, it locks when the last Timelapr tab closes. The browser
 extension follows the same time and opens separately from the website.
@@ -169,7 +169,7 @@ If you chose **Not now** on that page, reload it.
 ### The extension says "The Crypt is locked."
 
 The extension reads your Persona only while your Crypt is open in it. Unlock in the popup (Touch ID, Windows Hello or
-your PIN) and the fill continues. It locks after your own time without use; pick a longer time in **Settings →
+your PIN) and the fill continues. It locks after your own time without use; pick a longer time in **Profile →
 Security → When to ask again**.
 
 ### The extension asks me to connect again

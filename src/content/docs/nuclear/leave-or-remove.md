@@ -7,7 +7,7 @@ sidebar:
 
 ## Someone leaves or is removed
 
-A member leaves from **Settings → Family → Leave the family**. The master removes someone with **Remove** next to
+A member leaves from **Profile → Family → Leave the family**. The master removes someone with **Remove** next to
 their name.
 
 - They keep their own account, Persona and Crypt, untouched.
