@@ -1,6 +1,6 @@
 ---
 title: Home and Safety
-description: "Your overview: the Persona and Safety rings, what is still to add, documents about to expire, and the Safety page with what to fix next."
+description: "Your overview: the Safety ring, documents that expire in the next 6 months, and the Safety page with what to fix next."
 sidebar:
   order: 1
 ---
@@ -13,31 +13,21 @@ sidebar:
 - **Quick actions**: **Add your details**, **Add an address**, **Add a passport or licence**, **Upload a document**,
   and **Add a passkey** until you have one;
 - a [Persona reminder](#persona-reminder) when one is due;
-- the two rings, **Profile completeness** and **Upcoming expiries**, described below.
+- the **Safety** ring and **Upcoming expiries**, described below.
 
-## The two rings
+## The Safety ring
 
-**Persona and Safety** shows two rings side by side. Each opens its own page. The colour runs from red to green, but
-the number and the words say the same, so you never need the colour.
+**Safety** shows one ring and opens the Safety page. The colour runs from red to green, but the number and the words
+say the same, so you never need the colour. It is a percentage with the unit **Safe**, and one of four phrases:
+**Looking strong**, **Getting there**, **Needs attention** or **At risk**. While it loads it says **Checking your
+account**.
 
-- **Persona** is how complete your details are, as a percentage. It reads **Complete** at 100%, and **Add what forms
-  ask for** below that.
-- **Safety** is a percentage with the unit **Safe**, and one of four phrases: **Looking strong**, **Getting there**,
-  **Needs attention** or **At risk**. While it loads it says **Checking your account**.
-
-### Persona completeness
-
-**Profile completeness** shows the same percentage as the Persona ring: how much of the essentials forms ask for you
-have answered, over eleven parts such as **Born**, **Work**, **Children** and **Home today**. It counts what is
-filled in, not whether it is correct, and a part that does not apply to you counts once you say so. **Still to add**
-lists each open part by name with a link to it, marked **Partly filled in** or **Not started**, and **Missing:** the
-details still needed. A part that may not apply says **Does not apply to you? Say so on its card in Persona**. Optional
-details never lower the score. See [Your Persona at 100%](/getting-started/your-persona-at-100/).
+The Persona ring, with what is still to add, is on the [Persona page](/web-app/persona/#persona-completeness).
 
 ### Persona reminder
 
 While your Persona is below 100%, about one sign-in in three shows a card here suggesting one open part, with
-**Fill it now** and **Later**. Turn these off in **Settings → Profile → Persona reminders**.
+**Fill it now** and **Later**. Turn these off in **Profile → Account → Persona reminders**.
 
 ## Safety
 
@@ -91,8 +81,8 @@ A small credit under the results names the source of the breach data, Have I Bee
 
 ## Upcoming expiries
 
-Documents that are about to expire or already have, so you can renew them before a form needs them. A document
-appears here from 90 days before its expiry, and Timelapr sends a notification 30 days before, 7 days before, and on
+Documents that expire in the next 6 months, so you can renew them before a form needs them. A document that has
+already expired is not listed here; its own page in Persona still shows the date. Timelapr sends a notification 30 days before, 7 days before, and on
 the day.
 
 ## Shortcuts

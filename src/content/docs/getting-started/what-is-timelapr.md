@@ -12,13 +12,13 @@ when you say so. You enter a detail once and use it everywhere.
 
 | Part | What it holds or does |
 |---|---|
-| **Home** | Your overview: two rings, **Persona** (how complete your details are) and **Safety** (how well your account and saved passwords are protected), what is still to add, and documents about to expire. See [Home](/web-app/home/). |
+| **Home** | Your overview: the **Safety** ring (how well your account and saved passwords are protected) and documents that expire in the next 6 months. See [Home](/web-app/home/). |
 | **Persona** | Your details as your life from birth to today: names, contact details, homes with dates (to the day, the month or the year, as much as you know), identity documents, education, work, family, travel and emergency contacts. Personal values stay hidden until you choose them. |
 | **Fill** | Upload a PDF form or a photo of one. Timelapr fills it from your Persona, asks only what it could not answer (Yes or No questions first, one at a time if you like), says where each answer came from, and you download the filled PDF. |
 | **Sharing** | What you have shared with businesses, for how long, who has looked at it, and the forms a business has prepared for your approval. |
 | **Crypt** | Your **Credentials** (website logins under **Passwords**, and a record of your **Passkeys**), **Cards**, **Notes** and **Documents** (passports, licences, certificates). Passwords, cards and notes are locked with a key made on your device; the Crypt is opened with Face ID, Touch ID, Windows Hello, your fingerprint or a passcode on devices you set up. |
 | **Browser extension** | Fills sign-ins, cards and forms on websites once your Crypt is open. See [Use the browser extension](/browser-extension/use-the-extension/). |
-| **Settings** | Your profile (including how Timelapr may use AI), sign-in methods, signed-in devices, when Timelapr asks you to unlock again, recovery codes, your plan, your family and your privacy choices. |
+| **Profile** | Your Timelapr account and its settings: your account details (including how Timelapr may use AI), sign-in methods, signed-in devices, when Timelapr asks you to unlock again, recovery codes, your plan, your family and your privacy choices. |
 
 ## Who it is for
 

@@ -19,7 +19,7 @@ Only approve a device you are setting up right now. Timelapr never asks you to a
 A code works for 10 minutes and once. If the code is refused, check it on the new device: "We could not find a
 request with that code."
 
-Connected devices appear under **Signed-in devices** in **Settings → Security**, where you can sign them out at any
+Connected devices appear under **Signed-in devices** in **Profile → Security**, where you can sign them out at any
 time. You also get an emailed notice when a device is approved.
 
 To use the extension after it is connected, see [Use the browser extension](/browser-extension/use-the-extension/).
