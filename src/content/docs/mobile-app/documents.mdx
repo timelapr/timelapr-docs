@@ -1,6 +1,6 @@
 ---
 title: Documents on your phone
-description: Photograph or upload passports, licences and certificates; download them through the share sheet.
+description: Scan, photograph or upload passports, licences, certificates and medical records; open them in the app or share them.
 sidebar:
   order: 4
 ---
@@ -15,29 +15,72 @@ import { Steps, Tabs, TabItem } from '@astrojs/starlight/components'
 2. Pick the **Type of document** (passport, driver's licence, national identity card, certificate, professional
    certification, medical record or other document) and, if you like, a **Title**.
 
-3. Choose where the file comes from: **Take a photo**, **Choose a photo** or **Choose a file**. PDF, PNG or JPEG, up
-   to 25 MB.
+3. Choose where the file comes from: **Scan a document**, **Choose a photo** or **Choose a file**. PDF, PNG or JPEG,
+   up to 25 MB. A phone that cannot run the scanner shows **Take a photo** in its place.
 
-4. Choose **Upload**. The progress bar fills and the document appears in the list.
+4. For a photo or a file, choose **Upload**. The progress bar fills and the document appears in the list. A scan has
+   its own two steps, below.
 
 </Steps>
 
+## Scan a paper document
+
+**Scan a document** opens your phone's own document scanner. Hold the phone over the page: the scanner finds the
+edges, straightens the page and crops it, so a page photographed at an angle comes out flat. All of this happens on
+your phone. No picture is sent anywhere to be cleaned.
+
+<Steps>
+
+1. Choose **Scan a document** and scan one page or several. Close the scanner when you have them all.
+
+2. **Check the scan** shows each page. **Retake** scans that page again, **Turn** gives it a quarter turn, and **Add
+   page** adds more. **Cancel the scan** asks first, then deletes the pages.
+
+3. Choose **Next**. On **Save the scan**, pick the **Type of document**, add a **Title** if you like, and choose
+   **Save to Documents**.
+
+</Steps>
+
+The pages are saved as one PDF of up to 50 pages, stored encrypted like your other documents. The scanned pages are
+deleted from the phone once the scan is saved or cancelled.
+
 <Tabs syncKey="platform">
   <TabItem label="iPhone and iPad" icon="apple">
-    The first time you choose **Take a photo**, iOS asks whether Timelapr may use the camera: "Timelapr uses the
-    camera to capture a document you choose to add to Timelapr." Choosing a photo opens the photo picker; the app
+    The scanner is Apple's own. The first time you scan, iOS asks whether Timelapr may use the camera: "Timelapr uses
+    the camera to capture a document you choose to add to Timelapr." Choosing a photo opens the photo picker; the app
     reads only the photo you pick.
   </TabItem>
   <TabItem label="Android" icon="android">
-    The first time you choose **Take a photo**, Android asks for the camera permission. Choosing a photo or a file
-    uses the system picker, so the app never needs storage permissions.
+    The scanner is Google's own and comes with Google Play services. It also cleans stains and a finger at the edge
+    of the page, and Timelapr needs no camera permission for it. The first scan may take a moment while the phone
+    fetches the scanner. A phone without Google Play services shows **Take a photo**, which asks for the camera
+    permission the first time. Choosing a photo or a file uses the system picker, so the app never needs storage
+    permissions.
   </TabItem>
 </Tabs>
 
+## Look inside a document
+
+Each document in the list shows a small picture of its first page.
+
+- **Slide the small picture** to the left to see the next page. The dots under it show where you are, up to four
+  pages.
+- **One more slide** after the last small picture opens the document, at the page that comes next. A shorter
+  document opens at its first page.
+- Touching the small picture, or **Open**, opens the document too.
+
+An open document shows one page at a time: slide sideways, or use the arrows. On iPhone, two fingers enlarge a page.
+**Share** opens the share sheet, and **Back to your documents** returns to the list. The copy the app fetched to show
+you is deleted from the phone when you leave the screen.
+
+If the pages of a file cannot be shown, the screen says so and you can still share it. A document added before
+small pictures existed gets its picture the first time the list shows it.
+
 ## Download or delete
 
-Open a document and choose **Download**. The app fetches a decrypted copy, opens the share sheet so you can save or
-send it, and deletes the copy from the phone when the sheet closes. **Delete this document?** asks you to confirm.
+Choose **Download** on a document. The app fetches a decrypted copy, opens the share sheet so you can save or send
+it, and deletes the copy from the phone when the sheet closes. The bin button deletes a document; **Delete this
+document?** asks you to confirm.
 
 Expiry dates feed **Upcoming expiries** on Home, and a notification 30 days before, 7 days before and on the day.
 The same storage limits apply as on the web (1 GB on Solo, free during the beta).
