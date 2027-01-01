@@ -20,7 +20,7 @@ and may change. See [Plans and pricing](/help/plans-and-pricing/).
 | Each person's own Persona and Crypt | Yes |
 | Sharing in the family | Yes |
 
-**Profile → Family** shows the family's plan, how much of the month's allowance the family has used, and who is
+**Account → Family** shows the family's plan, how much of the month's allowance the family has used, and who is
 interested in the plan.
 
 ## Show your interest

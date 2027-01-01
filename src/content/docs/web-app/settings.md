@@ -1,15 +1,15 @@
 ---
-title: Profile
-description: Your Timelapr account and its settings. Your account details and AI choice, sign-in methods, devices and when Timelapr asks again, your plan, family and privacy.
+title: Account
+description: Your Timelapr account and its settings. Your name, language and AI choice, sign-in methods, devices and when Timelapr asks again, your plan, family and privacy.
 sidebar:
   order: 7
 ---
 
-**Profile** is your Timelapr account and its settings (your life's details are in [Persona](/web-app/persona/)). It has
-five sections on one switch at the top: **Account**, **Security**, **Plan**, **Family** and **Privacy**. The phone app
-has the same under its **Profile** tab.
+**Account** is your Timelapr account and its settings (your life's details are in [Persona](/web-app/persona/)). It has
+five sections on one switch at the top: **General**, **Security**, **Plan**, **Family** and **Privacy**. The phone app
+has the same under its **Account** tab.
 
-## Account
+## General
 
 - **Display name** (up to 120 characters), **Language and region** and **Time zone**.
 - **How should Timelapr use AI?**: **Ask me each time** (the default), **Allow AI assistance** or **Do not use AI**. It

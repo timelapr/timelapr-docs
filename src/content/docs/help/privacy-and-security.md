@@ -35,7 +35,7 @@ claim. You accept both when you create an account, and again after any change.
 - **The Crypt is yours alone.** Its key is made on your device (and a Crypt password is optional). Timelapr cannot reset
   anything for you and cannot open your passwords, cards or notes. Your recovery key is shown once; if you lose every
   device and the key, nobody can open the Crypt. Signing in opens it, and it never asks while you are using Timelapr:
-  after **1, 2, 5, 10 or 15 minutes** without use (15 unless you choose, in **Profile → Security → When to ask
+  after **1, 2, 5, 10 or 15 minutes** without use (15 unless you choose, in **Account → Security → When to ask
   again**) it asks once more, and **Lock now** locks it at once. On a shared computer, tick **This is a shared
   computer** and it locks as soon as you close Timelapr.
 - **Nothing to read over your shoulder.** Persona hides addresses, other people's names, your date of birth and
@@ -47,7 +47,7 @@ claim. You accept both when you create an account, and again after any change.
   copy. The request shows the key's fingerprint (for example `ABCD-EFGH-IJKL`), which the business can show you to
   compare. Timelapr still prepares forms from your Persona, which it can read to serve your requests, and it can see
   that a file was shared, when, how big and with whom, not what is in it.
-- **AI never sees your values.** You choose in **Profile → Account** whether Timelapr may use AI: **Ask me each time**
+- **AI never sees your values.** You choose in **Account → General** whether Timelapr may use AI: **Ask me each time**
   (the default), **Allow AI assistance** or **Do not use AI**. When AI is used, it receives the form's wording (labels,
   headings, field types) with anything that looks like a personal detail removed first, never your Persona details.
   On the live Timelapr service the AI model is run by Amazon Web Services in Australia and stays there. On Timelapr's
