@@ -27,7 +27,7 @@ The Persona ring, with what is still to add, is on the [Persona page](/web-app/p
 ### Persona reminder
 
 While your Persona is below 100%, about one sign-in in three shows a card here suggesting one open part, with
-**Fill it now** and **Later**. Turn these off in **Profile → Account → Persona reminders**.
+**Fill it now** and **Later**. Turn these off in **Account → General → Persona reminders**.
 
 ## Safety
 
