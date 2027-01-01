@@ -93,8 +93,8 @@ again. The phone app and the browser extension do not show it.
 ## Apple
 
 Choose **Sign in with Apple** on the sign-in page (**Sign up with Apple** when you create an account), or connect your
-Apple Account to an existing Timelapr account in **Account → Security → Apple**. The iPhone app has the same button
-on its sign-in and **Create an account** screens ([Apple or Google on the iPhone](/mobile-app/sign-in/#apple-or-google-on-the-iphone)).
+Apple Account to an existing Timelapr account in **Account → Security → Apple**. The phone app (iPhone and Android) has
+the same button on its sign-in and **Create an account** screens ([Apple or Google](/mobile-app/sign-in/#apple-or-google)).
 
 - Timelapr asks Apple only for your email address, not your name. If you choose **Hide My Email**, Apple gives
   Timelapr a private relay address that forwards to you; Timelapr's emails (sign-in codes, notices) reach you through
@@ -108,9 +108,9 @@ on its sign-in and **Create an account** screens ([Apple or Google on the iPhone
 ## Google
 
 Choose **Continue with Google** on the sign-in page, or connect Google to an existing account in **Account →
-Security → Google**. Disconnecting it later leaves email codes and passkeys working. In the iPhone app, choose **Sign in
-with Google** on the sign-in screen (**Continue with Google** on **Create an account**): Google's own page opens in a secure sheet
-([Apple or Google on the iPhone](/mobile-app/sign-in/#apple-or-google-on-the-iphone)).
+Security → Google**. Disconnecting it later leaves email codes and passkeys working. In the phone app, choose **Sign in
+with Google** on the sign-in screen (**Continue with Google** on **Create an account**): Google's own page opens in a secure
+sheet on an iPhone, or a browser tab on Android ([Apple or Google](/mobile-app/sign-in/#apple-or-google)).
 
 ## Text message code
 
