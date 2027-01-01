@@ -13,8 +13,8 @@ import { Steps } from '@astrojs/starlight/components'
 
 1. Open the app and choose **Create an account**. Type your **email address**, tick **I accept the terms of use** and
    **I accept the privacy notice** (each has a link to read it), then choose **Create account**. "Enter once. Use
-   everywhere." means it: there is no password. On an iPhone you can also tick the two boxes and choose **Continue with
-   Apple** or **Continue with Google** instead of typing your email (see [Apple or Google on the iPhone](#apple-or-google-on-the-iphone)).
+   everywhere." means it: there is no password. You can also tick the two boxes and choose **Continue with Apple** or
+   **Continue with Google** instead of typing your email (see [Apple or Google](#apple-or-google)).
 
 2. Type the 6-digit code from the email and choose **Confirm and continue**. **Send a new code** sends another; use
    the newest email.
@@ -48,15 +48,19 @@ use passkeys on timelapr.com. **Use my device passcode** is also offered after a
 Turn the passcode sign-in on or off in **Account → Security → Sign in with your passcode**. Five wrong passcodes
 switch it off on this phone. See [Device passcode](/getting-started/ways-to-sign-in/#device-passcode).
 
-## Apple or Google on the iPhone
+## Apple or Google
 
-The iPhone app shows **Sign in with Apple** and **Sign in with Google** on the sign-in screen, and **Continue with
-Apple** and **Continue with Google** on **Create an account** (there, tick the terms and privacy boxes first).
+The app shows **Sign in with Apple** and **Sign in with Google** on the sign-in screen, and **Continue with Apple** and
+**Continue with Google** on **Create an account** (there, tick the terms and privacy boxes first). It is the same
+Timelapr account whichever phone or computer you use.
 
-- **Apple** uses the Apple Account on the phone, with Face ID or your iPhone passcode. Timelapr asks Apple only for your
-  email address; **Hide My Email** works too.
-- **Google** opens Google's own sign-in page in a secure sheet inside the app; Timelapr never sees your Google
-  password.
+- **On an iPhone, Apple** uses the Apple Account on the phone, with Face ID or your iPhone passcode.
+- **On an iPhone, Google** opens Google's own sign-in page in a secure sheet inside the app.
+- **On Android, Apple and Google** open Apple's or Google's own sign-in page in a browser tab. Sign in there, and the
+  tab brings you straight back into the app, signed in. If Android closed the app while the tab was open, open it
+  and choose the button again.
+- Timelapr asks only for your email address and never sees your Apple or Google password. With Apple, **Hide My
+  Email** works too.
 - An Apple or Google account whose email already belongs to a Timelapr account is never joined to it by itself: sign
   in the usual way first, then connect Apple or Google on timelapr.com in **Account → Security**.
 - Like an emailed code, Apple or Google on a new phone starts the
